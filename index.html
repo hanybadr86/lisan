@@ -1,0 +1,2451 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>لسان — إنجليزي وفرنسي من الصفر للقمة</title>
+<meta name="description" content="تعلّم الإنجليزية والفرنسية من الصفر: حروف بالصوت، مستويات، دروس قصيرة، تمارين، ومراجعة متباعدة. بدون تسجيل دخول.">
+<meta name="theme-color" content="#f4f6fb">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="لسان">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='32' y='45' font-size='36' text-anchor='middle' fill='white' font-family='sans-serif'%3E%D9%84%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='32' y='45' font-size='36' text-anchor='middle' fill='white' font-family='sans-serif'%3E%D9%84%3C/text%3E%3C/svg%3E">
+<style>:root{
+  --bg:#f4f6fb; --card:#ffffff; --ink:#141a2b; --muted:#6b7280; --line:#e6e9f2;
+  --en:#2563eb; --en2:#60a5fa; --fr:#e11d48; --fr2:#fb7185;
+  --ok:#0f9d58; --okbg:#e8f7ee; --no:#d93025; --nobg:#fdecea;
+  --accent:#7c3aed;
+  --r:18px; --sh:0 6px 20px rgba(20,26,43,.07);
+  --safe-b:env(safe-area-inset-bottom,0px);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  font-family:"SF Arabic","Geeza Pro","Segoe UI",Tahoma,system-ui,-apple-system,sans-serif;
+  background:var(--bg); color:var(--ink); direction:rtl; line-height:1.6;
+  font-size:16px; -webkit-font-smoothing:antialiased;
+}
+.app{max-width:520px;margin:0 auto;padding:0 14px calc(84px + var(--safe-b));min-height:100vh}
+button{font-family:inherit;font-size:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.ltr{direction:ltr;unicode-bidi:isolate;font-family:"Segoe UI",system-ui,-apple-system,sans-serif}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:rgba(244,246,251,.92);backdrop-filter:blur(10px);
+  margin:0 -14px;padding:10px 14px 8px;display:flex;align-items:center;gap:10px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:800;font-size:19px}
+.logo{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;color:#fff;font-weight:800;
+  background:linear-gradient(135deg,var(--en),var(--accent) 55%,var(--fr));font-size:17px}
+.top .spacer{flex:1}
+.streak{display:flex;align-items:center;gap:4px;background:#fff;border:1px solid var(--line);
+  padding:5px 10px;border-radius:999px;font-size:13px;font-weight:700;color:#b45309}
+
+/* generic */
+h1{font-size:21px;margin:14px 0 6px;font-weight:800}
+h2{font-size:17px;margin:18px 0 8px;font-weight:800}
+p.sub{color:var(--muted);font-size:14px;margin:0 0 12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh);padding:14px}
+.row{display:flex;align-items:center;gap:10px}
+.grow{flex:1}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+.pill{display:inline-block;padding:3px 10px;border-radius:999px;background:#eef1f8;font-size:12px;font-weight:700;color:#475069}
+.bar{height:8px;border-radius:99px;background:#e9edf6;overflow:hidden}
+.bar>i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--en),var(--accent));transition:width .4s}
+.btn{display:block;width:100%;padding:14px;border-radius:14px;background:var(--ink);color:#fff;font-weight:800;
+  text-align:center;font-size:16px;transition:transform .08s}
+.btn:active{transform:scale(.98)}
+.btn.ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+.btn.blue{background:linear-gradient(135deg,#2563eb,#4f46e5)}
+.btn.rose{background:linear-gradient(135deg,#e11d48,#f43f5e)}
+.btn[disabled]{opacity:.45;pointer-events:none}
+.btn.sm{padding:10px 14px;width:auto;font-size:14px;border-radius:11px}
+.back{display:flex;align-items:center;gap:6px;color:var(--muted);font-weight:700;font-size:14px;padding:12px 0 4px}
+
+/* language cards */
+.langcard{display:flex;align-items:center;gap:12px;margin-bottom:12px;cursor:pointer}
+.flag{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:26px;flex:0 0 auto}
+.flag.en{background:linear-gradient(135deg,#dbeafe,#bfdbfe)}
+.flag.fr{background:linear-gradient(135deg,#ffe4e6,#fecdd3)}
+.langcard .t{font-weight:800;font-size:17px}
+.langcard .d{font-size:12.5px;color:var(--muted)}
+
+/* path */
+.level{margin-bottom:14px;overflow:hidden}
+.level header{display:flex;align-items:center;gap:10px;padding:13px 14px;cursor:pointer}
+.badge{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;font-weight:800;font-size:14px;color:#fff;flex:0 0 auto}
+.lesson{display:flex;align-items:center;gap:11px;padding:12px 14px;border-top:1px solid var(--line);cursor:pointer}
+.lesson .num{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:12.5px;font-weight:800;
+  background:#eef1f8;color:#475069;flex:0 0 auto}
+.lesson.done .num{background:var(--okbg);color:var(--ok)}
+.lesson .lt{font-weight:700;font-size:14.5px}
+.lesson .ls{font-size:12px;color:var(--muted)}
+.lesson .chev{color:#b9c0d4;font-size:18px}
+.testbtn{display:flex;align-items:center;gap:10px;padding:13px 14px;border-top:1px solid var(--line);
+  background:#fbfcff;font-weight:800;font-size:14px;cursor:pointer}
+.testbtn .ic{width:28px;height:28px;border-radius:9px;display:grid;place-items:center;background:#f3e8ff;font-size:15px}
+
+/* lesson */
+.lessonhead{background:linear-gradient(135deg,#1e293b,#312e81);color:#fff;border-radius:20px;padding:16px;margin-top:6px}
+.lessonhead .goal{font-size:13.5px;opacity:.85;margin-top:4px}
+.steps{display:flex;gap:6px;margin-top:12px}
+.steps i{height:5px;border-radius:9px;background:rgba(255,255,255,.25);flex:1}
+.steps i.on{background:#fff}
+.vocab{display:flex;flex-direction:column;gap:9px}
+.vrow{display:flex;align-items:center;gap:10px;padding:11px 12px;background:#fff;border:1px solid var(--line);border-radius:14px}
+.vrow .w{font-weight:800;font-size:16px;direction:ltr;text-align:left}
+.vrow .ar{font-size:13px;color:var(--muted)}
+.vrow .ex{font-size:12.5px;color:#475069;margin-top:2px;direction:ltr;text-align:left}
+.vrow .exar{font-size:12px;color:#8b93a7}
+.play{width:40px;height:40px;border-radius:50%;background:#eef2ff;color:#3b4cca;display:grid;place-items:center;font-size:16px;flex:0 0 auto}
+.play:active{background:#dbe4ff}
+.gram{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px}
+.gram .gt{font-weight:800;margin-bottom:6px;color:var(--accent)}
+.gram .ge{direction:ltr;text-align:left;background:#f7f8fc;border-radius:10px;padding:8px 10px;margin-top:7px;font-size:14px}
+.gram .ge span{display:block;color:var(--muted);font-size:12px;direction:rtl;text-align:right;margin-top:2px}
+
+/* exercises */
+.excard{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px;margin-top:8px}
+.exq{font-weight:800;font-size:16px;margin-bottom:12px}
+.opt{display:block;width:100%;text-align:right;padding:13px 14px;border-radius:13px;border:1.5px solid var(--line);
+  background:#fff;margin-bottom:9px;font-size:15px;transition:.12s}
+.opt.ltr{text-align:left}
+.opt:active{transform:scale(.99)}
+.opt.sel{border-color:#6366f1;background:#eef2ff}
+.opt.ok{border-color:var(--ok);background:var(--okbg);color:#0b6b3d;font-weight:800}
+.opt.bad{border-color:var(--no);background:var(--nobg);color:#a52219}
+.words{display:flex;flex-wrap:wrap;gap:8px;direction:ltr;justify-content:flex-start}
+.word{padding:9px 13px;border-radius:11px;border:1.5px solid var(--line);background:#fff;font-weight:700;font-size:15px}
+.word.used{opacity:.25;pointer-events:none}
+.answerline{min-height:52px;border:1.5px dashed #cbd2e4;border-radius:13px;padding:10px;display:flex;flex-wrap:wrap;gap:7px;margin-bottom:10px;direction:ltr}
+.answerline .word{background:#eef2ff;border-color:#c7d2fe}
+input.txt{width:100%;padding:13px;border-radius:13px;border:1.5px solid var(--line);font-size:16px;direction:ltr;text-align:left}
+.fb{margin-top:10px;padding:11px 13px;border-radius:12px;font-size:14px;font-weight:700}
+.fb.ok{background:var(--okbg);color:#0b6b3d}
+.fb.no{background:var(--nobg);color:#a52219}
+.fb .why{display:block;font-weight:500;color:#475069;margin-top:4px;font-size:13px}
+
+/* review */
+.flash{min-height:210px;border-radius:20px;background:linear-gradient(135deg,#1e293b,#3730a3);color:#fff;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;padding:22px;text-align:center;cursor:pointer}
+.flash .fword{font-size:30px;font-weight:800;direction:ltr}
+.flash .far{font-size:16px;opacity:.85;margin-top:10px}
+.flash .hint{font-size:12px;opacity:.6;margin-top:18px}
+.rate{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:12px}
+.rate button{padding:13px 6px;border-radius:13px;font-weight:800;font-size:14px}
+.rate .r1{background:#fee2e2;color:#b91c1c}
+.rate .r2{background:#fef3c7;color:#92400e}
+.rate .r3{background:#dcfce7;color:#166534}
+
+/* progress */
+.stat{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.stat .s{background:#fff;border:1px solid var(--line);border-radius:16px;padding:13px}
+.stat .n{font-size:22px;font-weight:800}
+.stat .l{font-size:12px;color:var(--muted)}
+.lvlrow{margin-bottom:12px}
+
+/* nav */
+.nav{position:fixed;bottom:0;left:0;right:0;z-index:30;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);
+  border-top:1px solid var(--line);padding:8px 0 calc(8px + var(--safe-b))}
+.nav .in{max-width:520px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr)}
+.nav button{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11px;font-weight:700;color:#8b93a7;padding:4px}
+.nav button .i{font-size:19px;line-height:1}
+.nav button.on{color:var(--ink)}
+
+/* toast + confetti */
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(96px + var(--safe-b));background:#111827;color:#fff;
+  padding:10px 18px;border-radius:999px;font-size:14px;font-weight:700;opacity:0;transition:.25s;z-index:50;pointer-events:none}
+.toast.show{opacity:1}
+.done{text-align:center;padding:24px 10px}
+.done .big{font-size:52px}
+.result{font-size:40px;font-weight:800}
+</style>
+</head>
+<body>
+<div class="app"><div id="app"></div></div>
+<div class="nav" id="nav"></div>
+<div class="toast" id="toast"></div>
+<script>window.DATA_EN = {
+  code: 'en', name: 'الإنجليزية', native: 'English', emoji: '🇬🇧',
+  tagline: 'من أول Hello لحد محادثة كاملة',
+  alphabet: {
+    intro: '٢٦ حرف. كل حرف له اسم بنقوله (زي «إيه» للحرف A) وصوت بننطقه جوه الكلمة. اضغط على الحرف تسمع اسمه، وعلى الكلمة تسمع الصوت في كلمة حقيقية.',
+    letters: [
+      { l: 'A a', sound: 'إيه /eɪ/', ex: 'apple', ar: 'تفاحة' },
+      { l: 'B b', sound: 'بي /biː/', ex: 'book', ar: 'كتاب' },
+      { l: 'C c', sound: 'سي /siː/', ex: 'cat', ar: 'قطة' },
+      { l: 'D d', sound: 'دي /diː/', ex: 'door', ar: 'باب' },
+      { l: 'E e', sound: 'إي /iː/', ex: 'egg', ar: 'بيضة' },
+      { l: 'F f', sound: 'إف /ef/', ex: 'fish', ar: 'سمكة' },
+      { l: 'G g', sound: 'جي /dʒiː/', ex: 'go', ar: 'يذهب' },
+      { l: 'H h', sound: 'إيتش /eɪtʃ/', ex: 'house', ar: 'بيت' },
+      { l: 'I i', sound: 'آي /aɪ/', ex: 'in', ar: 'في' },
+      { l: 'J j', sound: 'جيه /dʒeɪ/', ex: 'jam', ar: 'مربى' },
+      { l: 'K k', sound: 'كيه /keɪ/', ex: 'key', ar: 'مفتاح' },
+      { l: 'L l', sound: 'إل /el/', ex: 'leg', ar: 'رِجل' },
+      { l: 'M m', sound: 'إم /em/', ex: 'milk', ar: 'لبن' },
+      { l: 'N n', sound: 'إن /en/', ex: 'name', ar: 'اسم' },
+      { l: 'O o', sound: 'أو /əʊ/', ex: 'orange', ar: 'برتقالة' },
+      { l: 'P p', sound: 'بي /piː/', ex: 'pen', ar: 'قلم' },
+      { l: 'Q q', sound: 'كيو /kjuː/', ex: 'queen', ar: 'ملكة' },
+      { l: 'R r', sound: 'آر /ɑː/', ex: 'red', ar: 'أحمر' },
+      { l: 'S s', sound: 'إس /es/', ex: 'sun', ar: 'شمس' },
+      { l: 'T t', sound: 'تي /tiː/', ex: 'tea', ar: 'شاي' },
+      { l: 'U u', sound: 'يو /juː/', ex: 'up', ar: 'فوق' },
+      { l: 'V v', sound: 'ڤي /viː/', ex: 'very', ar: 'جدًا' },
+      { l: 'W w', sound: 'دبل يو /ˈdʌbljuː/', ex: 'water', ar: 'ميّة' },
+      { l: 'X x', sound: 'إكس /eks/', ex: 'box', ar: 'صندوق' },
+      { l: 'Y y', sound: 'واي /waɪ/', ex: 'yes', ar: 'أيوه' },
+      { l: 'Z z', sound: 'زِد /zed/', ex: 'zoo', ar: 'حديقة حيوان' }
+    ],
+    combos: [
+      { l: 'sh', sound: '/ʃ/', ex: 'sheep', ar: 'خروف — زي «ش»' },
+      { l: 'ch', sound: '/tʃ/', ex: 'chair', ar: 'كرسي — زي «تش»' },
+      { l: 'th', sound: '/θ/ /ð/', ex: 'three / this', ar: 'تلاتة / ده — لسانك بين الأسنان' },
+      { l: 'ph', sound: '/f/', ex: 'phone', ar: 'تليفون — تنطق «ف»' },
+      { l: 'ee', sound: '/iː/', ex: 'see', ar: 'يشوف — «إي» طويلة' },
+      { l: 'oo', sound: '/uː/', ex: 'food', ar: 'أكل — «أو» طويلة' },
+      { l: 'ai', sound: '/eɪ/', ex: 'rain', ar: 'مطر — «إيه»' },
+      { l: 'ou', sound: '/aʊ/', ex: 'house', ar: 'بيت — «آو»' },
+      { l: 'igh', sound: '/aɪ/', ex: 'night', ar: 'ليل — «آي»' },
+      { l: 'ck', sound: '/k/', ex: 'back', ar: 'ورا — «ك»' },
+      { l: 'ng', sound: '/ŋ/', ex: 'sing', ar: 'يغني — «ن» من الأنف' },
+      { l: 'qu', sound: '/kw/', ex: 'quick', ar: 'سريع — «كو»' }
+    ],
+    notes: [
+      { t: 'الحرف مش دايمًا صوته', d: 'الإنجليزي مش زي العربي: الحرف بيتنطق بشكل مختلف حسب الكلمة. عشان كده بنتعلم الكلمة بصوتها، مش حرف حرف.' },
+      { t: 'حروف ساكنة', d: 'في كلمات زي write وknow وnight الحرف الأول أو الوسط مش بيتنطق خالص. اسمع الكلمة كاملة وركّز على اللي بيتنطق.' },
+      { t: 'حرف e في آخر الكلمة', d: 'غالبًا مش بيتنطق، لكنه بيطوّل الحركة اللي قبله: mad → made، bit → bite.' }
+    ]
+  },
+  levels: [
+    {
+      id: 'a1', code: 'A1', title: 'البداية المطلقة', subtitle: 'أول كلمات وجمل كاملة',
+      lessons: [
+        {
+          id: 'en-a1-1', title: 'التحيات والتعريف بالنفس', en: 'Greetings & introductions',
+          goal: 'تسلّم على حد وتعرّف نفسك في ٤ جمل',
+          vocab: [
+            { t: 'hello', ar: 'أهلاً / مرحباً', ipa: '/həˈləʊ/', ex: 'Hello, my name is Ali.', exAr: 'أهلاً، اسمي علي.' },
+            { t: 'good morning', ar: 'صباح الخير', ipa: '/ɡʊd ˈmɔːnɪŋ/', ex: 'Good morning, Sara.', exAr: 'صباح الخير يا سارة.' },
+            { t: 'my name is', ar: 'اسمي', ipa: '/maɪ neɪm ɪz/', ex: 'My name is Hany.', exAr: 'اسمي هاني.' },
+            { t: 'nice to meet you', ar: 'تشرّفنا بمعرفتك', ipa: '/naɪs tə miːt juː/', ex: 'Nice to meet you, Mona.', exAr: 'تشرّفنا بمعرفتك يا منى.' },
+            { t: 'How are you?', ar: 'إزيك؟ / إزاي حالك؟', ipa: '/haʊ ɑː juː/', ex: 'Hello, how are you?', exAr: 'أهلاً، إزيك؟' },
+            { t: "I'm fine, thank you", ar: 'أنا بخير، شكراً', ipa: '/aɪm faɪn θæŋk juː/', ex: "I'm fine, thank you. And you?", exAr: 'أنا بخير، شكراً. وأنت؟' },
+            { t: 'goodbye', ar: 'مع السلامة', ipa: '/ɡʊdˈbaɪ/', ex: 'Goodbye, see you tomorrow.', exAr: 'مع السلامة، أشوفك بكرة.' }
+          ],
+          grammar: {
+            title: 'فعل be: am / is / are',
+            body: 'أهم فعل في الإنجليزي، ومعناه «يكون». بيتغير حسب الفاعل: I am، you are، he/she/it is، we/they are. في الكلام بنختصره: I am = I\'m، you are = you\'re، he is = he\'s. والنفي بنحط not بعد الفعل: I am not، she is not = she isn\'t.',
+            examples: [
+              { t: "I'm from Egypt.", ar: 'أنا من مصر.' },
+              { t: 'She is a teacher.', ar: 'هي مدرّسة.' },
+              { t: 'We are ready.', ar: 'إحنا جاهزين.' }
+            ]
+          },
+          exercises: [
+            { t: 'mcq', q: 'إيه معنى «good morning»؟', ltr: false, options: ['صباح الخير', 'مع السلامة', 'إزيك', 'شكراً'], a: 0, why: 'good = كويس، morning = الصبح.' },
+            { t: 'listen', say: 'My name is Sara.', q: 'اسمع واختار الجملة اللي سمعتها', options: ['My name is Sara.', 'My name is Hany.', 'Nice to meet you.'], a: 0, why: 'ركّز على الاسم في آخر الجملة.' },
+            { t: 'order', q: 'رتّب الكلمات عشان تعرّف نفسك', words: ['name', 'My', 'is', 'Ali'], a: 'My name is Ali' },
+            { t: 'type', q: 'اكتب بالإنجليزي: اسمي هاني.', a: 'My name is Hany', accept: ['my name is hany.', 'i am hany', "i'm hany"], hint: 'My name is …' },
+            { t: 'mcq', q: 'حد قالك «How are you?» — ترد بإيه؟', ltr: true, options: ["I'm fine, thank you.", 'My name is Sara.', 'Goodbye.'], a: 0, why: 'السؤال عن الحال، فالرد عن الحال.' }
+          ]
+        },
+        {
+          id: 'en-a1-2', title: 'الأرقام والحروف', en: 'Numbers & the alphabet',
+          goal: 'تقول رقم تليفونك وسنّك وتتهجّى اسمك',
+          vocab: [
+            { t: 'one, two, three', ar: 'واحد، اتنين، تلاتة', ex: 'One, two, three.', exAr: 'واحد، اتنين، تلاتة.' },
+            { t: 'four, five, six', ar: 'أربعة، خمسة، ستة', ex: 'I have five books.', exAr: 'عندي خمسة كتب.' },
+            { t: 'seven, eight, nine, ten', ar: 'سبعة، تمانية، تسعة، عشرة', ex: 'She is nine.', exAr: 'هي عندها تسع سنين.' },
+            { t: 'How old are you?', ar: 'عندك كام سنة؟', ex: "How old are you? I'm thirty.", exAr: 'عندك كام سنة؟ عندي تلاتين.' },
+            { t: 'phone number', ar: 'رقم التليفون', ex: 'My phone number is 0100 000 0000.', exAr: 'رقم تليفوني هو ٠١٠٠...' },
+            { t: 'Can you spell it?', ar: 'تقدر تتهجّاه؟', ex: 'Can you spell your name?', exAr: 'تقدر تتهجّى اسمك؟' }
+          ],
+          grammar: {
+            title: 'السؤال بـ How',
+            body: 'كلمة How بتبدأ أسئلة كتير: How old are you? (كام سنة)، How are you? (إزيك)، How much? (بكام). الترتيب: أداة السؤال + be + الفاعل. ورقم التليفون بنقوله رقم رقم: «oh one oh oh» بدل الصفر في الكلام السريع.',
+            examples: [
+              { t: 'How old is your brother?', ar: 'أخوك عنده كام سنة؟' },
+              { t: 'My number is 0123 456 7890.', ar: 'رقمي ٠١٢٣...' }
+            ]
+          },
+          exercises: [
+            { t: 'mcq', q: 'إيه الرقم اللي معناه «سبعة»؟', ltr: true, options: ['seven', 'six', 'nine'], a: 0, why: 'seven = ٧، six = ٦، nine = ٩.' },
+            { t: 'listen', say: 'How old are you?', q: 'اسمع واختار', options: ['How old are you?', 'How are you?', 'What is your name?'], a: 0 },
+            { t: 'order', q: 'رتّب السؤال', words: ['old', 'How', 'you', 'are'], a: 'How old are you' },
+            { t: 'type', q: 'اكتب الرقم ٨ بالحروف', a: 'eight', hint: 'e _ _ _ _ t' },
+            { t: 'mcq', q: 'عايز تعرف سن حد، تسأله إزاي؟', ltr: true, options: ['How old are you?', 'How are you?', 'How much is it?'], a: 0 }
+          ]
+        },
+        {
+          id: 'en-a1-3', title: 'الضمائر وفعل be في النفي والسؤال', en: 'Pronouns, negatives & questions',
+          goal: 'تنفي وتسأل بفعل be من غير غلط',
+          vocab: [
+            { t: 'I / you / he / she', ar: 'أنا / أنت / هو / هي', ex: 'She is my sister.', exAr: 'هي أختي.' },
+            { t: 'we / they / it', ar: 'إحنا / هما / هو (لغير العاقل)', ex: 'They are students.', exAr: 'هما طلبة.' },
+            { t: 'not', ar: 'مش / لا', ex: "I'm not tired.", exAr: 'أنا مش تعبان.' },
+            { t: 'yes / no', ar: 'أيوه / لا', ex: 'Yes, I am. No, I am not.', exAr: 'أيوه. لا.' },
+            { t: 'this / that', ar: 'ده / ده (بعيد)', ex: 'This is my bag.', exAr: 'دي شنطتي.' },
+            { t: 'Who is ...?', ar: 'مين ...؟', ex: 'Who is that man?', exAr: 'مين الراجل ده؟' }
+          ],
+          grammar: {
+            title: 'النفي والسؤال بـ be',
+            body: 'النفي: بتحط not بعد am/is/are — She is not here = She isn\'t here. السؤال: بتقدّم الفعل على الفاعل — You are ready → Are you ready? الإجابة القصيرة: Yes, I am / No, I\'m not. متقولش «Yes, I\'m» في نهاية الجملة.',
+            examples: [
+              { t: 'Are you a doctor? — No, I am not.', ar: 'أنت دكتور؟ — لا.' },
+              { t: 'It is not cold today.', ar: 'الجو مش بارد النهاردة.' }
+            ]
+          },
+          exercises: [
+            { t: 'mcq', q: 'إيه التصريف الصح: «She ___ a nurse.»', ltr: true, options: ['is', 'are', 'am'], a: 0, why: 'he/she/it معاها is.' },
+            { t: 'mcq', q: 'إزاي تنفي «He is here»؟', ltr: true, options: ['He is not here.', 'He not is here.', 'He does not here.'], a: 0 },
+            { t: 'order', q: 'رتّب السؤال', words: ['you', 'Are', 'ready', '?'], a: 'Are you ready ?' },
+            { t: 'type', q: 'اكتب: هي مش مدرّسة.', a: 'She is not a teacher', accept: ["she isn't a teacher", 'she is not a teacher.'], hint: 'She is not …' },
+            { t: 'listen', say: 'They are not students.', q: 'اسمع واختار', options: ['They are not students.', 'They are students.', 'We are not students.'], a: 0 }
+          ]
+        },
+        {
+          id: 'en-a1-4', title: 'العائلة والأشخاص', en: 'Family & people',
+          goal: 'تتكلم عن عيلتك وملكيتك',
+          vocab: [
+            { t: 'mother / father', ar: 'أم / أب', ex: 'My mother is a doctor.', exAr: 'أمي دكتورة.' },
+            { t: 'brother / sister', ar: 'أخ / أخت', ex: 'I have two brothers.', exAr: 'عندي أخين.' },
+            { t: 'son / daughter', ar: 'ابن / بنت', ex: 'Their son is five.', exAr: 'ابنهم عنده خمس سنين.' },
+            { t: 'wife / husband', ar: 'مرات / جوز', ex: 'My wife works here.', exAr: 'مراتي بتشتغل هنا.' },
+            { t: 'friend', ar: 'صاحب', ex: 'He is my best friend.', exAr: 'هو أعز أصحابي.' },
+            { t: 'have / has', ar: 'عندي / عنده', ex: 'She has a big family.', exAr: 'عندها عيلة كبيرة.' }
+          ],
+          grammar: {
+            title: 'الملكية: my / your / his / her',
+            body: 'بنحط كلمة الملكية قبل الاسم: my (بتاعي)، your (بتاعك)، his (بتاعه)، her (بتاعها)، our (بتاعنا)، their (بتاعهم). وبنستخدم have مع I/you/we/they و has مع he/she/it.',
+            examples: [
+              { t: 'Her brother is a teacher.', ar: 'أخوها مدرّس.' },
+              { t: 'We have a small house.', ar: 'عندنا بيت صغير.' }
+            ]
+          },
+          exercises: [
+            { t: 'mcq', q: '«أختي» بالإنجليزي إيه؟', ltr: true, options: ['my sister', 'my brother', 'her sister'], a: 0 },
+            { t: 'mcq', q: 'اختار: «He ___ two sons.»', ltr: true, options: ['has', 'have', 'is'], a: 0 },
+            { t: 'order', q: 'رتّب الجملة', words: ['is', 'mother', 'My', 'a', 'teacher'], a: 'My mother is a teacher' },
+            { t: 'type', q: 'اكتب: عندي أخت.', a: 'I have a sister', accept: ['i have one sister'], hint: 'I have …' },
+            { t: 'listen', say: 'Her father is a doctor.', q: 'اسمع واختار', options: ['Her father is a doctor.', 'His father is a doctor.', 'Her brother is a doctor.'], a: 0 }
+          ]
+        },
+        {
+          id: 'en-a1-5', title: 'الأشياء اليومية و a / an / the', en: 'Everyday objects & articles',
+          goal: 'تسمّي الحاجات اللي حواليك وتستخدم أدوات التعريف',
+          vocab: [
+            { t: 'a book / an apple', ar: 'كتاب / تفاحة', ex: 'I have a book and an apple.', exAr: 'عندي كتاب وتفاحة.' },
+            { t: 'the', ar: 'الـ (للتعريف)', ex: 'The book is on the table.', exAr: 'الكتاب على الترابيزة.' },
+            { t: 'table / chair', ar: 'ترابيزة / كرسي', ex: 'The chair is broken.', exAr: 'الكرسي مكسور.' },
+            { t: 'phone / key / bag', ar: 'تليفون / مفتاح / شنطة', ex: 'Where is my phone?', exAr: 'فين تليفوني؟' },
+            { t: 'this / these', ar: 'ده / دول', ex: 'These books are new.', exAr: 'الكتب دي جديدة.' },
+            { t: 'there is / there are', ar: 'فيه', ex: 'There is a pen on the desk.', exAr: 'فيه قلم على المكتب.' }
+          ],
+          grammar: {
+            title: 'a / an / the والجمع',
+            body: 'a قبل الكلمة اللي بتبدأ بصوت ساكن (a book)، و an قبل صوت متحرك (an apple, an hour). the لما الحاجة معروفة أو اتكلمنا عنها قبل كده. الجمع: بنزود s غالبًا (book → books) وبنحول a إلى nothing: books, not a books.',
+            examples: [
+              { t: 'There are three chairs.', ar: 'فيه تلات كراسي.' },
+              { t: 'The keys are in the bag.', ar: 'المفاتيح في الشنطة.' }
+            ]
+          },
+          exercises: [
+            { t: 'mcq', q: 'اختار الصح: «I need ___ umbrella.»', ltr: true, options: ['an', 'a', 'the'], a: 0, why: 'umbrella بتبدأ بصوت متحرك /ʌ/ فبنستخدم an.' },
+            { t: 'mcq', q: 'إيه جمع «chair»؟', ltr: true, options: ['chairs', 'chairies', 'a chairs'], a: 0 },
+            { t: 'order', q: 'رتّب الجملة', words: ['are', 'There', 'books', 'two'], a: 'There are two books' },
+            { t: 'type', q: 'اكتب: فيه تفاحة على الترابيزة.', a: 'There is an apple on the table', accept: ["there's an apple on the table"], hint: 'There is …' },
+            { t: 'listen', say: 'Where is my phone?', q: 'اسمع واختار', options: ['Where is my phone?', 'Where is my key?', 'What is my phone?'], a: 0 }
+          ]
+        },
+        {
+          id: 'en-a1-6', title: 'الألوان والصفات والجملة البسيطة', en: 'Colours, adjectives & simple sentences',
+          goal: 'توصف حاجة بجملة كاملة',
+          vocab: [
+            { t: 'red / blue / green', ar: 'أحمر / أزرق / أخضر', ex: 'My car is red.', exAr: 'عربيتي حمرا.' },
+            { t: 'black / white / yellow', ar: 'أسود / أبيض / أصفر', ex: 'I like the black bag.', exAr: 'أنا بحب الشنطة السودة.' },
+            { t: 'big / small', ar: 'كبير / صغير', ex: 'This is a small room.', exAr: 'دي أوضة صغيرة.' },
+            { t: 'new / old', ar: 'جديد / قديم', ex: 'My phone is new.', exAr: 'تليفوني جديد.' },
+            { t: 'good / bad', ar: 'كويس / وحش', ex: 'The food is good.', exAr: 'الأكل كويس.' },
+            { t: 'very', ar: 'جدًا', ex: 'It is very cold today.', exAr: 'الجو بارد جدًا النهاردة.' }
+          ],
+          grammar: {
+            title: 'الصفة قبل الاسم',
+            body: 'في الإنجليزي الصفة بتجي قبل الاسم، عكس العربي: «عربية حمرا» = a red car. والصفة مبتتغيرش مع الجمع: red cars، مش reds cars. ولو الصفة بعد فعل be بتيجي بعد الفعل: The car is red.',
+            examples: [
+              { t: 'She has a big white car.', ar: 'عندها عربية بيضا كبيرة.' },
+              { t: 'The rooms are very small.', ar: 'الأوض صغيرة جدًا.' }
+            ]
+          },
+          exercises: [
+            { t: 'mcq', q: 'إزاي تقول «عربية صغيرة»؟', ltr: true, options: ['a small car', 'a car small', 'small a car'], a: 0 },
+            { t: 'mcq', q: 'اختار الصح: «The books ___ new.»', ltr: true, options: ['are', 'is', 'be'], a: 0 },
+            { t: 'order', q: 'رتّب الجملة', words: ['is', 'car', 'My', 'red'], a: 'My car is red' },
+            { t: 'type', q: 'اكتب: الأكل كويس جدًا.', a: 'The food is very good', accept: ['the food is very good.'], hint: 'The food is very …' },
+            { t: 'listen', say: 'This is a big white house.', q: 'اسمع واختار', options: ['This is a big white house.', 'This is a small white house.', 'This is a big black house.'], a: 0 }
+          ]
+        }
+      ]
+    },
+    {
+      id: 'a2', code: 'A2', title: 'الحياة اليومية', subtitle: 'روتين، وقت، ماضي، سوق',
+      lessons: [
+        {
+          id: 'en-a2-1', title: 'الروتين اليومي والمضارع البسيط', en: 'Daily routine & present simple',
+          goal: 'تحكي يومك من الصحيان للنوم',
+          vocab: [
+            { t: 'wake up', ar: 'أصحى', ex: 'I wake up at six.', exAr: 'أصحى الساعة ستة.' },
+            { t: 'have breakfast', ar: 'أفطر', ex: 'She has breakfast at home.', exAr: 'هي بتفطر في البيت.' },
+            { t: 'go to work', ar: 'أروح الشغل', ex: 'He goes to work by bus.', exAr: 'هو بيروح الشغل بالأتوبيس.' },
+            { t: 'finish', ar: 'أخلّص', ex: 'I finish at five.', exAr: 'بخلّص الساعة خمسة.' },
+            { t: 'always / usually / sometimes', ar: 'دايمًا / عادةً / أحيانًا', ex: 'I usually sleep early.', exAr: 'عادةً بنام بدري.' },
+            { t: 'never', ar: 'أبدًا', ex: 'She never drinks coffee.', exAr: 'هي أبدًا مش بتشرب قهوة.' }
+          ],
+          grammar: {
+            title: 'المضارع البسيط + he/she/it',
+            body: 'للحاجات المتكررة. مع I/you/we/they الفعل زي ما هو، ومع he/she/it بنزود s: I work → he works، I go → he goes، I study → he studies. النفي والسؤال بـ do/does: I don\'t work، he doesn\'t work، Do you work? Does she work?',
+            examples: [
+              { t: 'She works in a bank.', ar: 'هي بتشتغل في بنك.' },
+              { t: 'Do you speak English?', ar: 'بتتكلم إنجليزي؟' }
+            ]
+          },
+          exercises: [
+            { t: 'mcq', q: 'اختار الصح: «He ___ to work by car.»', ltr: true, options: ['goes', 'go', 'going'], a: 0, why: 'مع he بنزود s/es: go → goes.' },
+            { t: 'mcq', q: 'إزاي تنفي: «I like coffee»؟', ltr: true, options: ["I don't like coffee.", 'I not like coffee.', "I doesn't like coffee."], a: 0 },
+            { t: 'order', q: 'رتّب الجملة', words: ['up', 'wake', 'I', 'six', 'at'], a: 'I wake up at six' },
+            { t: 'type', q: 'اكتب: هي بتشتغل في بنك.', a: 'She works in a bank', accept: ['she works in a bank.'], hint: 'She works …' },
+            { t: 'listen', say: 'I usually finish at five.', q: 'اسمع واختار', options: ['I usually finish at five.', 'I always finish at four.', 'I sometimes finish at five.'], a: 0 }
+          ]
+        },
+        {
+          id: 'en-a2-2', title: 'الوقت والمواعيد', en: 'Time & appointments',
+          goal: 'تقول الساعة وتحدد ميعاد',
+          vocab: [
+            { t: "It's three o'clock", ar: 'الساعة تلاتة', ex: "It's three o'clock now.", exAr: 'الساعة تلاتة دلوقتي.' },
+            { t: 'half past / quarter past', ar: 'والنص / والربع', ex: "It's half past six.", exAr: 'الساعة ستة ونص.' },
+            { t: 'at / on / in', ar: 'في (للوقت/اليوم/الشهر)', ex: 'At 7, on Monday, in July.', exAr: 'الساعة ٧، يوم الاتنين، في يوليو.' },
+            { t: 'today / tomorrow / yesterday', ar: 'النهاردة / بكرة / إمبارح', ex: 'See you tomorrow at ten.', exAr: 'أشوفك بكرة الساعة عشرة.' },
+            { t: 'meeting', ar: 'اجتماع', ex: 'The meeting is at nine.', exAr: 'الاجتماع الساعة تسعة.' },
+            { t: 'What time ...?', ar: 'الساعة كام ...؟', ex: 'What time is the meeting?', exAr: 'الاجتماع الساعة كام؟' }
+          ],
+          grammar: {
+            title: 'at / on / in للوقت',
+            body: 'at للساعة (at 7 o\'clock)، on لليوم والتاريخ (on Monday, on 5 May)، in للشهر والسنة والفترة (in July, in 2026, in the morning). استثناء: at night. وفي السؤال بنبدأ بـ What time …؟',
+            examples: [
+              { t: 'The class is on Tuesday at 9.', ar: 'الحصة يوم التلات الساعة ٩.' },
+              { t: 'I work in the morning.', ar: 'بشتغل الصبح.' }
+            ]
+          },
+          exercises: [
+            { t: 'mcq', q: 'اختار الصح: «The meeting is ___ Monday.»', ltr: true, options: ['on', 'at', 'in'], a: 0 },
+            { t: 'mcq', q: '«٦ ونص» بالإنجليزي إيه؟', ltr: true, options: ['half past six', 'half six past', 'six half'], a: 0 },
+            { t: 'order', q: 'رتّب السؤال', words: ['time', 'What', 'the', 'is', 'meeting', '?'], a: 'What time is the meeting ?' },
+            { t: 'type', q: 'اكتب: أشوفك بكرة الساعة عشرة.', a: 'See you tomorrow at ten', accept: ['see you tomorrow at 10'], hint: 'See you tomorrow …' },
+            { t: 'listen', say: "It's half past eight.", q: 'اسمع واختار الوقت', options: ['8:30', '9:30', '8:15'], a: 0 }
+          ]
+        },
+        {
+          id: 'en-a2-3', title: 'الماضي البسيط', en: 'Past simple',
+          goal: 'تحكي حاجة حصلت إمبارح',
+          vocab: [
+            { t: 'worked / played', ar: 'اشتغلت / لعبت', ex: 'I worked all day yesterday.', exAr: 'اشتغلت طول اليوم إمبارح.' },
+            { t: 'went / saw / ate', ar: 'رحت / شفت / أكلت', ex: 'We went to the market and ate fish.', exAr: 'رُحنا السوق وأكلنا سمك.' },
+            { t: 'was / were', ar: 'كان / كانوا', ex: 'She was tired last night.', exAr: 'هي كانت تعبانة إمبارح بالليل.' },
+            { t: 'yesterday / last week', ar: 'إمبارح / الأسبوع اللي فات', ex: 'I saw him last week.', exAr: 'شُفته الأسبوع اللي فات.' },
+            { t: 'did / did not', ar: 'عمل (للسؤال) / ما عملش', ex: "I didn't go to work.", exAr: 'مرُحتش الشغل.' },
+            { t: 'ago', ar: 'من ... فات', ex: 'They left two hours ago.', exAr: 'هم مشيوا من ساعتين.' }
+          ],
+          grammar: {
+            title: 'الماضي: -ed والأفعال الشاذة',
+            body: 'الأفعال العادية بنزود ed: work → worked، play → played. فيه أفعال شاذة لازم تحفظها: go → went، see → saw، eat → ate، have → had، take → took. النفي والسؤال بـ did والفعل يرجع لأصله: I didn\'t go، Did you go?',
+            examples: [
+              { t: 'Did you call him? — Yes, I did.', ar: 'كلمته؟ — أيوه.' },
+              { t: 'We were at home yesterday.', ar: 'كنا في البيت إمبارح.' }
+            ]
+          },
+          exercises: [
+            { t: 'mcq', q: 'إيه ماضي «go»؟', ltr: true, options: ['went', 'goed', 'gone'], a: 0 },
+            { t: 'mcq', q: 'اختار الصح: «I ___ to the market yesterday.»', ltr: true, options: ['went', 'go', 'goes'], a: 0 },
+            { t: 'order', q: 'رتّب الجملة', words: ['was', 'She', 'yesterday', 'tired'], a: 'She was tired yesterday' },
+            { t: 'type', q: 'اكتب: ما رُحتش الشغل إمبارح.', a: "I didn't go to work yesterday", accept: ['i did not go to work yesterday'], hint: "I didn't …" },
+            { t: 'listen', say: 'We were at home last night.', q: 'اسمع واختار', options: ['We were at home last night.', 'We are at home last night.', 'We went home last night.'], a: 0 }
+          ]
+        },
+        {
+          id: 'en-a2-4', title: 'الأكل والمطعم', en: 'Food & restaurants',
+          goal: 'تطلب أكل وتتكلم عن الكمية',
+          vocab: [
+            { t: 'menu', ar: 'قائمة الأكل', ex: 'Can I see the menu, please?', exAr: 'ممكن أشوف المنيو لو سمحت؟' },
+            { t: 'I would like', ar: 'أنا عايز (بأدب)', ex: "I'd like a chicken sandwich.", exAr: 'عايز ساندوتش فراخ.' },
+            { t: 'water / bread / rice', ar: 'ميّة / عيش / رز', ex: 'Some water, please.', exAr: 'شوية ميّة لو سمحت.' },
+            { t: 'some / any', ar: 'شوية / أي (في النفي والسؤال)', ex: "I don't have any money.", exAr: 'معايايش فلوس.' },
+            { t: 'the bill', ar: 'الحساب', ex: 'Can we have the bill?', exAr: 'ممكن الحساب؟' },
+            { t: 'delicious', ar: 'لذيذ', ex: 'The food was delicious.', exAr: 'الأكل كان لذيذ.' }
+          ],
+          grammar: {
+            title: 'some / any والطلب بأدب',
+            body: 'some في الإيجابي (I have some bread)، any في النفي والسؤال (I don\'t have any bread / Do you have any bread?). والطلب بأدب بـ I would like = I\'d like، أو Can I have …? بلاش «I want» لوحدها، بتبان قليلة الأدب.',
+            examples: [
+              { t: "I'd like some rice, please.", ar: 'عايز شوية رز لو سمحت.' },
+              { t: 'Do you have any tea?', ar: 'عندكم شاي؟' }
+            ]
+          },
+          exercises: [
+            { t: 'mcq', q: 'إزاي تطلب أكل بأدب؟', ltr: true, options: ["I'd like a sandwich, please.", 'I want sandwich now.', 'Give me sandwich.'], a: 0 },
+            { t: 'mcq', q: 'اختار الصح: «I don\'t have ___ milk.»', ltr: true, options: ['any', 'some', 'a'], a: 0 },
+            { t: 'order', q: 'رتّب الجملة', words: ['the', 'Can', 'bill', 'we', 'have', '?'], a: 'Can we have the bill ?' },
+            { t: 'type', q: 'اكتب: الأكل كان لذيذ.', a: 'The food was delicious', accept: ['the food was delicious.'], hint: 'The food was …' },
+            { t: 'listen', say: "I'd like some water, please.", q: 'اسمع واختار', options: ["I'd like some water, please.", 'I like some water, please.', "I'd like some tea, please."], a: 0 }
+          ]
+        },
+        {
+          id: 'en-a2-5', title: 'التسوق والأسعار', en: 'Shopping & prices',
+          goal: 'تسأل عن السعر وتفاصل شوية',
+          vocab: [
+            { t: 'How much is it?', ar: 'بكام؟', ex: 'How much is this shirt?', exAr: 'القميص ده بكام؟' },
+            { t: 'expensive / cheap', ar: 'غالي / رخيص', ex: 'This one is too expensive.', exAr: 'ده غالي أوي.' },
+            { t: 'size', ar: 'مقاس', ex: 'Do you have a bigger size?', exAr: 'عندكم مقاس أكبر؟' },
+            { t: 'try on', ar: 'أقيس', ex: 'Can I try it on?', exAr: 'ممكن أقيسه؟' },
+            { t: 'cash / card', ar: 'كاش / كارت', ex: 'I will pay by card.', exAr: 'هدفع بالكارت.' },
+            { t: 'discount', ar: 'خصم', ex: 'Is there a discount?', exAr: 'فيه خصم؟' }
+          ],
+          grammar: {
+            title: 'المقارنة: -er و more',
+            body: 'الصفة القصيرة بتاخد er + than: cheaper than، bigger than. الصفة الطويلة بتاخد more: more expensive than. والتفضيل: the cheapest، the most expensive. some / one / ones بدل تكرار الاسم: this one، the red ones.',
+            examples: [
+              { t: 'This bag is cheaper than that one.', ar: 'الشنطة دي أرخص من دي.' },
+              { t: 'It is the most expensive shop here.', ar: 'ده أغلى محل هنا.' }
+            ]
+          },
+          exercises: [
+            { t: 'mcq', q: 'إزاي تسأل عن السعر؟', ltr: true, options: ['How much is it?', 'How many is it?', 'How old is it?'], a: 0 },
+            { t: 'mcq', q: 'اختار الصح: «This phone is ___ than that one.»', ltr: true, options: ['cheaper', 'more cheap', 'cheapest'], a: 0 },
+            { t: 'order', q: 'رتّب الجملة', words: ['I', 'it', 'try', 'Can', 'on', '?'], a: 'Can I try it on ?' },
+            { t: 'type', q: 'اكتب: هدفع بالكارت.', a: 'I will pay by card', accept: ["i'll pay by card", 'i will pay with card'], hint: 'I will pay …' },
+            { t: 'listen', say: 'Do you have a bigger size?', q: 'اسمع واختار', options: ['Do you have a bigger size?', 'Do you have a smaller size?', 'Do you have a better price?'], a: 0 }
+          ]
+        },
+        {
+          id: 'en-a2-6', title: 'السكن والمدينة والاتجاهات', en: 'Home, city & directions',
+          goal: 'تلاقي مكان وتسأل عن الطريق',
+          vocab: [
+            { t: 'flat / house', ar: 'شقة / بيت', ex: 'I live in a small flat.', exAr: 'ساكن في شقة صغيرة.' },
+            { t: 'near / far', ar: 'قريب / بعيد', ex: 'The bank is near the school.', exAr: 'البنك قريب من المدرسة.' },
+            { t: 'next to / between', ar: 'جنب / بين', ex: 'The shop is between the bank and the café.', exAr: 'المحل بين البنك والكافيه.' },
+            { t: 'turn left / right', ar: 'خُد شمال / يمين', ex: 'Turn left at the traffic light.', exAr: 'خُد شمال عند الإشارة.' },
+            { t: 'go straight', ar: 'امشي على طول', ex: 'Go straight for two minutes.', exAr: 'امشي على طول دقيقتين.' },
+            { t: 'Where is ...?', ar: 'فين ...؟', ex: 'Where is the pharmacy?', exAr: 'فين الصيدلية؟' }
+          ],
+          grammar: {
+            title: 'there is / there are وحروف المكان',
+            body: 'there is للمفرد (There is a bank near here) و there are للجمع (There are two shops). حروف المكان: in، on، next to، between، opposite، behind، in front of. بنستخدمها قبل المكان مباشرة.',
+            examples: [
+              { t: 'There are two pharmacies on this street.', ar: 'فيه صيدليتين في الشارع ده.' },
+              { t: 'The café is opposite the mosque.', ar: 'الكافيه قدام الجامع.' }
+            ]
+          },
+          exercises: [
+            { t: 'mcq', q: 'اختار الصح: «___ two banks near my house.»', ltr: true, options: ['There are', 'There is', 'It is'], a: 0 },
+            { t: 'mcq', q: '«جنب البنك» بالإنجليزي إيه؟', ltr: true, options: ['next to the bank', 'next the bank', 'on the bank'], a: 0 },
+            { t: 'order', q: 'رتّب السؤال', words: ['is', 'Where', 'the', 'pharmacy', '?'], a: 'Where is the pharmacy ?' },
+            { t: 'type', q: 'اكتب: خُد شمال عند الإشارة.', a: 'Turn left at the traffic light', accept: ['turn left at the traffic lights'], hint: 'Turn left …' },
+            { t: 'listen', say: 'Go straight and turn right.', q: 'اسمع واختار', options: ['Go straight and turn right.', 'Go straight and turn left.', 'Go back and turn right.'], a: 0 }
+          ]
+        }
+      ]
+    }
+  ]
+};
+
+window.DATA_EN.levels = window.DATA_EN.levels.concat([
+  {
+    id: 'b1', code: 'B1', title: 'التواصل المستقل', subtitle: 'أزمنة مركبة ومحادثات حقيقية',
+    lessons: [
+      {
+        id: 'en-b1-1', title: 'المضارع التام', en: 'Present perfect',
+        goal: 'تتكلم عن تجارب وحاجات لسه أثرها موجود',
+        vocab: [
+          { t: 'have been to', ar: 'زرت / رُحت (خبرة)', ex: 'I have been to Paris twice.', exAr: 'زرت باريس مرتين.' },
+          { t: 'have done', ar: 'عملت (وخلص)', ex: 'She has finished her work.', exAr: 'هي خلّصت شغلها.' },
+          { t: 'ever / never', ar: 'عمرك / أبدًا', ex: 'Have you ever tried sushi?', exAr: 'عمرك جربت سوشي؟' },
+          { t: 'already / yet', ar: 'بالفعل / لسه', ex: "I haven't eaten yet.", exAr: 'لسه ما أكلتش.' },
+          { t: 'since / for', ar: 'منذ / لمدة', ex: 'I have lived here for five years.', exAr: 'ساكن هنا من خمس سنين.' },
+          { t: 'just', ar: 'حالًا / لسه', ex: 'He has just left.', exAr: 'هو لسه ماشي دلوقتي.' }
+        ],
+        grammar: {
+          title: 'المضارع التام مقابل الماضي البسيط',
+          body: 'المضارع التام (have/has + التصريف التالت) بيربط الماضي بالحاضر: خبرة في حياتك، أو حاجة بدأت ولسه مستمرة، أو حاجة خلصت ونتيجتها مهمة دلوقتي. الماضي البسيط بيحكي حاجة خلصت في وقت معروف: I saw him yesterday. لو فيه وقت محدد (yesterday, in 2020, last week) → ماضي بسيط، مش تام.',
+          examples: [
+            { t: 'I have lost my keys. (ومش لاقيهم دلوقتي)', ar: 'ضعت مفاتيحي (والنتيجة مستمرة).' },
+            { t: 'I lost my keys yesterday. (وقت معروف)', ar: 'ضعت مفاتيحي إمبارح.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'اختار الصح: «I ___ my keys yesterday.»', ltr: true, options: ['lost', 'have lost', 'lose'], a: 0, why: 'yesterday وقت محدد → ماضي بسيط.' },
+          { t: 'mcq', q: 'اختار الصح: «She ___ here since 2020.»', ltr: true, options: ['has worked', 'worked', 'works'], a: 0, why: 'since + نقطة بداية → مضارع تام.' },
+          { t: 'order', q: 'رتّب الجملة', words: ['ever', 'Have', 'sushi', 'tried', 'you', '?'], a: 'Have you ever tried sushi ?' },
+          { t: 'type', q: 'اكتب: لسه ما أكلتش.', a: "I haven't eaten yet", accept: ['i have not eaten yet'], hint: "I haven't …" },
+          { t: 'listen', say: 'He has just left the office.', q: 'اسمع واختار', options: ['He has just left the office.', 'He has just left the house.', 'He just left the office yesterday.'], a: 0 }
+        ]
+      },
+      {
+        id: 'en-b1-2', title: 'المستقبل: will و going to', en: 'Future: will & going to',
+        goal: 'تخطط وتوعد وتتوقع',
+        vocab: [
+          { t: 'will', ar: 'هـ (قرار لحظي/وعد/توقع)', ex: 'I will call you tonight.', exAr: 'هكلمك الليلة.' },
+          { t: 'going to', ar: 'ناوي / هعمل (خطة)', ex: 'We are going to move next month.', exAr: 'إحنا ناويين ننتقل الشهر الجاي.' },
+          { t: 'plan to', ar: 'مخطط لـ', ex: 'I plan to study English.', exAr: 'مخطط أدرس إنجليزي.' },
+          { t: 'probably', ar: 'غالبًا', ex: "It'll probably rain.", exAr: 'غالبًا هتمطر.' },
+          { t: 'as soon as', ar: 'بمجرد ما', ex: 'I will call you as soon as I arrive.', exAr: 'هكلمك بمجرد ما أوصل.' },
+          { t: 'in two days', ar: 'بعد يومين', ex: 'The results come in two days.', exAr: 'النتايج هتطلع بعد يومين.' }
+        ],
+        grammar: {
+          title: 'will مقابل going to',
+          body: 'will: قرار في لحظة الكلام، وعد، أو توقع (I\'ll help you / I think it will be hot). going to: خطة كانت متقررة قبل الكلام (I\'m going to visit my family) أو توقع مبني على دليل شايفه (Look at those clouds, it\'s going to rain). بعد as soon as / when / before بنستخدم المضارع مش will: I\'ll call you when I arrive.',
+          examples: [
+            { t: "I'm going to start a course next week.", ar: 'ناوي أبدأ كورس الأسبوع الجاي.' },
+            { t: "Don't worry, I'll pay.", ar: 'متقلقش، هدفع أنا.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'اختار الأنسب: «Look at the sky! It ___ rain.»', ltr: true, options: ['is going to', 'will', 'is raining'], a: 0, why: 'دليل شايفه بعينك → going to.' },
+          { t: 'mcq', q: 'اختار الصح: «I will call you when I ___.»', ltr: true, options: ['arrive', 'will arrive', 'arrived'], a: 0, why: 'بعد when بنستخدم المضارع.' },
+          { t: 'order', q: 'رتّب الجملة', words: ['to', 'going', 'We', 'are', 'move'], a: 'We are going to move' },
+          { t: 'type', q: 'اكتب: هساعدك.', a: 'I will help you', accept: ["i'll help you"], hint: 'I will …' },
+          { t: 'listen', say: 'I am going to start a new course.', q: 'اسمع واختار', options: ['I am going to start a new course.', 'I will start a new course.', 'I am starting a new job.'], a: 0 }
+        ]
+      },
+      {
+        id: 'en-b1-3', title: 'الشغل والمقابلات', en: 'Work & job interviews',
+        goal: 'تعرف نفسك في مقابلة وتتكلم عن خبرتك',
+        vocab: [
+          { t: 'experience', ar: 'خبرة', ex: 'I have five years of experience.', exAr: 'عندي خمس سنين خبرة.' },
+          { t: 'responsible for', ar: 'مسؤول عن', ex: 'I am responsible for sales.', exAr: 'أنا مسؤول عن المبيعات.' },
+          { t: 'team', ar: 'فريق', ex: 'I work with a small team.', exAr: 'بشتغل مع فريق صغير.' },
+          { t: 'deadline', ar: 'ميعاد التسليم', ex: 'We met the deadline.', exAr: 'سلّمنا في الميعاد.' },
+          { t: 'salary', ar: 'مرتّب', ex: 'The salary is good.', exAr: 'المرتب كويس.' },
+          { t: 'skills', ar: 'مهارات', ex: 'My main skills are communication and Excel.', exAr: 'أهم مهاراتي التواصل والإكسل.' }
+        ],
+        grammar: {
+          title: 'الأفعال الناقصة: can / have to / should',
+          body: 'can = يقدر (I can use Excel). have to = مضطر (I have to finish today). should = المفروض/نصيحة (You should apply). بعدهم الفعل بدون to (ما عدا have to). النفي: can\'t، don\'t have to (مش مضطر)، shouldn\'t (الأفضل متعملش).',
+          examples: [
+            { t: 'I can work under pressure.', ar: 'أقدر أشتغل تحت ضغط.' },
+            { t: 'You should send your CV today.', ar: 'الأفضل تبعت الـCV النهاردة.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'اختار الصح: «You ___ apply for this job.»', ltr: true, options: ['should', 'should to', 'are should'], a: 0 },
+          { t: 'mcq', q: '«مش مضطر» بالإنجليزي إيه؟', ltr: true, options: ["don't have to", "mustn't", "haven't to"], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['for', 'responsible', 'sales', 'I', 'am'], a: 'I am responsible for sales' },
+          { t: 'type', q: 'اكتب: عندي خمس سنين خبرة.', a: 'I have five years of experience', accept: ['i have 5 years of experience'], hint: 'I have … years of experience' },
+          { t: 'listen', say: 'I can work under pressure.', q: 'اسمع واختار', options: ['I can work under pressure.', 'I can work with pressure.', 'I can walk under pressure.'], a: 0 }
+        ]
+      },
+      {
+        id: 'en-b1-4', title: 'الصحة والجسم والنصيحة', en: 'Health, body & advice',
+        goal: 'توصف تعبك وتدي نصيحة',
+        vocab: [
+          { t: 'headache / stomachache', ar: 'صداع / وجع بطن', ex: 'I have a bad headache.', exAr: 'عندي صداع شديد.' },
+          { t: 'feel sick', ar: 'حاسس إني تعبان', ex: 'I feel sick today.', exAr: 'حاسس إني تعبان النهاردة.' },
+          { t: 'appointment', ar: 'ميعاد (عند دكتور)', ex: 'I need an appointment with the doctor.', exAr: 'محتاج ميعاد عند الدكتور.' },
+          { t: 'medicine', ar: 'دوا', ex: 'Take this medicine twice a day.', exAr: 'خد الدوا ده مرتين في اليوم.' },
+          { t: 'you should', ar: 'الأفضل تعمل', ex: 'You should rest.', exAr: 'الأفضل ترتاح.' },
+          { t: 'you had better', ar: 'الأفضل (بتحذير)', ex: "You'd better see a doctor.", exAr: 'الأفضل تشوف دكتور.' }
+        ],
+        grammar: {
+          title: 'النصيحة: should / had better / why don\'t you',
+          body: 'should نصيحة عادية. had better (بـ\'d better) أقوى وفيها تحذير لو مسمعتش. why don\'t you…? اقتراح ودود. والنصيحة بلطف بتبدأ بـ I think you should… / maybe you should…',
+          examples: [
+            { t: "You'd better not drive tonight.", ar: 'الأفضل متسوقش الليلة.' },
+            { t: "Why don't you take a day off?", ar: 'خد يوم أجازة؟' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'اختار الصح: «You ___ rest for two days.»', ltr: true, options: ['should', 'should to', 'are should'], a: 0 },
+          { t: 'mcq', q: 'إيه معنى «I feel sick»؟', ltr: false, options: ['حاسس إني تعبان', 'أنا جعان', 'أنا زعلان'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['a', 'I', 'headache', 'have', 'bad'], a: 'I have a bad headache' },
+          { t: 'type', q: 'اكتب: الأفضل ترتاح.', a: 'You should rest', accept: ['you should rest.', 'you had better rest', "you'd better rest"], hint: 'You should …' },
+          { t: 'listen', say: 'Take this medicine twice a day.', q: 'اسمع واختار', options: ['Take this medicine twice a day.', 'Take this medicine three times a day.', 'Take that medicine once a day.'], a: 0 }
+        ]
+      },
+      {
+        id: 'en-b1-5', title: 'السفر والمطار', en: 'Travel & airports',
+        goal: 'تخلص إجراءات سفرك بالإنجليزي',
+        vocab: [
+          { t: 'boarding pass', ar: 'بطاقة صعود الطيارة', ex: 'Here is my boarding pass.', exAr: 'اتفضل بطاقة الصعود.' },
+          { t: 'luggage', ar: 'شنط السفر', ex: 'My luggage is lost.', exAr: 'شنطي ضاعت.' },
+          { t: 'delay', ar: 'تأخير', ex: 'The flight has a two-hour delay.', exAr: 'الطيارة متأخرة ساعتين.' },
+          { t: 'gate', ar: 'بوابة', ex: 'Which gate is it?', exAr: 'البوابة رقم كام؟' },
+          { t: 'book a ticket', ar: 'احجز تذكرة', ex: 'I booked a ticket online.', exAr: 'حجزت تذكرة أونلاين.' },
+          { t: 'if you need help', ar: 'لو محتاج مساعدة', ex: 'If you need help, ask the staff.', exAr: 'لو محتاج مساعدة اسأل الطاقم.' }
+        ],
+        grammar: {
+          title: 'الشرط الأول: if + مضارع، will',
+          body: 'لو الحاجة ممكنة في المستقبل: If + مضارع بسيط، والجزء التاني بـ will. If it rains, I will stay home. ممنوع will بعد if. ولو الأمر نصيحة بنستخدم أمر في الجزء التاني: If you feel sick, see a doctor.',
+          examples: [
+            { t: 'If the flight is delayed, we will miss the connection.', ar: 'لو الطيارة اتأخرت هنفوّت الترانزيت.' },
+            { t: 'If you need a taxi, call this number.', ar: 'لو محتاج تاكسي كلم الرقم ده.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'اختار الصح: «If it ___ tomorrow, we will stay home.»', ltr: true, options: ['rains', 'will rain', 'rained'], a: 0 },
+          { t: 'mcq', q: '«البوابة» بالإنجليزي إيه؟', ltr: true, options: ['gate', 'gait', 'get'], a: 0 },
+          { t: 'order', q: 'رتّب السؤال', words: ['gate', 'Which', 'it', 'is', '?'], a: 'Which gate is it ?' },
+          { t: 'type', q: 'اكتب: شنطي ضاعت.', a: 'My luggage is lost', accept: ['my luggage is lost.', 'i lost my luggage'], hint: 'My luggage …' },
+          { t: 'listen', say: 'The flight has a two-hour delay.', q: 'اسمع واختار', options: ['The flight has a two-hour delay.', 'The flight has a two-day delay.', 'The flight has no delay.'], a: 0 }
+        ]
+      },
+      {
+        id: 'en-b1-6', title: 'السرد: الماضي المستمر والروابط', en: 'Narrative: past continuous & linking',
+        goal: 'تحكي قصة أو موقف حصل',
+        vocab: [
+          { t: 'was doing', ar: 'كنت بعمل', ex: 'I was driving when you called.', exAr: 'كنت بسوق لما اتصلت.' },
+          { t: 'while / when', ar: 'بينما / لما', ex: 'While I was cooking, the phone rang.', exAr: 'بينما كنت بطبح، التليفون رن.' },
+          { t: 'suddenly', ar: 'فجأة', ex: 'Suddenly, the lights went out.', exAr: 'فجأة النور قطع.' },
+          { t: 'then / after that', ar: 'بعدين / بعد كده', ex: 'Then we went home.', exAr: 'بعدين رُحنا البيت.' },
+          { t: 'because / so', ar: 'عشان / فـ', ex: 'I was late because the bus broke down.', exAr: 'اتأخرت عشان الأتوبيس باظ.' },
+          { t: 'in the end', ar: 'في الآخر', ex: 'In the end, everything was fine.', exAr: 'في الآخر كل حاجة بقت تمام.' }
+        ],
+        grammar: {
+          title: 'was/were + ing مقابل الماضي البسيط',
+          body: 'الماضي المستمر بيوصف المشهد اللي كان ماشي (I was walking home)، والماضي البسيط بيقطع المشهد بحدث (someone called me). الترتيب: while + ماضي مستمر، و when + ماضي بسيط. الروابط (then, after that, suddenly, in the end) هي اللي بتخلي الحكاية ماشية بالترتيب.',
+          examples: [
+            { t: 'They were waiting outside when it started to rain.', ar: 'كانوا مستنيين برة لما المطر بدأ.' },
+            { t: 'I was working, so I did not answer.', ar: 'كنت بشتغل، فمردتش.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'اختار الصح: «I ___ TV when he arrived.»', ltr: true, options: ['was watching', 'watched', 'were watching'], a: 0 },
+          { t: 'mcq', q: '«فجأة» بالإنجليزي إيه؟', ltr: true, options: ['suddenly', 'slowly', 'finally'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['was', 'I', 'home', 'walking', 'when', 'he', 'called'], a: 'I was walking home when he called' },
+          { t: 'type', q: 'اكتب: اتأخرت عشان الأتوبيس باظ.', a: 'I was late because the bus broke down', accept: ['i was late because the bus broke'], hint: 'I was late because …' },
+          { t: 'listen', say: 'While I was cooking, the phone rang.', q: 'اسمع واختار', options: ['While I was cooking, the phone rang.', 'While I was working, the phone rang.', 'When I was cooking, the door rang.'], a: 0 }
+        ]
+      }
+    ]
+  },
+  {
+    id: 'b2', code: 'B2', title: 'الطلاقة', subtitle: 'شرط، مجهول، كلام منقول، رأي',
+    lessons: [
+      {
+        id: 'en-b2-1', title: 'الشرط الثاني والافتراض', en: 'Second conditional & wishes',
+        goal: 'تتكلم عن حاجة مش واقعية أو حلم',
+        vocab: [
+          { t: 'If I had', ar: 'لو كان عندي', ex: 'If I had more time, I would travel.', exAr: 'لو كان عندي وقت أكتر، كنت سافرت.' },
+          { t: 'would', ar: 'كان هـ', ex: "I wouldn't change anything.", exAr: 'مش هغيّر أي حاجة.' },
+          { t: 'I wish', ar: 'يا ريت', ex: 'I wish I spoke French.', exAr: 'يا ريت كنت بتكلم فرنساوي.' },
+          { t: 'imagine', ar: 'تخيل', ex: 'Imagine you won a million pounds.', exAr: 'تخيل إنك كسبت مليون جنيه.' },
+          { t: 'if I were you', ar: 'لو كنت مكانك', ex: 'If I were you, I would apply.', exAr: 'لو كنت مكانك كنت قدمت.' },
+          { t: 'otherwise', ar: 'وإلا', ex: 'Study now, otherwise you will fail.', exAr: 'ذاكر دلوقتي، وإلا هتسقط.' }
+        ],
+        grammar: {
+          title: 'if + ماضي بسيط → would + مصدر',
+          body: 'للحاجات غير الحقيقية في الحاضر أو الخيالية: If I had a car, I would drive to work (مش عندي عربية). مع I/he/she بنستخدم were في الافتراض: If I were rich… والـ would بيتختصر لـ\'d. ملاحظة: I wish + ماضي بسيط = أتمنى الوضع يتغير دلوقتي.',
+          examples: [
+            { t: 'If she studied, she would pass.', ar: 'لو ذاكرت كانت نجحت.' },
+            { t: 'I wish I had more free time.', ar: 'يا ريت كان عندي وقت فاضي أكتر.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'اختار الصح: «If I ___ rich, I would buy a house.»', ltr: true, options: ['were', 'am', 'will be'], a: 0 },
+          { t: 'mcq', q: 'اختار الصح: «If he studied, he ___ pass.»', ltr: true, options: ['would', 'will', 'is'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['I', 'you', 'were', 'If', 'would', 'apply', 'I'], a: 'If I were you I would apply' },
+          { t: 'type', q: 'اكتب: يا ريت كنت بتكلم فرنساوي.', a: 'I wish I spoke French', accept: ['i wish i could speak french', 'i wish i spoke french.'], hint: 'I wish I …' },
+          { t: 'listen', say: 'If I had more time, I would travel more.', q: 'اسمع واختار', options: ['If I had more time, I would travel more.', 'If I have more time, I will travel more.', 'If I had more money, I would travel more.'], a: 0 }
+        ]
+      },
+      {
+        id: 'en-b2-2', title: 'المبني للمجهول', en: 'Passive voice',
+        goal: 'تتكلم عن حاجة من غير ما تحدد مين عملها',
+        vocab: [
+          { t: 'is made', ar: 'بيتعمل', ex: 'This car is made in Japan.', exAr: 'العربية دي بتتعمل في اليابان.' },
+          { t: 'was built', ar: 'اتبنى', ex: 'The bridge was built in 1990.', exAr: 'الكوبري اتبنى سنة ١٩٩٠.' },
+          { t: 'has been done', ar: 'اتعمل (وخلص)', ex: 'The work has been done.', exAr: 'الشغل اتعمل وخلص.' },
+          { t: 'will be sent', ar: 'هيتبعت', ex: 'The email will be sent tomorrow.', exAr: 'الإيميل هيتبعت بكرة.' },
+          { t: 'by', ar: 'بواسطة', ex: 'The book was written by Naguib Mahfouz.', exAr: 'الكتاب اتكتب بواسطة نجيب محفوظ.' },
+          { t: 'it is said that', ar: 'بيتقال إن', ex: 'It is said that he is very rich.', exAr: 'بيتقال إنه غني جدًا.' }
+        ],
+        grammar: {
+          title: 'be + التصريف التالت',
+          body: 'المجهول بيحوّل التركيز من اللي عمل الحاجة للحاجة نفسها: Someone stole my bike → My bike was stolen. الصيغة: be (في نفس زمن الجملة) + التصريف التالت. by + الفاعل لو مهم تعرفه. المجهول شائع في الأخبار والتقارير والكتابة الرسمية.',
+          examples: [
+            { t: 'The report was written by the team.', ar: 'التقرير اتكتب بواسطة الفريق.' },
+            { t: 'English is spoken all over the world.', ar: 'الإنجليزي بيتكلم في كل العالم.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'اختار الصح: «The bridge ___ in 1990.»', ltr: true, options: ['was built', 'built', 'was build'], a: 0 },
+          { t: 'mcq', q: 'اختار الصح: «English ___ all over the world.»', ltr: true, options: ['is spoken', 'speaks', 'is speaking'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['made', 'This', 'is', 'Japan', 'in', 'car'], a: 'This car is made in Japan' },
+          { t: 'type', q: 'اكتب بالمجهول: الإيميل هيتبعت بكرة.', a: 'The email will be sent tomorrow', accept: ['the email will be sent tomorrow.'], hint: 'The email will be …' },
+          { t: 'listen', say: 'The work has been done.', q: 'اسمع واختار', options: ['The work has been done.', 'The work has done.', 'The work is been done.'], a: 0 }
+        ]
+      },
+      {
+        id: 'en-b2-3', title: 'الكلام المنقول', en: 'Reported speech',
+        goal: 'تنقل كلام حد تاني بدقة',
+        vocab: [
+          { t: 'He said that', ar: 'هو قال إن', ex: 'He said that he was tired.', exAr: 'هو قال إنه كان تعبان.' },
+          { t: 'She told me', ar: 'هي قالت لي', ex: 'She told me to wait.', exAr: 'هي قالت لي أستنى.' },
+          { t: 'He asked if', ar: 'هو سأل إذا', ex: 'He asked if I was ready.', exAr: 'هو سأل إذا كنت جاهز.' },
+          { t: 'He asked me to', ar: 'هو طلب مني', ex: 'He asked me to call him.', exAr: 'هو طلب مني أكلمه.' },
+          { t: 'according to', ar: 'حسب كلام', ex: 'According to Ali, the shop is closed.', exAr: 'حسب كلام علي، المحل مقفول.' },
+          { t: 'apparently', ar: 'على ما يبدو', ex: 'Apparently, they moved to Dubai.', exAr: 'على ما يبدو انتقلوا دبي.' }
+        ],
+        grammar: {
+          title: 'رجوع الزمن في الكلام المنقول',
+          body: 'لما تنقل كلام حد، الزمن بيرجع خطوة: present → past، past → past perfect، will → would، can → could. said + إن (من غير مفعول)، told + الشخص: He said that… / He told me that… والأسئلة بتبقى إفادة: He asked if I was ready (مش He asked was I ready).',
+          examples: [
+            { t: 'She said she would come later.', ar: 'هي قالت إنها هتيجي بعدين.' },
+            { t: 'He asked me if I spoke English.', ar: 'هو سألني إذا كنت بتكلم إنجليزي.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: '«I am tired» → He said he ___ tired.', ltr: true, options: ['was', 'is', 'were'], a: 0 },
+          { t: 'mcq', q: 'اختار الصح: «She ___ me to wait.»', ltr: true, options: ['told', 'said', 'said to me'], a: 0, why: 'told + الشخص + to.' },
+          { t: 'order', q: 'رتّب الجملة', words: ['would', 'said', 'She', 'later', 'come', 'she'], a: 'She said she would come later' },
+          { t: 'type', q: 'اكتب: هو سألني إذا كنت جاهز.', a: 'He asked me if I was ready', accept: ['he asked if i was ready'], hint: 'He asked me if …' },
+          { t: 'listen', say: 'He asked me to call him later.', q: 'اسمع واختار', options: ['He asked me to call him later.', 'He asked me to call her later.', 'He told me he would call later.'], a: 0 }
+        ]
+      },
+      {
+        id: 'en-b2-4', title: 'الجمل الوصلية', en: 'Relative clauses',
+        goal: 'توصف شخص أو حاجة في نفس الجملة',
+        vocab: [
+          { t: 'who', ar: 'اللي (للأشخاص)', ex: 'The man who called you is my boss.', exAr: 'الراجل اللي كلمك هو مديري.' },
+          { t: 'which', ar: 'اللي (للحاجات)', ex: 'The book which I read was great.', exAr: 'الكتاب اللي قريته كان عظيم.' },
+          { t: 'that', ar: 'اللي (للاتنين)', ex: 'The car that he bought is old.', exAr: 'العربية اللي اشتراها قديمة.' },
+          { t: 'whose', ar: 'اللي بتاعه', ex: 'The girl whose father is a doctor…', exAr: 'البنت اللي أبوها دكتور…' },
+          { t: 'where', ar: 'اللي فيه (مكان)', ex: 'The city where I was born…', exAr: 'المدينة اللي اتولدت فيها…' },
+          { t: 'actually', ar: 'في الحقيقة', ex: 'Actually, I disagree.', exAr: 'في الحقيقة أنا مش موافق.' }
+        ],
+        grammar: {
+          title: 'who / which / that / whose / where',
+          body: 'الجملة الوصلية بتوصف الاسم اللي قبلها من غير جملة جديدة: The man is my boss. + He called you → The man who called you is my boss. who للأشخاص، which للحاجات، that للاتنين في الكلام العادي، whose للملكية، where للمكان. لو المعلومة أساسية مفيش فاصلة، ولو زيادة توضيحية بنحط فاصلة قبلها وبعدها.',
+          examples: [
+            { t: 'The phone which I bought last week is broken.', ar: 'التليفون اللي اشتريته الأسبوع اللي فات باظ.' },
+            { t: 'My friend, who lives in Cairo, is a doctor.', ar: 'صاحبي، اللي ساكن في القاهرة، دكتور.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'اختار الصح: «The man ___ called you is my boss.»', ltr: true, options: ['who', 'which', 'whose'], a: 0 },
+          { t: 'mcq', q: 'اختار الصح: «The book ___ I read was great.»', ltr: true, options: ['which', 'who', 'where'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['where', 'The', 'born', 'city', 'I', 'was'], a: 'The city where I was born' },
+          { t: 'type', q: 'اكتب: العربية اللي اشتراها قديمة.', a: 'The car that he bought is old', accept: ['the car which he bought is old', 'the car he bought is old'], hint: 'The car that …' },
+          { t: 'listen', say: 'The girl whose father is a doctor is my friend.', q: 'اسمع واختار', options: ['The girl whose father is a doctor is my friend.', 'The girl who father is a doctor is my friend.', 'The girl whose mother is a doctor is my friend.'], a: 0 }
+        ]
+      },
+      {
+        id: 'en-b2-5', title: 'الرأي والجدال', en: 'Opinions & discussion',
+        goal: 'تقول رأيك وتختلف بأدب',
+        vocab: [
+          { t: 'In my opinion', ar: 'في رأيي', ex: 'In my opinion, it is too early.', exAr: 'في رأيي ده بدري أوي.' },
+          { t: 'I see your point, but', ar: 'فاهم وجهة نظرك، بس', ex: 'I see your point, but the cost is high.', exAr: 'فاهم وجهة نظرك، بس التكلفة عالية.' },
+          { t: 'on the other hand', ar: 'من ناحية تانية', ex: 'On the other hand, it saves time.', exAr: 'من ناحية تانية، بيوفر وقت.' },
+          { t: 'I tend to', ar: 'أنا أميل إلى', ex: 'I tend to agree with you.', exAr: 'أنا أميل أوافقك.' },
+          { t: 'it depends', ar: 'بيختلف حسب', ex: 'It depends on the price.', exAr: 'بيختلف حسب السعر.' },
+          { t: 'to be honest', ar: 'بصراحة', ex: 'To be honest, I am not sure.', exAr: 'بصراحة أنا مش متأكد.' }
+        ],
+        grammar: {
+          title: 'لغة الرأي والربط',
+          body: 'بداية قوية: In my opinion / Personally / As far as I am concerned. الموافقة الجزئية: I see your point, but… / That is true to some extent, however… الربط: however، although، despite، therefore. وبلاش «I think» في كل جملة — نوّع.',
+          examples: [
+            { t: 'Although it is expensive, it is worth it.', ar: 'مع إنه غالي، بس يستاهل.' },
+            { t: 'Despite the delay, we finished on time.', ar: 'رغم التأخير خلّصنا في الميعاد.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'إزاي تختلف بأدب؟', ltr: true, options: ['I see your point, but I disagree.', 'You are wrong.', 'No, that is stupid.'], a: 0 },
+          { t: 'mcq', q: 'اختار الصح: «___ it is expensive, it is worth it.»', ltr: true, options: ['Although', 'Despite', 'However'], a: 0, why: 'Although + جملة كاملة؛ Despite + اسم.' },
+          { t: 'order', q: 'رتّب الجملة', words: ['my', 'In', 'opinion', 'too', 'it', 'is', 'early'], a: 'In my opinion it is too early' },
+          { t: 'type', q: 'اكتب: بصراحة أنا مش متأكد.', a: 'To be honest, I am not sure', accept: ['to be honest i am not sure', "to be honest, i'm not sure"], hint: 'To be honest, …' },
+          { t: 'listen', say: 'I see your point, but the cost is too high.', q: 'اسمع واختار', options: ['I see your point, but the cost is too high.', 'I see your point, but the price is too high.', 'I see your point, but the cost is not high.'], a: 0 }
+        ]
+      },
+      {
+        id: 'en-b2-6', title: 'الأفعال المركبة والتعبيرات', en: 'Phrasal verbs & collocations',
+        goal: 'تفهم الإنجليزي اللي الناس بتتكلمه فعلًا',
+        vocab: [
+          { t: 'look after', ar: 'يعتني بـ', ex: 'She looks after her parents.', exAr: 'هي بتعتني بأهلها.' },
+          { t: 'give up', ar: 'يستسلم / يبطل', ex: 'Never give up.', exAr: 'متستسلمش أبدًا.' },
+          { t: 'find out', ar: 'يكتشف', ex: 'I found out the truth.', exAr: 'اكتشفت الحقيقة.' },
+          { t: 'put off', ar: 'يأجّل', ex: 'They put off the meeting.', exAr: 'هم أجّلوا الاجتماع.' },
+          { t: 'make a decision', ar: 'ياخد قرار', ex: 'We need to make a decision today.', exAr: 'محتاجين ناخد قرار النهاردة.' },
+          { t: 'take part in', ar: 'يشارك في', ex: 'He took part in the project.', exAr: 'هو شارك في المشروع.' }
+        ],
+        grammar: {
+          title: 'الفعل المركب = فعل + حرف',
+          body: 'الفعل المركب معناه بيتغير لما نضيف حرف: look = يبص، look after = يعتني. فيه أفعال مركبة المفعول بيدخل بينهم (turn the light off / turn off the light) وفيه اللي ما ينفعش (look after him، مش look him after). وكتير من التعبيرات الثابتة (collocations) لازم تتحفظ كوحدة: make a decision، take a break، do homework.',
+          examples: [
+            { t: 'Could you turn the music down?', ar: 'ممكن توطي الموسيقى؟' },
+            { t: 'I need to sort out this problem.', ar: 'محتاج أحل المشكلة دي.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: '«أجّل الاجتماع» بالإنجليزي إيه؟', ltr: true, options: ['put off the meeting', 'put the meeting on', 'take off the meeting'], a: 0 },
+          { t: 'mcq', q: 'اختار الصح: «She ___ her little brother.»', ltr: true, options: ['looks after', 'looks at', 'looks for'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['a', 'need', 'We', 'decision', 'to', 'make'], a: 'We need to make a decision' },
+          { t: 'type', q: 'اكتب: اكتشفت الحقيقة.', a: 'I found out the truth', accept: ['i found out the truth.'], hint: 'I found out …' },
+          { t: 'listen', say: 'They put off the meeting until Monday.', q: 'اسمع واختار', options: ['They put off the meeting until Monday.', 'They put on the meeting until Monday.', 'They put off the meeting until Sunday.'], a: 0 }
+        ]
+      }
+    ]
+  }
+]);
+
+window.DATA_EN.levels = window.DATA_EN.levels.concat([
+  {
+    id: 'c1', code: 'C1', title: 'الإتقان', subtitle: 'دقة، أسلوب، اصطلاحات، نقاش',
+    lessons: [
+      {
+        id: 'en-c1-1', title: 'الأزمنة التامة المستمرة', en: 'Perfect continuous tenses',
+        goal: 'تدقق مدة الحدث ونتيجته',
+        vocab: [
+          { t: 'have been working', ar: 'بشتغل (من فترة ولسه)', ex: 'I have been working here for six years.', exAr: 'بشتغل هنا من ست سنين.' },
+          { t: 'had been waiting', ar: 'كنت مستني (قبل حاجة)', ex: 'He had been waiting for an hour when she arrived.', exAr: 'كان مستني ساعة لما هي وصلت.' },
+          { t: 'will have finished', ar: 'هكون خلّصت', ex: 'By Friday, I will have finished the report.', exAr: 'يوم الجمعة هكون خلّصت التقرير.' },
+          { t: 'lately', ar: 'مؤخرًا', ex: 'I have been sleeping badly lately.', exAr: 'بنام وحش مؤخرًا.' },
+          { t: 'all day', ar: 'طول اليوم', ex: 'She has been studying all day.', exAr: 'هي بتذاكر طول اليوم.' },
+          { t: 'by the time', ar: 'بحلول / لما', ex: 'By the time you read this, I will have left.', exAr: 'لما تقرا ده هكون مشيت.' }
+        ],
+        grammar: {
+          title: 'الفروق الدقيقة بين الأزمنة التامة',
+          body: 'المضارع التام المستمر (have been + ing) بيركز على المدة والاستمرار: I have been reading (من ساعة ولسه). المضارع التام البسيط بيركز على النتيجة: I have read the book (خلصته). الماضي التام المستمر بيربط مدة قبل حدث ماضي. والمستقبل التام (will have + تصريف تالت) بيحدد إن حاجة هتخلص قبل وقت معين.',
+          examples: [
+            { t: 'I have been learning English for years.', ar: 'بتعلم إنجليزي من سنين (ولسه).' },
+            { t: 'By 2030, the city will have changed completely.', ar: 'بحلول ٢٠٣٠ المدينة هتكون اتغيرت تمامًا.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'اختار الأنسب: «I ___ for the bus for twenty minutes.»', ltr: true, options: ['have been waiting', 'have waited', 'wait'], a: 0, why: 'المدة المستمرة → تام مستمر.' },
+          { t: 'mcq', q: 'اختار الصح: «By next month, we ___ the project.»', ltr: true, options: ['will have finished', 'will finish', 'have finished'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['been', 'has', 'She', 'studying', 'day', 'all'], a: 'She has been studying all day' },
+          { t: 'type', q: 'اكتب: بشتغل هنا من ست سنين.', a: 'I have been working here for six years', accept: ["i've been working here for six years", 'i have been working here for 6 years'], hint: 'I have been working …' },
+          { t: 'listen', say: 'He had been waiting for an hour when she arrived.', q: 'اسمع واختار', options: ['He had been waiting for an hour when she arrived.', 'He has been waiting for an hour when she arrived.', 'He was waiting for an hour when she arrived.'], a: 0 }
+        ]
+      },
+      {
+        id: 'en-c1-2', title: 'التعبير الدقيق والتحفّظ', en: 'Nuance & hedging',
+        goal: 'تقول حاجة من غير ما تبالغ أو تتورط',
+        vocab: [
+          { t: 'arguably', ar: 'يمكن القول إن', ex: 'It is arguably the best solution.', exAr: 'يمكن القول إنه أفضل حل.' },
+          { t: 'to some extent', ar: 'إلى حد ما', ex: 'I agree to some extent.', exAr: 'أوافق إلى حد ما.' },
+          { t: 'it seems that', ar: 'يبدو إن', ex: 'It seems that the plan will work.', exAr: 'يبدو إن الخطة هتنجح.' },
+          { t: 'broadly speaking', ar: 'بشكل عام', ex: 'Broadly speaking, the results are positive.', exAr: 'بشكل عام النتايج إيجابية.' },
+          { t: 'there is a risk that', ar: 'فيه خطر إن', ex: 'There is a risk that costs will rise.', exAr: 'فيه خطر إن التكاليف تزيد.' },
+          { t: 'on balance', ar: 'بعد الموازنة', ex: 'On balance, I think it is worth it.', exAr: 'بعد الموازنة أظن إنه يستاهل.' }
+        ],
+        grammar: {
+          title: 'التحفّظ اللغوي (hedging)',
+          body: 'في الشغل والأكاديمي، الكلام المطلق بيرجع عليك. التحفّظ بيخفف الحكم: probably، it seems، tend to، to some extent، it could be argued. كمان الأفعال الناقصة بتفرق: must (متأكد) > should (متوقع) > may/might (ممكن). استخدم الدرجة اللي تطابق دليلك بالظبط.',
+          examples: [
+            { t: 'The data suggests that sales may improve.', ar: 'البيانات بتشير إن المبيعات ممكن تتحسن.' },
+            { t: 'This is likely to be the main cause.', ar: 'ده غالبًا السبب الرئيسي.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'أنسب صياغة لدليل ضعيف؟', ltr: true, options: ['It may improve.', 'It will improve.', 'It must improve.'], a: 0 },
+          { t: 'mcq', q: '«إلى حد ما» بالإنجليزي إيه؟', ltr: true, options: ['to some extent', 'in some extent', 'at some extent'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['arguably', 'It', 'is', 'solution', 'the', 'best'], a: 'It is arguably the best solution' },
+          { t: 'type', q: 'اكتب: يبدو إن الخطة هتنجح.', a: 'It seems that the plan will work', accept: ['it seems the plan will work'], hint: 'It seems that …' },
+          { t: 'listen', say: 'There is a risk that costs will rise.', q: 'اسمع واختار', options: ['There is a risk that costs will rise.', 'There is a risk that costs will fall.', 'There is a chance that costs will rise.'], a: 0 }
+        ]
+      },
+      {
+        id: 'en-c1-3', title: 'الكتابة المهنية والإيميلات', en: 'Professional writing & emails',
+        goal: 'تكتب إيميل شغل واضح ومحترم',
+        vocab: [
+          { t: 'I am writing to', ar: 'أنا بكتب بخصوص', ex: 'I am writing to confirm our meeting.', exAr: 'بكتب لتأكيد اجتماعنا.' },
+          { t: 'Please find attached', ar: 'مرفق لكم', ex: 'Please find attached the report.', exAr: 'مرفق لكم التقرير.' },
+          { t: 'I would appreciate it if', ar: 'أكون ممتنًا لو', ex: 'I would appreciate it if you could reply today.', exAr: 'أكون ممتنًا لو رديت النهاردة.' },
+          { t: 'Looking forward to', ar: 'في انتظار', ex: 'Looking forward to hearing from you.', exAr: 'في انتظار ردك.' },
+          { t: 'Kind regards', ar: 'مع أطيب التحيات', ex: 'Kind regards, Hany', exAr: 'مع أطيب التحيات، هاني.' },
+          { t: 'for your reference', ar: 'للعلم', ex: 'I am copying the team for your reference.', exAr: 'بنسخ الفريق للعلم.' }
+        ],
+        grammar: {
+          title: 'بنية الإيميل المهني',
+          body: 'البنية: تحية (Dear Mr X / Hi Sara) ← سبب الإيميل في جملة ← التفاصيل في نقاط ← الطلب واضح بموعد ← خاتمة مهذبة. الرسمي: I am writing to…، I would appreciate…، Kind regards. الأقل رسمية: Just a quick note…، Thanks! ومتخلطش الرسمي بالعامي في نفس الإيميل.',
+          examples: [
+            { t: 'I am writing to follow up on my previous email.', ar: 'بكتب لمتابعة إيميلي السابق.' },
+            { t: 'Could you please confirm by Thursday?', ar: 'ممكن تأكد بحلول الخميس؟' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'أنسب خاتمة لإيميل رسمي؟', ltr: true, options: ['Kind regards', 'Bye bye', 'See ya'], a: 0 },
+          { t: 'mcq', q: '«مرفق لكم التقرير» بالإنجليزي؟', ltr: true, options: ['Please find attached the report.', 'Please find the report attached here.', 'I attach please the report.'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['forward', 'Looking', 'to', 'you', 'hearing', 'from'], a: 'Looking forward to hearing from you' },
+          { t: 'type', q: 'اكتب: بكتب لتأكيد اجتماعنا.', a: 'I am writing to confirm our meeting', accept: ["i'm writing to confirm our meeting"], hint: 'I am writing to …' },
+          { t: 'listen', say: 'I would appreciate it if you could reply today.', q: 'اسمع واختار', options: ['I would appreciate it if you could reply today.', 'I would appreciate if you could reply today.', 'I will appreciate it if you reply today.'], a: 0 }
+        ]
+      },
+      {
+        id: 'en-c1-4', title: 'التعبيرات الاصطلاحية', en: 'Idioms & natural English',
+        goal: 'تفهم الإنجليزي اللي مش حرفي',
+        vocab: [
+          { t: 'a piece of cake', ar: 'حاجة سهلة جدًا', ex: 'The test was a piece of cake.', exAr: 'الامتحان كان سهل جدًا.' },
+          { t: 'under the weather', ar: 'تعبان شوية', ex: 'I am a bit under the weather today.', exAr: 'أنا تعبان شوية النهاردة.' },
+          { t: 'get the hang of it', ar: 'تتعود عليه', ex: 'You will get the hang of it soon.', exAr: 'هتتعود عليه قريب.' },
+          { t: 'break the ice', ar: 'يكسر الحرج', ex: 'He told a joke to break the ice.', exAr: 'قال نكتة يكسر بيها الحرج.' },
+          { t: 'in the long run', ar: 'على المدى الطويل', ex: 'In the long run, it saves money.', exAr: 'على المدى الطويل بيوفر فلوس.' },
+          { t: 'cut corners', ar: 'يشتغل بسرعة ورداءة', ex: 'Do not cut corners on safety.', exAr: 'متستعجلش على حساب الأمان.' }
+        ],
+        grammar: {
+          title: 'الاصطلاح مش ترجمة حرفية',
+          body: 'التعبير الاصطلاحي معناه مش مجموع كلماته. لازم تتحفظ في سياق، ولو مش متأكد استخدم البديل المباشر — أوضح وأأمن. وفي الكلام الطبيعي في تعبيرات شائعة كتير بتخلي الإنجليزي بتاعك «حقيقي»: to be honest، as far as I know، it depends.',
+          examples: [
+            { t: 'It is not my cup of tea.', ar: 'ده مش اللي بيفضّله (مش حبيبي).' },
+            { t: 'Let us get straight to the point.', ar: 'خلينا ندخل في الموضوع.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: '«a piece of cake» معناها إيه؟', ltr: false, options: ['حاجة سهلة جدًا', 'حاجة غالية', 'حاجة لذيذة'], a: 0 },
+          { t: 'mcq', q: '«I am under the weather» معناها؟', ltr: false, options: ['أنا تعبان شوية', 'أنا تحت المطر', 'أنا مشغول'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['the', 'get', 'You', 'of', 'hang', 'will', 'it'], a: 'You will get the hang of it' },
+          { t: 'type', q: 'اكتب: على المدى الطويل بيوفر فلوس.', a: 'In the long run, it saves money', accept: ['in the long run it saves money'], hint: 'In the long run, …' },
+          { t: 'listen', say: 'Do not cut corners on safety.', q: 'اسمع واختار', options: ['Do not cut corners on safety.', 'Do not cut corners on salary.', 'Do not cut costs on safety.'], a: 0 }
+        ]
+      },
+      {
+        id: 'en-c1-5', title: 'التوقع والاستنتاج المتقدم', en: 'Speculation & deduction',
+        goal: 'تستنتج وتتوقع بدقة',
+        vocab: [
+          { t: 'must have been', ar: 'لازم كان', ex: 'He must have been tired.', exAr: 'لازم كان تعبان.' },
+          { t: 'might have forgotten', ar: 'يمكن نسي', ex: 'She might have forgotten the time.', exAr: 'يمكن نسيت الميعاد.' },
+          { t: "can't have known", ar: 'مستحيل كان عارف', ex: "They can't have known about it.", exAr: 'مستحيل كانوا عارفين بالموضوع.' },
+          { t: 'should have told me', ar: 'كان المفروض تقوللي', ex: 'You should have told me earlier.', exAr: 'كان المفروض تقوللي بدري.' },
+          { t: 'I doubt that', ar: 'أشك إن', ex: 'I doubt that he will come.', exAr: 'أشك إنه هيجي.' },
+          { t: 'presumably', ar: 'على الأرجح', ex: 'Presumably, they are still waiting.', exAr: 'على الأرجح لسه مستنيين.' }
+        ],
+        grammar: {
+          title: 'الاستنتاج عن الماضي: modal + have + تصريف تالت',
+          body: 'must have = متأكد إنه حصل. might/could have = ممكن. can\'t have = مستحيل. should have = كان المفروض (ولم يحصل، وفيها لوم). needn\'t have = كان مش محتاج. وكلها بتربط دليل شايفه باستنتاج عن الماضي.',
+          examples: [
+            { t: 'The lights are off. They must have gone out.', ar: 'النور مقفول. لازم يكونوا خرجوا.' },
+            { t: 'I should have checked the figures.', ar: 'كان المفروض أراجع الأرقام.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'اختار الصح: «The lights are off. They ___ gone out.»', ltr: true, options: ['must have', 'must', 'should'], a: 0 },
+          { t: 'mcq', q: '«كان المفروض تقوللي» بالإنجليزي؟', ltr: true, options: ['You should have told me.', 'You should tell me.', 'You must have told me.'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['have', 'might', 'She', 'forgotten', 'the', 'time'], a: 'She might have forgotten the time' },
+          { t: 'type', q: 'اكتب: مستحيل كانوا عارفين.', a: "They can't have known", accept: ['they cannot have known'], hint: "They can't have …" },
+          { t: 'listen', say: 'I doubt that he will come on time.', q: 'اسمع واختار', options: ['I doubt that he will come on time.', 'I doubt that he came on time.', 'I think that he will come on time.'], a: 0 }
+        ]
+      }
+    ]
+  }
+]);
+
+window.DATA_FR = {
+  code: 'fr', name: 'الفرنسية', native: 'Français', emoji: '🇫🇷',
+  tagline: 'من أول Bonjour لحد محادثة كاملة',
+  alphabet: {
+    intro: '٢٦ حرف بأسمائهم الفرنسية، وعلامات التشكيل اللي بتغير النطق (é è ê ç)، والأصوات المركّبة (ou, on, an, ch). اضغط على الحرف تسمع اسمه، وعلى الكلمة تسمع الصوت في كلمة حقيقية.',
+    letters: [
+      { l: 'A a', sound: '/a/ — «آ»', ex: 'ami', ar: 'صاحب' },
+      { l: 'B b', sound: '/be/ — «بي»', ex: 'bébé', ar: 'بيبي' },
+      { l: 'C c', sound: '/se/ — «سي»', ex: 'café', ar: 'قهوة' },
+      { l: 'D d', sound: '/de/ — «دي»', ex: 'dame', ar: 'سيدة' },
+      { l: 'E e', sound: '/ə/ — «أُه» خفيفة', ex: 'le', ar: 'الـ' },
+      { l: 'F f', sound: '/ɛf/ — «إف»', ex: 'femme', ar: 'ست' },
+      { l: 'G g', sound: '/ʒe/ — «جي»', ex: 'gare', ar: 'محطة' },
+      { l: 'H h', sound: '/aʃ/ — «آش» (مش بيتنطق)', ex: 'hôtel', ar: 'فندق' },
+      { l: 'I i', sound: '/i/ — «إي»', ex: 'ici', ar: 'هنا' },
+      { l: 'J j', sound: '/ʒi/ — «جي»', ex: 'jour', ar: 'يوم' },
+      { l: 'K k', sound: '/ka/ — «كا»', ex: 'kilo', ar: 'كيلو' },
+      { l: 'L l', sound: '/ɛl/ — «إل»', ex: 'lune', ar: 'قمر' },
+      { l: 'M m', sound: '/ɛm/ — «إم»', ex: 'main', ar: 'إيد' },
+      { l: 'N n', sound: '/ɛn/ — «إن»', ex: 'nuit', ar: 'ليل' },
+      { l: 'O o', sound: '/o/ — «أو»', ex: 'orange', ar: 'برتقالة' },
+      { l: 'P p', sound: '/pe/ — «بي»', ex: 'pain', ar: 'عيش' },
+      { l: 'Q q', sound: '/ky/ — «كِيو»', ex: 'quatre', ar: 'أربعة' },
+      { l: 'R r', sound: '/ɛʁ/ — «إغ» من الزور', ex: 'rouge', ar: 'أحمر' },
+      { l: 'S s', sound: '/ɛs/ — «إس»', ex: 'soleil', ar: 'شمس' },
+      { l: 'T t', sound: '/te/ — «تي»', ex: 'table', ar: 'ترابيزة' },
+      { l: 'U u', sound: '/y/ — «إيو» بالشفتين', ex: 'tu', ar: 'أنت' },
+      { l: 'V v', sound: '/ve/ — «ڤي»', ex: 'vélo', ar: 'عجلة' },
+      { l: 'W w', sound: '/dubləve/ — «دوبل ڤي»', ex: 'wagon', ar: 'عربية قطر' },
+      { l: 'X x', sound: '/iks/ — «إكس»', ex: 'taxi', ar: 'تاكسي' },
+      { l: 'Y y', sound: '/iɡʁɛk/ — «إي جريك»', ex: 'yaourt', ar: 'زبادي' },
+      { l: 'Z z', sound: '/zɛd/ — «زد»', ex: 'zéro', ar: 'صفر' }
+    ],
+    combos: [
+      { l: 'ou', sound: '/u/', ex: 'rouge', ar: 'أحمر — زي «أو» طويلة' },
+      { l: 'on', sound: '/ɔ̃/', ex: 'bonbon', ar: 'بونبون — صوت من الأنف' },
+      { l: 'an / en', sound: '/ɑ̃/', ex: 'enfant', ar: 'طفل — «آن» من الأنف' },
+      { l: 'in / ain', sound: '/ɛ̃/', ex: 'pain', ar: 'عيش — «آين» من الأنف' },
+      { l: 'ch', sound: '/ʃ/', ex: 'chat', ar: 'قطة — زي «ش»' },
+      { l: 'oi', sound: '/wa/', ex: 'voiture', ar: 'عربية — «وا»' },
+      { l: 'au / eau', sound: '/o/', ex: 'beau', ar: 'جميل — «أو»' },
+      { l: 'ai', sound: '/ɛ/', ex: 'maison', ar: 'بيت — «إيه» مفتوحة' },
+      { l: 'gn', sound: '/ɲ/', ex: 'montagne', ar: 'جبل — زي «نيا»' },
+      { l: 'qu', sound: '/k/', ex: 'quatre', ar: 'أربعة — «ك»' },
+      { l: 'eu', sound: '/ø/', ex: 'deux', ar: 'اتنين — «أُه» مدوّرة' },
+      { l: 'ille', sound: '/ij/', ex: 'famille', ar: 'عيلة — «إيّ»' }
+    ],
+    notes: [
+      { t: 'علامات التشكيل بتغيّر النطق', d: 'é = «إيه» مقفولة (café)، è و ê = «إيه» مفتوحة (mère, fête)، ç = «س» قبل a/o/u (ça)، ë = الحرف بيتنطق لوحده (Noël).' },
+      { t: 'الحرف الأخير غالبًا صامت', d: 'في الفرنساوي الحرف الساكن في آخر الكلمة غالبًا مش بيتنطق: petit، grand، vous. لكن لو بعده كلمة تبدأ بحركة بيتوصل: vous avez = «ڤوزاڤيه».' },
+      { t: 'الـ h مش بيتنطق أبدًا', d: 'hôtel بتنطق «أوتيل»، heure «إغ». عشان كده بنقول l\'hôtel مش la hôtel.' }
+    ]
+  },
+  levels: [
+    {
+      id: 'a1', code: 'A1', title: 'البداية المطلقة', subtitle: 'أول كلمات وجمل كاملة',
+      lessons: [
+        {
+          id: 'fr-a1-1', title: 'التحيات والتعريف بالنفس', en: 'Salutations & se présenter',
+          goal: 'تسلّم وتعرّف نفسك بالفرنساوي',
+          vocab: [
+            { t: 'bonjour', ar: 'صباح الخير / أهلاً (بالنهار)', ex: 'Bonjour, je m\'appelle Ali.', exAr: 'أهلاً، اسمي علي.' },
+            { t: 'bonsoir', ar: 'مساء الخير', ex: 'Bonsoir, madame.', exAr: 'مساء الخير يا مدام.' },
+            { t: 'salut', ar: 'أهلاً (غير رسمي)', ex: 'Salut, ça va ?', exAr: 'أهلاً، إزيك؟' },
+            { t: 'je m\'appelle', ar: 'اسمي', ex: 'Je m\'appelle Sara.', exAr: 'اسمي سارة.' },
+            { t: 'je suis', ar: 'أنا (أكون)', ex: 'Je suis égyptien.', exAr: 'أنا مصري.' },
+            { t: 'enchanté', ar: 'تشرّفنا', ex: 'Enchanté de vous rencontrer.', exAr: 'تشرّفنا بلقائك.' },
+            { t: 'Comment allez-vous ?', ar: 'إزاي حالك؟ (رسمي)', ex: 'Bonjour, comment allez-vous ?', exAr: 'أهلاً، إزاي حالك؟' }
+          ],
+          grammar: {
+            title: 'الضمائر وفعل être (يكون)',
+            body: 'الضمائر: je (أنا)، tu (أنت غير رسمي)، il (هو)، elle (هي)، nous (إحنا)، vous (أنتم/أنت رسمي)، ils/elles (هم/هن). فعل être: je suis، tu es، il est، elle est، nous sommes، vous êtes، ils sont. النفي: ne … pas حوالين الفعل: je ne suis pas.',
+            examples: [
+              { t: 'Je suis professeur.', ar: 'أنا مدرّس.' },
+              { t: 'Nous sommes en Égypte.', ar: 'إحنا في مصر.' }
+            ]
+          },
+          exercises: [
+            { t: 'mcq', q: 'إيه معنى «bonjour»؟', ltr: false, options: ['صباح الخير / أهلاً', 'مع السلامة', 'شكراً'], a: 0 },
+            { t: 'listen', say: 'Je m\'appelle Sara.', q: 'اسمع واختار', options: ["Je m'appelle Sara.", "Je m'appelle Hany.", "Je suis Sara."], a: 0 },
+            { t: 'order', q: 'رتّب الجملة', words: ['appelle', 'Je', "m'", 'Ali'], a: "Je m' appelle Ali" },
+            { t: 'type', q: 'اكتب بالفرنساوي: اسمي هاني.', a: "Je m'appelle Hany", accept: ['je m appelle hany'], hint: "Je m'appelle …" },
+            { t: 'mcq', q: 'اختار الصح: «Vous ___ égyptien ?»', ltr: true, options: ['êtes', 'est', 'sommes'], a: 0 }
+          ]
+        },
+        {
+          id: 'fr-a1-2', title: 'الأرقام والضمائر', en: 'Nombres & pronoms',
+          goal: 'تعدّ لـ ٢٠ وتقول سنّك',
+          vocab: [
+            { t: 'un, deux, trois', ar: 'واحد، اتنين، تلاتة', ex: 'Un, deux, trois.', exAr: 'واحد، اتنين، تلاتة.' },
+            { t: 'quatre, cinq, six', ar: 'أربعة، خمسة، ستة', ex: "J'ai cinq livres.", exAr: 'عندي خمسة كتب.' },
+            { t: 'sept, huit, neuf, dix', ar: 'سبعة، تمانية، تسعة، عشرة', ex: 'Elle a neuf ans.', exAr: 'عندها تسع سنين.' },
+            { t: 'onze, douze, vingt', ar: 'حداشر، اتناشر، عشرين', ex: 'Il a vingt ans.', exAr: 'عنده عشرين سنة.' },
+            { t: 'Quel âge as-tu ?', ar: 'عندك كام سنة؟', ex: "Quel âge as-tu ? J'ai trente ans.", exAr: 'عندك كام سنة؟ عندي تلاتين.' },
+            { t: "J'ai ... ans", ar: 'عندي ... سنة', ex: "J'ai trente-cinq ans.", exAr: 'عندي خمسة وتلاتين سنة.' }
+          ],
+          grammar: {
+            title: 'فعل avoir (يملك)',
+            body: 'العمر في الفرنساوي بيتقال بفعل avoir (يملك) مش être: J\'ai trente ans = «عندي تلاتين سنة». التصريف: j\'ai، tu as، il a، elle a، nous avons، vous avez، ils ont. وبعد العدد بنستخدم ans للسنين.',
+            examples: [
+              { t: 'Tu as quel âge ?', ar: 'عندك كام سنة؟' },
+              { t: 'Nous avons deux enfants.', ar: 'عندنا طفلين.' }
+            ]
+          },
+          exercises: [
+            { t: 'mcq', q: 'إيه الرقم اللي معناه «سبعة»؟', ltr: true, options: ['sept', 'six', 'neuf'], a: 0 },
+            { t: 'mcq', q: 'اختار الصح: «J\'___ vingt ans.»', ltr: true, options: ['ai', 'as', 'a'], a: 0 },
+            { t: 'order', q: 'رتّب السؤال', words: ['as', 'Quel', 'tu', 'âge', '?'], a: 'Quel âge as tu ?' },
+            { t: 'type', q: 'اكتب: عندي عشرين سنة.', a: "J'ai vingt ans", accept: ['j ai vingt ans', "j'ai 20 ans"], hint: "J'ai … ans" },
+            { t: 'listen', say: 'Elle a neuf ans.', q: 'اسمع واختار الرقم', options: ['9', '8', '6'], a: 0 }
+          ]
+        },
+        {
+          id: 'fr-a1-3', title: 'أدوات التعريف والجنس', en: 'Articles & gender',
+          goal: 'تعرف المذكر من المؤنث وتستخدم le/la صح',
+          vocab: [
+            { t: 'le livre', ar: 'الكتاب (مذكر)', ex: 'Le livre est sur la table.', exAr: 'الكتاب على الترابيزة.' },
+            { t: 'la maison', ar: 'البيت (مؤنث)', ex: 'La maison est grande.', exAr: 'البيت كبير.' },
+            { t: 'les enfants', ar: 'الأطفال (جمع)', ex: 'Les enfants jouent.', exAr: 'الأطفال بيلعبوا.' },
+            { t: 'un / une', ar: 'واحد / واحدة (أداة نكرة)', ex: 'Un café, s\'il vous plaît.', exAr: 'قهوة لو سمحت.' },
+            { t: "c'est", ar: 'ده / دي', ex: "C'est mon ami.", exAr: 'ده صاحبي.' },
+            { t: 'voici / voilà', ar: 'اتفضل / هاهو', ex: 'Voici votre clé.', exAr: 'اتفضل مفتاحك.' }
+          ],
+          grammar: {
+            title: 'المذكر والمؤنث و le / la / les',
+            body: 'كل اسم في الفرنساوي إما مذكر (le/un) أو مؤنث (la/une). غالبًا الاسم اللي بينتهي بـ e مؤنث (la table) واللي بينتهي بـ age/ment مذكر (le garage, le moment) — لكن فيه استثناءات، فالأفضل تتعلم الاسم بأداته. الجمع: les للاتنين. وقبل كلمة تبدأ بحركة: l\'ami، l\'école.',
+            examples: [
+              { t: "C'est une belle ville.", ar: 'دي مدينة جميلة.' },
+              { t: "L'hôtel est près d'ici.", ar: 'الفندق قريب من هنا.' }
+            ]
+          },
+          exercises: [
+            { t: 'mcq', q: 'اختار الأداة الصح: «___ maison»', ltr: true, options: ['la', 'le', 'les'], a: 0 },
+            { t: 'mcq', q: 'اختار الصح: «___ livre est intéressant.»', ltr: true, options: ['Le', 'La', 'Les'], a: 0 },
+            { t: 'order', q: 'رتّب الجملة', words: ['est', 'maison', 'La', 'grande'], a: 'La maison est grande' },
+            { t: 'type', q: 'اكتب: ده صاحبي.', a: "C'est mon ami", accept: ["c'est mon ami.", 'c est mon ami'], hint: "C'est …" },
+            { t: 'listen', say: 'Les enfants jouent dans la maison.', q: 'اسمع واختار', options: ['Les enfants jouent dans la maison.', 'Le enfant joue dans la maison.', 'Les enfants jouent dans le jardin.'], a: 0 }
+          ]
+        },
+        {
+          id: 'fr-a1-4', title: 'العائلة والملكية', en: 'Famille & possession',
+          goal: 'تتكلم عن عيلتك',
+          vocab: [
+            { t: 'la mère / le père', ar: 'الأم / الأب', ex: 'Ma mère est médecin.', exAr: 'أمي دكتورة.' },
+            { t: 'le frère / la sœur', ar: 'الأخ / الأخت', ex: "J'ai deux frères.", exAr: 'عندي أخين.' },
+            { t: 'le fils / la fille', ar: 'الابن / البنت', ex: 'Leur fils a cinq ans.', exAr: 'ابنهم عنده خمس سنين.' },
+            { t: 'la femme / le mari', ar: 'الزوجة / الزوج', ex: 'Ma femme travaille ici.', exAr: 'مراتي بتشتغل هنا.' },
+            { t: "l'ami / l'amie", ar: 'الصاحب / الصاحبة', ex: "C'est mon meilleur ami.", exAr: 'ده أعز أصحابي.' },
+            { t: 'mon / ma / mes', ar: 'بتاعي (مذكر/مؤنث/جمع)', ex: 'Mon père et ma mère.', exAr: 'أبويا وأمي.' }
+          ],
+          grammar: {
+            title: 'الملكية: mon / ma / mes',
+            body: 'mon قبل المذكر (mon frère)، ma قبل المؤنث (ma sœur)، mes قبل الجمع (mes parents). ونفس الشيء مع ton/ta/tes و son/sa/ses. ملاحظة مهمة: لو الاسم المؤنث يبدأ بحركة بنستخدم mon مش ma عشان النطق: mon amie.',
+            examples: [
+              { t: 'Mes parents habitent au Caire.', ar: 'أهلي ساكنين في القاهرة.' },
+              { t: 'Son frère est étudiant.', ar: 'أخوه طالب.' }
+            ]
+          },
+          exercises: [
+            { t: 'mcq', q: 'اختار الصح: «___ sœur est gentille.»', ltr: true, options: ['Ma', 'Mon', 'Mes'], a: 0 },
+            { t: 'mcq', q: '«أخويا» بالفرنساوي؟', ltr: true, options: ['mon frère', 'ma frère', 'mes frère'], a: 0 },
+            { t: 'order', q: 'رتّب الجملة', words: ['est', 'mère', 'Ma', 'médecin'], a: 'Ma mère est médecin' },
+            { t: 'type', q: 'اكتب: عندي أخت.', a: "J'ai une sœur", accept: ["j'ai une soeur", 'j ai une sœur'], hint: "J'ai une …" },
+            { t: 'listen', say: 'Mes parents habitent au Caire.', q: 'اسمع واختار', options: ['Mes parents habitent au Caire.', 'Mon parent habite au Caire.', 'Mes parents habitent à Paris.'], a: 0 }
+          ]
+        },
+        {
+          id: 'fr-a1-5', title: 'أفعال er في المضارع', en: 'Verbes en -er',
+          goal: 'تصرف أهم أفعال الفرنساوي',
+          vocab: [
+            { t: 'parler', ar: 'يتكلم', ex: 'Je parle français un peu.', exAr: 'بتكلم فرنساوي شوية.' },
+            { t: 'habiter', ar: 'يسكن', ex: "J'habite au Caire.", exAr: 'ساكن في القاهرة.' },
+            { t: 'aimer', ar: 'يحب', ex: "J'aime le café.", exAr: 'بحب القهوة.' },
+            { t: 'travailler', ar: 'يشتغل', ex: 'Il travaille dans une banque.', exAr: 'بيشتغل في بنك.' },
+            { t: 'étudier', ar: 'يدرس', ex: 'Elle étudie la médecine.', exAr: 'هي بتدرس طب.' },
+            { t: 'regarder', ar: 'يبص / يتفرج', ex: 'Nous regardons un film.', exAr: 'إحنا بنتفرج على فيلم.' }
+          ],
+          grammar: {
+            title: 'تصريف أفعال er',
+            body: 'أكبر عيلة أفعال في الفرنساوي. بنشيل er وبنحط النهاية: je -e، tu -es، il/elle -e، nous -ons، vous -ez، ils/elles -ent. مثال parler: je parle، tu parles، il parle، nous parlons، vous parlez، ils parlent. لاحظ إن je/tu/il/elle/ils كلهم نفس النطق تقريبًا — الفرق في الكتابة.',
+            examples: [
+              { t: 'Nous parlons anglais et français.', ar: 'إحنا بنتكلم إنجليزي وفرنساوي.' },
+              { t: 'Ils travaillent beaucoup.', ar: 'هم بيشتغلوا كتير.' }
+            ]
+          },
+          exercises: [
+            { t: 'mcq', q: 'اختار الصح: «Nous ___ français.»', ltr: true, options: ['parlons', 'parle', 'parlez'], a: 0 },
+            { t: 'mcq', q: 'اختار الصح: «Elle ___ au Caire.»', ltr: true, options: ['habite', 'habites', 'habitons'], a: 0 },
+            { t: 'order', q: 'رتّب الجملة', words: ['le', 'aime', "J'", 'café'], a: "J' aime le café" },
+            { t: 'type', q: 'اكتب: بيشتغل في بنك.', a: 'Il travaille dans une banque', accept: ['il travaille dans une banque.'], hint: 'Il travaille …' },
+            { t: 'listen', say: 'Nous regardons un film.', q: 'اسمع واختار', options: ['Nous regardons un film.', 'Vous regardez un film.', 'Nous regardons un film français.'], a: 0 }
+          ]
+        },
+        {
+          id: 'fr-a1-6', title: 'السؤال والنفي', en: 'Questions & negation',
+          goal: 'تسأل وتنفي بثقة',
+          vocab: [
+            { t: 'Est-ce que ... ?', ar: 'هل ...؟', ex: 'Est-ce que tu parles anglais ?', exAr: 'هل بتتكلم إنجليزي؟' },
+            { t: 'Qu\'est-ce que ... ?', ar: 'إيه ...؟', ex: "Qu'est-ce que tu veux ?", exAr: 'إيه اللي عايزه؟' },
+            { t: 'Où est ... ?', ar: 'فين ...؟', ex: 'Où est la gare ?', exAr: 'فين المحطة؟' },
+            { t: 'ne ... pas', ar: 'مش (النفي)', ex: 'Je ne parle pas arabe.', exAr: 'أنا مش بتكلم عربي.' },
+            { t: 'pourquoi / parce que', ar: 'ليه / عشان', ex: 'Pourquoi ? Parce que je suis fatigué.', exAr: 'ليه؟ عشان أنا تعبان.' },
+            { t: "s'il vous plaît", ar: 'لو سمحت', ex: "Un café, s'il vous plaît.", exAr: 'قهوة لو سمحت.' }
+          ],
+          grammar: {
+            title: '٣ طرق للسؤال + النفي',
+            body: 'السؤال: ١) بالنبرة فقط — Tu parles français ? ٢) بـ Est-ce que — Est-ce que tu parles français ? (الأسهل والأشيع) ٣) بالقلب — Parles-tu français ? (رسمي). النفي: ne قبل الفعل و pas بعده: Je ne parle pas. في الكلام السريع الـ ne بتتشال: Je parle pas.',
+            examples: [
+              { t: 'Est-ce que vous avez une chambre ?', ar: 'عندكم أوضة؟' },
+              { t: "Il n'habite pas ici.", ar: 'هو مش ساكن هنا.' }
+            ]
+          },
+          exercises: [
+            { t: 'mcq', q: 'إزاي تنفي «Je parle français»؟', ltr: true, options: ['Je ne parle pas français.', 'Je parle ne pas français.', 'Je pas parle français.'], a: 0 },
+            { t: 'mcq', q: '«فين المحطة؟» بالفرنساوي؟', ltr: true, options: ['Où est la gare ?', 'Qui est la gare ?', 'Quand est la gare ?'], a: 0 },
+            { t: 'order', q: 'رتّب السؤال', words: ['que', 'Est', 'tu', 'parles', 'anglais', 'ce', '?'], a: 'Est ce que tu parles anglais ?' },
+            { t: 'type', q: 'اكتب: أنا مش بتكلم فرنساوي.', a: 'Je ne parle pas français', accept: ['je ne parle pas francais', 'je parle pas français'], hint: 'Je ne parle pas …' },
+            { t: 'listen', say: 'Est-ce que vous avez une chambre ?', q: 'اسمع واختار', options: ['Est-ce que vous avez une chambre ?', 'Est-ce que vous avez une table ?', 'Est-ce que tu as une chambre ?'], a: 0 }
+          ]
+        }
+      ]
+    }
+  ]
+};
+
+window.DATA_FR.levels = window.DATA_FR.levels.concat([
+  {
+    id: 'a2', code: 'A2', title: 'الحياة اليومية', subtitle: 'روتين، وقت، ماضي، سوق',
+    lessons: [
+      {
+        id: 'fr-a2-1', title: 'الروتين اليومي والأفعال الانعكاسية', en: 'Routine & verbes pronominaux',
+        goal: 'تحكي يومك من الصحيان للنوم',
+        vocab: [
+          { t: 'se lever', ar: 'أصحى / أقوم', ex: 'Je me lève à six heures.', exAr: 'بصحى الساعة ستة.' },
+          { t: 'se coucher', ar: 'أنام', ex: 'Elle se couche tard.', exAr: 'هي بتنام متأخر.' },
+          { t: 'prendre le petit-déjeuner', ar: 'أفطر', ex: 'Nous prenons le petit-déjeuner ensemble.', exAr: 'إحنا بنفطر مع بعض.' },
+          { t: 'aller au travail', ar: 'أروح الشغل', ex: 'Il va au travail en bus.', exAr: 'بيروح الشغل بالأتوبيس.' },
+          { t: 'travailler', ar: 'يشتغل', ex: 'Je travaille de neuf à cinq.', exAr: 'بشتغل من تسعة لخمسة.' },
+          { t: 'se reposer', ar: 'يرتاح', ex: 'Le week-end, je me repose.', exAr: 'في الويك إند برتاح.' }
+        ],
+        grammar: {
+          title: 'الأفعال الانعكاسية: se lever',
+          body: 'الأفعال الانعكاسية بتحتاج ضمير يرجع للفاعل: me, te, se, nous, vous, se. التصريف: je me lève، tu te lèves، il se lève، nous nous levons، vous vous levez، ils se lèvent. النفي: je ne me lève pas tôt.',
+          examples: [
+            { t: 'Il se lève à sept heures.', ar: 'هو بيصحى الساعة سبعة.' },
+            { t: 'Nous nous couchons à onze heures.', ar: 'بننام الساعة حداشر.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'اختار الصح: «Je ___ lève à six heures.»', ltr: true, options: ['me', 'se', 'te'], a: 0 },
+          { t: 'mcq', q: '«أنام» بالفرنساوي؟', ltr: true, options: ['se coucher', 'se lever', 'se reposer'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['au', 'vais', 'Je', 'travail', 'bus', 'en'], a: 'Je vais au travail en bus' },
+          { t: 'type', q: 'اكتب: بصحى الساعة ستة.', a: 'Je me lève à six heures', accept: ['je me leve a six heures'], hint: 'Je me lève …' },
+          { t: 'listen', say: 'Elle se couche tard le week-end.', q: 'اسمع واختار', options: ['Elle se couche tard le week-end.', 'Il se couche tard le week-end.', 'Elle se lève tard le week-end.'], a: 0 }
+        ]
+      },
+      {
+        id: 'fr-a2-2', title: 'الوقت والمواعيد', en: 'Heure & rendez-vous',
+        goal: 'تقول الساعة وتحدد ميعاد',
+        vocab: [
+          { t: 'Quelle heure est-il ?', ar: 'الساعة كام؟', ex: 'Quelle heure est-il ? Il est huit heures.', exAr: 'الساعة كام؟ الساعة تمانية.' },
+          { t: 'Il est ... heures', ar: 'الساعة ...', ex: 'Il est trois heures et demie.', exAr: 'الساعة تلاتة ونص.' },
+          { t: 'et quart / et demie', ar: 'وربع / ونص', ex: 'Il est sept heures et quart.', exAr: 'الساعة سبعة وربع.' },
+          { t: 'moins le quart', ar: 'إلا ربع', ex: 'Il est neuf heures moins le quart.', exAr: 'الساعة تسعة إلا ربع.' },
+          { t: 'aujourd\'hui / demain', ar: 'النهاردة / بكرة', ex: 'À demain !', exAr: 'أشوفك بكرة!' },
+          { t: 'un rendez-vous', ar: 'ميعاد', ex: "J'ai un rendez-vous à dix heures.", exAr: 'عندي ميعاد الساعة عشرة.' }
+        ],
+        grammar: {
+          title: 'الساعة والمواعيد',
+          body: 'السؤال: Quelle heure est-il ? والجواب: Il est + عدد + heures. et demie (ونص)، et quart (وربع)، moins le quart (إلا ربع). الظهر = midi، منتصف الليل = minuit. والميعاد بـ à: à huit heures، واليوم بـ lundi (من غير أداة).',
+          examples: [
+            { t: 'Le rendez-vous est à quinze heures.', ar: 'الميعاد الساعة ٣ عصرًا.' },
+            { t: 'Il est midi et demi.', ar: 'الساعة ١٢ ونص.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: '«٧ وربع» بالفرنساوي؟', ltr: true, options: ['sept heures et quart', 'sept heures et demie', 'sept heures moins le quart'], a: 0 },
+          { t: 'mcq', q: 'إزاي تسأل عن الساعة؟', ltr: true, options: ['Quelle heure est-il ?', 'Quel jour est-il ?', 'Quel âge as-tu ?'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['rendez-vous', 'un', "J'ai", 'dix', 'à', 'heures'], a: "J'ai un rendez-vous à dix heures" },
+          { t: 'type', q: 'اكتب: الساعة تلاتة ونص.', a: 'Il est trois heures et demie', accept: ['il est trois heures et demie.'], hint: 'Il est …' },
+          { t: 'listen', say: 'Il est neuf heures moins le quart.', q: 'اسمع واختار الوقت', options: ['8:45', '9:15', '9:45'], a: 0 }
+        ]
+      },
+      {
+        id: 'fr-a2-3', title: 'الماضي المركب', en: 'Le passé composé',
+        goal: 'تحكي حاجة حصلت إمبارح',
+        vocab: [
+          { t: "j'ai parlé", ar: 'اتكلمت', ex: "J'ai parlé avec lui hier.", exAr: 'اتكلمت معاه إمبارح.' },
+          { t: 'je suis allé', ar: 'رُحت', ex: 'Je suis allé au marché.', exAr: 'رُحت السوق.' },
+          { t: "j'ai mangé", ar: 'أكلت', ex: "Nous avons mangé au restaurant.", exAr: 'أكلنا في مطعم.' },
+          { t: 'hier / la semaine dernière', ar: 'إمبارح / الأسبوع اللي فات', ex: "J'ai vu ce film hier.", exAr: 'شفت الفيلم ده إمبارح.' },
+          { t: 'déjà / pas encore', ar: 'بالفعل / لسه', ex: "Je n'ai pas encore fini.", exAr: 'لسه ما خلصتش.' },
+          { t: 'il y a', ar: 'من ... فات', ex: 'Il y a deux jours.', exAr: 'من يومين.' }
+        ],
+        grammar: {
+          title: 'الماضي المركب: avoir أو être',
+          body: 'الماضي المركب = الفعل المساعد (avoir أو être) في المضارع + التصريف التالت (participe passé). معظم الأفعال بـ avoir: j\'ai parlé، j\'ai mangé. أفعال الحركة والانعكاسية بـ être، والتصريف بيطابق الفاعل: je suis allé(e)، elle est venue. النفي: je n\'ai pas parlé.',
+          examples: [
+            { t: 'Elle est arrivée hier soir.', ar: 'هي وصلت إمبارح بالليل.' },
+            { t: "Ils n'ont pas compris.", ar: 'هم مفهموش.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'اختار الصح: «Hier, j\'___ mangé au restaurant.»', ltr: true, options: ['ai', 'suis', 'as'], a: 0 },
+          { t: 'mcq', q: 'اختار الصح: «Elle ___ allée à Paris.»', ltr: true, options: ['est', 'a', 'as'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['parlé', "J'ai", 'lui', 'avec', 'hier'], a: "J'ai parlé avec lui hier" },
+          { t: 'type', q: 'اكتب: رُحت السوق.', a: 'Je suis allé au marché', accept: ['je suis alle au marche', 'je suis allée au marché'], hint: 'Je suis allé …' },
+          { t: 'listen', say: "Je n'ai pas encore fini.", q: 'اسمع واختار', options: ["Je n'ai pas encore fini.", "Je n'ai pas fini.", "J'ai déjà fini."], a: 0 }
+        ]
+      },
+      {
+        id: 'fr-a2-4', title: 'الطعام والمطعم', en: 'La nourriture & au restaurant',
+        goal: 'تطلب أكل في مطعم فرنساوي',
+        vocab: [
+          { t: 'la carte', ar: 'المنيو', ex: 'La carte, s\'il vous plaît.', exAr: 'المنيو لو سمحت.' },
+          { t: 'je voudrais', ar: 'أنا عايز (بأدب)', ex: 'Je voudrais un poulet rôti.', exAr: 'عايز فرخة مشوية.' },
+          { t: 'du pain / de l\'eau', ar: 'عيش / ميّة', ex: 'De l\'eau, s\'il vous plaît.', exAr: 'ميّة لو سمحت.' },
+          { t: 'le plat du jour', ar: 'طبق اليوم', ex: 'Quel est le plat du jour ?', exAr: 'إيه طبق اليوم؟' },
+          { t: "l'addition", ar: 'الحساب', ex: "L'addition, s'il vous plaît.", exAr: 'الحساب لو سمحت.' },
+          { t: 'délicieux', ar: 'لذيذ', ex: 'C\'était délicieux.', exAr: 'كان لذيذ.' }
+        ],
+        grammar: {
+          title: 'الجزء (du / de la) والطلب',
+          body: 'للأكل غير المعدود بنستخدم du (مذكر) و de la (مؤنث): du pain، de l\'eau، de la viande. والنفي بيبقى de: je ne mange pas de viande. والطلب بأدب: Je voudrais… أو Je prends… مش «Je veux» لوحدها.',
+          examples: [
+            { t: 'Je prends le plat du jour.', ar: 'هاخد طبق اليوم.' },
+            { t: 'Je ne bois pas de café le soir.', ar: 'مش بشرب قهوة بالليل.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'إزاي تطلب بأدب؟', ltr: true, options: ['Je voudrais un café, s\'il vous plaît.', 'Je veux un café.', 'Donne-moi un café.'], a: 0 },
+          { t: 'mcq', q: 'اختار الصح: «Je voudrais ___ pain.»', ltr: true, options: ['du', 'de la', 'des'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ["l'addition", 'vous', "s'il", 'plaît'], a: "L'addition s'il vous plaît" },
+          { t: 'type', q: 'اكتب: كان لذيذ.', a: "C'était délicieux", accept: ['c etait delicieux', "c'était delicieux"], hint: "C'était …" },
+          { t: 'listen', say: "L'addition, s'il vous plaît.", q: 'اسمع واختار', options: ["L'addition, s'il vous plaît.", 'La carte, s\'il vous plaît.', "L'addition, s'il te plaît."], a: 0 }
+        ]
+      },
+      {
+        id: 'fr-a2-5', title: 'التسوق والأسعار', en: 'Les courses & les prix',
+        goal: 'تشتري وتفاصل',
+        vocab: [
+          { t: 'Combien ça coûte ?', ar: 'بكام ده؟', ex: 'Combien ça coûte, cette chemise ?', exAr: 'القميص ده بكام؟' },
+          { t: 'cher / pas cher', ar: 'غالي / مش غالي', ex: 'C\'est trop cher.', exAr: 'ده غالي أوي.' },
+          { t: 'la taille', ar: 'المقاس', ex: 'Vous avez une autre taille ?', exAr: 'عندكم مقاس تاني؟' },
+          { t: 'essayer', ar: 'يقيس', ex: 'Je peux essayer ?', exAr: 'ممكن أقيس؟' },
+          { t: 'la carte bancaire', ar: 'الكارت البنكي', ex: 'Vous acceptez la carte bancaire ?', exAr: 'بتقبلوا كارت؟' },
+          { t: 'la caisse', ar: 'الكاشير', ex: 'La caisse est là-bas.', exAr: 'الكاشير هناك.' }
+        ],
+        grammar: {
+          title: 'المقارنة والتفضيل',
+          body: 'plus + صفة + que = أكتر من: plus cher que. moins + صفة + que = أقل من. aussi + صفة + que = زي. والتفضيل: le plus / le moins. استثناءات: bon → meilleur، bien → mieux.',
+          examples: [
+            { t: 'Ce magasin est moins cher que l\'autre.', ar: 'المحل ده أرخص من التاني.' },
+            { t: 'C\'est le meilleur prix ici.', ar: 'ده أحسن سعر هنا.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'إزاي تسأل عن السعر؟', ltr: true, options: ['Combien ça coûte ?', 'Quel âge as-tu ?', 'Où est la gare ?'], a: 0 },
+          { t: 'mcq', q: 'اختار الصح: «Ce magasin est ___ cher que l\'autre.»', ltr: true, options: ['moins', 'plus moins', 'peu'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['essayer', 'peux', 'Je', '?'], a: 'Je peux essayer ?' },
+          { t: 'type', q: 'اكتب: ده غالي أوي.', a: "C'est trop cher", accept: ['c est trop cher', "c'est trop cher."], hint: "C'est trop …" },
+          { t: 'listen', say: 'Vous acceptez la carte bancaire ?', q: 'اسمع واختار', options: ['Vous acceptez la carte bancaire ?', 'Vous acceptez les espèces ?', 'Vous avez une carte bancaire ?'], a: 0 }
+        ]
+      },
+      {
+        id: 'fr-a2-6', title: 'السكن والاتجاهات', en: 'Le logement & les directions',
+        goal: 'تلاقي مكان وتسأل عن الطريق',
+        vocab: [
+          { t: 'un appartement', ar: 'شقة', ex: "J'habite dans un petit appartement.", exAr: 'ساكن في شقة صغيرة.' },
+          { t: 'près de / loin de', ar: 'قريب من / بعيد عن', ex: 'La banque est près de l\'école.', exAr: 'البنك قريب من المدرسة.' },
+          { t: 'à droite / à gauche', ar: 'يمين / شمال', ex: 'Tournez à droite.', exAr: 'خُد يمين.' },
+          { t: 'tout droit', ar: 'على طول', ex: 'Continuez tout droit.', exAr: 'امشي على طول.' },
+          { t: 'en face de', ar: 'قدام', ex: 'Le café est en face de la gare.', exAr: 'الكافيه قدام المحطة.' },
+          { t: 'Où se trouve ... ?', ar: 'فين ...؟', ex: 'Où se trouve la pharmacie ?', exAr: 'فين الصيدلية؟' }
+        ],
+        grammar: {
+          title: 'حروف المكان والاتجاهات',
+          body: 'près de، loin de، à côté de (جنب)، en face de (قدام)، entre (بين)، derrière (ورا)، devant (قدام). والأوامر: tournez (خُد)، continuez (كمّل)، allez (روح). ولاحظ إن de + le = du، و de + les = des.',
+          examples: [
+            { t: 'La pharmacie est à côté du marché.', ar: 'الصيدلية جنب السوق.' },
+            { t: 'Allez tout droit, puis tournez à gauche.', ar: 'امشي على طول، بعدين خُد شمال.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: '«قدام المحطة» بالفرنساوي؟', ltr: true, options: ['en face de la gare', 'à côté la gare', 'près la gare'], a: 0 },
+          { t: 'mcq', q: 'اختار الصح: «Tournez ___ droite.»', ltr: true, options: ['à', 'de', 'en'], a: 0 },
+          { t: 'order', q: 'رتّب السؤال', words: ['se', 'Où', 'la', 'trouve', 'pharmacie', '?'], a: 'Où se trouve la pharmacie ?' },
+          { t: 'type', q: 'اكتب: الكافيه قدام المحطة.', a: 'Le café est en face de la gare', accept: ['le cafe est en face de la gare'], hint: 'Le café est …' },
+          { t: 'listen', say: 'Allez tout droit, puis tournez à gauche.', q: 'اسمع واختار', options: ['Allez tout droit, puis tournez à gauche.', 'Allez tout droit, puis tournez à droite.', 'Allez à gauche, puis tournez tout droit.'], a: 0 }
+        ]
+      }
+    ]
+  }
+]);
+
+window.DATA_FR.levels = window.DATA_FR.levels.concat([
+  {
+    id: 'b1', code: 'B1', title: 'التواصل المستقل', subtitle: 'أزمنة مركبة ومحادثات حقيقية',
+    lessons: [
+      {
+        id: 'fr-b1-1', title: 'الماضي الناقص', en: "L'imparfait",
+        goal: 'توصف الماضي وتفرّق بينه وبين الماضي المركب',
+        vocab: [
+          { t: 'je parlais', ar: 'كنت بتكلم', ex: 'Quand j\'étais petit, je parlais beaucoup.', exAr: 'لما كنت صغير، كنت بتكلم كتير.' },
+          { t: 'il était', ar: 'كان', ex: 'Il était tard.', exAr: 'كان الوقت متأخر.' },
+          { t: 'nous allions', ar: 'كنا بنروح', ex: 'Nous allions à la plage chaque été.', exAr: 'كنا بنروح البحر كل صيف.' },
+          { t: 'd\'habitude', ar: 'عادةً', ex: "D'habitude, il rentrait à six heures.", exAr: 'عادةً كان بيرجع الساعة ستة.' },
+          { t: 'tout à coup', ar: 'فجأة', ex: 'Tout à coup, la lumière s\'est éteinte.', exAr: 'فجأة النور قطع.' },
+          { t: 'pendant que', ar: 'بينما', ex: 'Pendant que je cuisinais, il lisait.', exAr: 'بينما كنت بطبح، كان بيقرا.' }
+        ],
+        grammar: {
+          title: 'imparfait مقابل passé composé',
+          body: 'imparfait = المشهد والعادة والحالة في الماضي (كان بيحصل دايمًا). passé composé = الحدث اللي قطع المشهد أو حصل مرة (حصل وخلص). التكوين: nous + الجذر، وبنحط النهايات: -ais, -ais, -ait, -ions, -iez, -aient (نأخد من nous form: nous parlons → parl-).',
+          examples: [
+            { t: 'Je lisais quand le téléphone a sonné.', ar: 'كنت بقرا لما التليفون رن.' },
+            { t: 'Elle allait souvent au cinéma.', ar: 'كانت بتروح السينما كتير.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'اختار الصح: «Quand j\'étais petit, je ___ au foot.»', ltr: true, options: ['jouais', 'ai joué', 'joue'], a: 0 },
+          { t: 'mcq', q: 'اختار الصح: «Il ___ quand je suis arrivé.»', ltr: true, options: ['dormait', 'a dormi', 'dort'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['quand', 'lisais', 'Je', 'a', 'sonné', 'téléphone', 'le'], a: 'Je lisais quand le téléphone a sonné' },
+          { t: 'type', q: 'اكتب: كنا بنروح البحر كل صيف.', a: 'Nous allions à la plage chaque été', accept: ['nous allions a la plage chaque ete'], hint: 'Nous allions …' },
+          { t: 'listen', say: "D'habitude, il rentrait à six heures.", q: 'اسمع واختار', options: ["D'habitude, il rentrait à six heures.", "D'habitude, il rentre à six heures.", "D'habitude, il est rentré à six heures."], a: 0 }
+        ]
+      },
+      {
+        id: 'fr-b1-2', title: 'المستقبل', en: 'Le futur',
+        goal: 'تخطط وتوعد',
+        vocab: [
+          { t: 'je vais partir', ar: 'هسافر (قريب)', ex: 'Je vais partir demain.', exAr: 'هسافر بكرة.' },
+          { t: 'je partirai', ar: 'هسافر (مستقبل)', ex: 'Je partirai l\'année prochaine.', exAr: 'هسافر السنة الجاية.' },
+          { t: 'bientôt', ar: 'قريب', ex: 'Il arrive bientôt.', exAr: 'هيوصل قريب.' },
+          { t: 'dès que', ar: 'بمجرد ما', ex: 'Je t\'appelle dès que j\'arrive.', exAr: 'هكلمك بمجرد ما أوصل.' },
+          { t: 'probablement', ar: 'غالبًا', ex: 'Il pleuvra probablement.', exAr: 'غالبًا هتمطر.' },
+          { t: 'à l\'avenir', ar: 'في المستقبل', ex: 'À l\'avenir, je ferai attention.', exAr: 'في المستقبل هخد بالي.' }
+        ],
+        grammar: {
+          title: 'futur proche مقابل futur simple',
+          body: 'futur proche = aller + مصدر، لحاجة قريبة أو متأكد منها: je vais partir. futur simple = المصدر + النهايات (-ai, -as, -a, -ons, -ez, -ont): je parlerai، tu parleras، il parlera. أفعال شاذة: être → serai، avoir → aurai، aller → irai، faire → ferai، venir → viendrai. بعد dès que / quand بنستخدم المستقبل مش المضارع في الفرنساوي.',
+          examples: [
+            { t: 'Nous partirons dès qu\'il sera prêt.', ar: 'هنمشي بمجرد ما يبقى جاهز.' },
+            { t: 'Je vais appeler le médecin.', ar: 'هكلم الدكتور دلوقتي.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'اختار الصح: «Demain, je ___ au travail.»', ltr: true, options: ['irai', 'vais allé', 'suis allé'], a: 0 },
+          { t: 'mcq', q: '«هكلمك» بصيغة futur proche؟', ltr: true, options: ['Je vais t\'appeler.', 'Je t\'appellerai hier.', 'Je t\'appelais.'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['dès', 'partirons', 'Nous', 'que', 'sera', 'prêt', 'il'], a: 'Nous partirons dès que il sera prêt' },
+          { t: 'type', q: 'اكتب: هسافر السنة الجاية.', a: "Je partirai l'année prochaine", accept: ["je partirai l'annee prochaine"], hint: 'Je partirai …' },
+          { t: 'listen', say: 'Il pleuvra probablement demain.', q: 'اسمع واختار', options: ['Il pleuvra probablement demain.', 'Il pleut probablement demain.', 'Il a plu probablement demain.'], a: 0 }
+        ]
+      },
+      {
+        id: 'fr-b1-3', title: 'الشغل والمقابلات', en: 'Le travail & les entretiens',
+        goal: 'تعرف نفسك في مقابلة شغل',
+        vocab: [
+          { t: "l'expérience", ar: 'الخبرة', ex: "J'ai cinq ans d'expérience.", exAr: 'عندي خمس سنين خبرة.' },
+          { t: 'responsable de', ar: 'مسؤول عن', ex: 'Je suis responsable des ventes.', exAr: 'أنا مسؤول عن المبيعات.' },
+          { t: "l'équipe", ar: 'الفريق', ex: "Je travaille en équipe.", exAr: 'بشتغل في فريق.' },
+          { t: 'le salaire', ar: 'المرتّب', ex: 'Le salaire est correct.', exAr: 'المرتب كويس.' },
+          { t: 'les compétences', ar: 'المهارات', ex: 'Mes compétences sont la gestion et Excel.', exAr: 'مهاراتي الإدارة والإكسل.' },
+          { t: 'un entretien', ar: 'مقابلة', ex: "J'ai un entretien lundi.", exAr: 'عندي مقابلة يوم الاتنين.' }
+        ],
+        grammar: {
+          title: 'الأفعال الناقصة: pouvoir / devoir / savoir',
+          body: 'pouvoir = يقدر (je peux). devoir = لازم/مضطر (je dois). savoir = يعرف يعمل (je sais utiliser Excel). vouloir = عايز (je voudrais للأدب). بعدهم مصدر مباشرة من غير حرف جر: je dois finir، je peux travailler.',
+          examples: [
+            { t: 'Je peux travailler sous pression.', ar: 'أقدر أشتغل تحت ضغط.' },
+            { t: 'Vous devez envoyer votre CV.', ar: 'لازم تبعت الـCV بتاعك.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'اختار الصح: «Je ___ finir ce rapport aujourd\'hui.»', ltr: true, options: ['dois', 'peux de', 'dois de'], a: 0 },
+          { t: 'mcq', q: '«مقابلة شغل» بالفرنساوي؟', ltr: true, options: ['un entretien', 'une entrevue de travail', 'un rendez-travail'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['responsable', 'suis', 'Je', 'ventes', 'des'], a: 'Je suis responsable des ventes' },
+          { t: 'type', q: 'اكتب: عندي خمس سنين خبرة.', a: "J'ai cinq ans d'expérience", accept: ["j'ai cinq ans d'experience", "j ai cinq ans d experience"], hint: "J'ai cinq ans d'…" },
+          { t: 'listen', say: 'Je peux travailler sous pression.', q: 'اسمع واختار', options: ['Je peux travailler sous pression.', 'Je dois travailler sous pression.', 'Je peux travailler avec pression.'], a: 0 }
+        ]
+      },
+      {
+        id: 'fr-b1-4', title: 'الصحة والنصيحة', en: 'La santé & les conseils',
+        goal: 'توصف تعبك وتدي نصيحة',
+        vocab: [
+          { t: 'avoir mal à', ar: 'عندي وجع في', ex: "J'ai mal à la tête.", exAr: 'عندي صداع.' },
+          { t: 'la fièvre', ar: 'سخونية', ex: "Il a de la fièvre.", exAr: 'عنده سخونية.' },
+          { t: 'un médecin', ar: 'دكتور', ex: 'Je dois voir un médecin.', exAr: 'لازم أشوف دكتور.' },
+          { t: 'un médicament', ar: 'دوا', ex: 'Prenez ce médicament.', exAr: 'خد الدوا ده.' },
+          { t: 'il faut', ar: 'لازم', ex: 'Il faut te reposer.', exAr: 'لازم ترتاح.' },
+          { t: "l'ordonnance", ar: 'الروشتة', ex: 'Voici l\'ordonnance.', exAr: 'اتفضل الروشتة.' }
+        ],
+        grammar: {
+          title: 'النصيحة: il faut / tu devrais',
+          body: 'il faut + مصدر = لازم (عام). tu devrais / vous devriez + مصدر = الأفضل تعمل (نصيحة). ولو الأمر طبي: vous devez prendre ce médicament. و«عندي وجع في» = avoir mal à + العضو: à la tête، au ventre، aux dents.',
+          examples: [
+            { t: 'Il faut boire beaucoup d\'eau.', ar: 'لازم تشرب ميّة كتير.' },
+            { t: 'Tu devrais voir un médecin.', ar: 'الأفضل تشوف دكتور.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: '«عندي صداع» بالفرنساوي؟', ltr: true, options: ["J'ai mal à la tête.", "J'ai mal au tête.", "Je suis mal à la tête."], a: 0 },
+          { t: 'mcq', q: 'اختار الصح: «Il ___ te reposer.»', ltr: true, options: ['faut', 'dois', 'peux'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['voir', 'devrais', 'Tu', 'médecin', 'un'], a: 'Tu devrais voir un médecin' },
+          { t: 'type', q: 'اكتب: لازم ترتاح.', a: 'Il faut te reposer', accept: ['il faut que tu te reposes'], hint: 'Il faut …' },
+          { t: 'listen', say: 'Prenez ce médicament deux fois par jour.', q: 'اسمع واختار', options: ['Prenez ce médicament deux fois par jour.', 'Prenez ce médicament trois fois par jour.', 'Prenez ce médicament une fois par jour.'], a: 0 }
+        ]
+      },
+      {
+        id: 'fr-b1-5', title: 'السفر والشرط الأول', en: 'Voyager & si + présent',
+        goal: 'تسافر وتتعامل مع المطار والفندق',
+        vocab: [
+          { t: 'un billet', ar: 'تذكرة', ex: "J'ai acheté un billet d'avion.", exAr: 'اشتريت تذكرة طيارة.' },
+          { t: 'la valise', ar: 'شنطة سفر', ex: 'Ma valise est perdue.', exAr: 'شنطتي ضاعت.' },
+          { t: 'un vol', ar: 'رحلة جوية', ex: 'Le vol est retardé.', exAr: 'الرحلة متأخرة.' },
+          { t: 'la porte', ar: 'البوابة', ex: 'Quelle est la porte ?', exAr: 'البوابة رقم كام؟' },
+          { t: 'réserver', ar: 'يحجز', ex: 'Je voudrais réserver une chambre.', exAr: 'عايز أحجز أوضة.' },
+          { t: 'si tu veux', ar: 'لو عايز', ex: 'Si tu veux, on part ensemble.', exAr: 'لو عايز، نمشي مع بعض.' }
+        ],
+        grammar: {
+          title: 'الشرط الأول: si + مضارع',
+          body: 'si + مضارع → مضارع أو مستقبل أو أمر. لو الحاجة ممكنة: Si tu viens, nous partirons ensemble. ممنوع مستقبل بعد si. و si = لو (شرط)، لكن si في السؤال غير مباشر معناها «إذا».',
+          examples: [
+            { t: 'Si tu as le temps, appelle-moi.', ar: 'لو عندك وقت كلمني.' },
+            { t: 'S\'il pleut, nous resterons à l\'hôtel.', ar: 'لو المطر نزل، هنقعد في الفندق.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'اختار الصح: «Si tu ___, nous partirons ensemble.»', ltr: true, options: ['viens', 'viendras', 'venais'], a: 0 },
+          { t: 'mcq', q: '«شنطتي ضاعت» بالفرنساوي؟', ltr: true, options: ['Ma valise est perdue.', 'Mon valise est perdue.', 'Ma valise a perdu.'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['réserver', 'voudrais', 'Je', 'chambre', 'une'], a: 'Je voudrais réserver une chambre' },
+          { t: 'type', q: 'اكتب: الرحلة متأخرة.', a: 'Le vol est retardé', accept: ['le vol est retarde'], hint: 'Le vol est …' },
+          { t: 'listen', say: 'Quelle est la porte d\'embarquement ?', q: 'اسمع واختار', options: ["Quelle est la porte d'embarquement ?", "Où est la porte d'embarquement ?", "Quelle est la porte de sortie ?"], a: 0 }
+        ]
+      },
+      {
+        id: 'fr-b1-6', title: 'السرد والضمائر الوصلية', en: 'Raconter & pronoms relatifs',
+        goal: 'تحكي قصة وتوصف في نفس الجملة',
+        vocab: [
+          { t: 'qui', ar: 'اللي (فاعل)', ex: "L'homme qui parle est mon voisin.", exAr: 'الراجل اللي بيتكلم هو جاري.' },
+          { t: 'que', ar: 'اللي (مفعول)', ex: 'Le film que j\'ai vu était long.', exAr: 'الفيلم اللي شفته كان طويل.' },
+          { t: 'où', ar: 'اللي فيه (مكان/وقت)', ex: 'La ville où je suis né…', exAr: 'المدينة اللي اتولدت فيها…' },
+          { t: 'dont', ar: 'اللي (بحرف de)', ex: 'Le livre dont je parle…', exAr: 'الكتاب اللي بتكلم عنه…' },
+          { t: 'ensuite / enfin', ar: 'بعدين / أخيرًا', ex: 'Ensuite, il est parti.', exAr: 'بعدين هو مشي.' },
+          { t: 'soudain', ar: 'فجأة', ex: 'Soudain, tout a changé.', exAr: 'فجأة كل حاجة اتغيرت.' }
+        ],
+        grammar: {
+          title: 'qui / que / où / dont',
+          body: 'qui = الفاعل بعدها (جملة كاملة): le livre qui est sur la table. que = المفعول بعدها: le livre que j\'ai lu. où = المكان أو الوقت: la ville où…، le jour où… dont = بدل de + اسم: le film dont je parle (parler de).',
+          examples: [
+            { t: 'Le jour où nous nous sommes rencontrés…', ar: 'اليوم اللي اتقابلنا فيه…' },
+            { t: 'C\'est le projet dont je suis fier.', ar: 'ده المشروع اللي أنا فخور بيه.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'اختار الصح: «Le livre ___ j\'ai lu est génial.»', ltr: true, options: ['que', 'qui', 'dont'], a: 0 },
+          { t: 'mcq', q: 'اختار الصح: «La fille ___ parle est ma sœur.»', ltr: true, options: ['qui', 'que', 'où'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['où', 'La', 'né', 'suis', 'ville', 'je'], a: 'La ville où je suis né' },
+          { t: 'type', q: 'اكتب: الفيلم اللي شفته كان طويل.', a: "Le film que j'ai vu était long", accept: ["le film que j'ai vu etait long"], hint: 'Le film que …' },
+          { t: 'listen', say: 'C\'est le projet dont je suis fier.', q: 'اسمع واختار', options: ["C'est le projet dont je suis fier.", "C'est le projet que je suis fier.", "C'est le projet où je suis fier."], a: 0 }
+        ]
+      }
+    ]
+  },
+  {
+    id: 'b2', code: 'B2', title: 'الطلاقة', subtitle: 'شرط، صيغة شرطية، ضمائر، رأي',
+    lessons: [
+      {
+        id: 'fr-b2-1', title: 'الشرط الثاني', en: 'Si + imparfait → conditionnel',
+        goal: 'تتكلم عن حاجة مش واقعية',
+        vocab: [
+          { t: 'si j\'avais', ar: 'لو كان عندي', ex: "Si j'avais le temps, je voyagerais.", exAr: 'لو كان عندي وقت كنت سافرت.' },
+          { t: 'je voudrais', ar: 'كنت عايز', ex: 'Je voudrais vivre à Paris.', exAr: 'كنت عايز أعيش في باريس.' },
+          { t: 'j\'aimerais', ar: 'كنت أحب', ex: "J'aimerais apprendre le piano.", exAr: 'كنت أحب أتعلم بيانو.' },
+          { t: 'à ta place', ar: 'لو كنت مكانك', ex: "À ta place, je refuserais.", exAr: 'لو كنت مكانك كنت رفضت.' },
+          { t: 'sinon', ar: 'وإلا', ex: 'Dépêche-toi, sinon tu seras en retard.', exAr: 'استعجل، وإلا هتتأخر.' },
+          { t: 'malheureusement', ar: 'للأسف', ex: 'Malheureusement, je ne peux pas.', exAr: 'للأسف مش هقدر.' }
+        ],
+        grammar: {
+          title: 'si + imparfait → conditionnel présent',
+          body: 'للحاجات غير الحقيقية في الحاضر: Si j\'avais de l\'argent, j\'achèterais une voiture. conditionnel = المصدر + نهايات imparfait (-ais, -ait, -ions, -aient): je parlerais، je serais، j\'aurais، j\'irais. وبنجيبها كمان للأدب في الطلبات: je voudrais، pourriez-vous…',
+          examples: [
+            { t: 'Si elle venait, nous serions contents.', ar: 'لو كانت جت كنا هنبقى مبسوطين.' },
+            { t: 'Pourriez-vous m\'aider ?', ar: 'ممكن تساعدني؟' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'اختار الصح: «Si j\'avais le temps, je ___ plus.»', ltr: true, options: ['lirais', 'lirai', 'lisais'], a: 0 },
+          { t: 'mcq', q: 'إزاي تطلب بأدب شديد؟', ltr: true, options: ['Pourriez-vous m\'aider ?', 'Tu m\'aides !', 'Aide-moi maintenant.'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['place', 'À', 'ta', 'refuserais', 'je'], a: 'À ta place je refuserais' },
+          { t: 'type', q: 'اكتب: كنت عايز أعيش في باريس.', a: 'Je voudrais vivre à Paris', accept: ['je voudrais vivre a paris'], hint: 'Je voudrais …' },
+          { t: 'listen', say: "Si j'avais de l'argent, j'achèterais une voiture.", q: 'اسمع واختار', options: ["Si j'avais de l'argent, j'achèterais une voiture.", "Si j'ai de l'argent, j'achèterai une voiture.", "Si j'avais de l'argent, j'ai acheté une voiture."], a: 0 }
+        ]
+      },
+      {
+        id: 'fr-b2-2', title: 'الصيغة الشرطية', en: 'Le subjonctif présent',
+        goal: 'تعبر عن الرغبة والشك والضرورة',
+        vocab: [
+          { t: 'il faut que', ar: 'لازم إن', ex: 'Il faut que tu viennes.', exAr: 'لازم تيجي.' },
+          { t: 'je veux que', ar: 'عايز إن', ex: 'Je veux que tu sois là.', exAr: 'عايزك تكون هناك.' },
+          { t: 'bien que', ar: 'مع إن', ex: 'Bien qu\'il soit fatigué, il travaille.', exAr: 'مع إنه تعبان، بيشتغل.' },
+          { t: 'avant que', ar: 'قبل ما', ex: 'Partons avant qu\'il pleuve.', exAr: 'نمشي قبل ما المطر ينزل.' },
+          { t: 'je doute que', ar: 'أشك إن', ex: 'Je doute qu\'il vienne.', exAr: 'أشك إنه هيجي.' },
+          { t: 'pour que', ar: 'عشان (الهدف)', ex: 'Parle fort pour que tout le monde entende.', exAr: 'اتكلم بصوت عالي عشان الكل يسمع.' }
+        ],
+        grammar: {
+          title: 'متى نستخدم subjonctif',
+          body: 'subjonctif بيجي بعد تعبيرات الرغبة والضرورة والشك والهدف: il faut que، je veux que، bien que، pour que، avant que، je doute que. التكوين: من جذر ils في المضارع + النهايات (-e, -es, -e, -ions, -iez, -ent). مثال: ils parlent → que je parle. شاذة: être → que je sois، avoir → que j\'aie، aller → que j\'aille، faire → que je fasse.',
+          examples: [
+            { t: 'Il faut que nous partions maintenant.', ar: 'لازم نمشي دلوقتي.' },
+            { t: 'Je ne pense pas qu\'il soit prêt.', ar: 'مش فاكر إنه جاهز.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'اختار الصح: «Il faut que tu ___ là.»', ltr: true, options: ['sois', 'es', 'seras'], a: 0 },
+          { t: 'mcq', q: 'اختار الصح: «Bien qu\'il ___ fatigué, il travaille.»', ltr: true, options: ['soit', 'est', 'sera'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['que', 'faut', 'Il', 'partions', 'nous'], a: 'Il faut que nous partions' },
+          { t: 'type', q: 'اكتب: لازم تيجي.', a: 'Il faut que tu viennes', accept: ['il faut que tu viennes.'], hint: 'Il faut que …' },
+          { t: 'listen', say: 'Partons avant qu\'il pleuve.', q: 'اسمع واختار', options: ["Partons avant qu'il pleuve.", "Partons avant qu'il pleut.", "Partons après qu'il pleuve."], a: 0 }
+        ]
+      },
+      {
+        id: 'fr-b2-3', title: 'ضمائر المفعول: le / lui / y / en', en: 'Pronoms compléments',
+        goal: 'تتكلم من غير تكرار الأسماء',
+        vocab: [
+          { t: 'le / la / les', ar: 'هو / هي / هم (مفعول مباشر)', ex: 'Le livre ? Je le lis.', exAr: 'الكتاب؟ بقراه.' },
+          { t: 'lui / leur', ar: 'له / لهم (مفعول غير مباشر)', ex: 'Je lui parle demain.', exAr: 'هكلمه بكرة.' },
+          { t: 'y', ar: 'فيه / هناك (للمكان)', ex: 'Tu vas à Paris ? Oui, j\'y vais.', exAr: 'هتروح باريس؟ أيوه بروح هناك.' },
+          { t: 'en', ar: 'منه (للكمية)', ex: 'Tu veux du café ? Oui, j\'en veux.', exAr: 'عايز قهوة؟ أيوه عايز منها.' },
+          { t: 'me / te / nous / vous', ar: 'ني / ك / نا / كم', ex: 'Il me voit.', exAr: 'هو شايفني.' },
+          { t: 'déjà', ar: 'بالفعل', ex: 'Je l\'ai déjà fait.', exAr: 'أنا عملته بالفعل.' }
+        ],
+        grammar: {
+          title: 'مكان الضمير في الجملة',
+          body: 'ضمير المفعول بيجي قبل الفعل: je le lis، il me voit. مع الماضي المركب بيجي قبل الفعل المساعد: je l\'ai lu. وفي النفي: je ne le lis pas. y بدل مكان أو «إلى شيء» (penser à)، en بدل كمية أو «من شيء» (parler de).',
+          examples: [
+            { t: 'Tu as vu les clés ? Oui, je les ai trouvées.', ar: 'شفت المفاتيح؟ أيوه لقيتها.' },
+            { t: 'Nous en parlons souvent.', ar: 'بنتكلم في الموضوع ده كتير.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'اختار الصح: «Le livre ? Je ___ lis.»', ltr: true, options: ['le', 'lui', 'en'], a: 0 },
+          { t: 'mcq', q: 'اختار الصح: «Tu vas à Paris ? Oui, j\'___ vais.»', ltr: true, options: ['y', 'en', 'le'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['lui', 'parle', 'Je', 'demain'], a: 'Je lui parle demain' },
+          { t: 'type', q: 'اكتب: أنا عملته بالفعل.', a: "Je l'ai déjà fait", accept: ["je l'ai deja fait"], hint: "Je l'ai déjà …" },
+          { t: 'listen', say: 'Tu veux du café ? Oui, j\'en veux.', q: 'اسمع واختار', options: ["Tu veux du café ? Oui, j'en veux.", "Tu veux du café ? Oui, j'y veux.", "Tu veux du café ? Oui, je le veux."], a: 0 }
+        ]
+      },
+      {
+        id: 'fr-b2-4', title: 'المبني للمجهول', en: 'La voix passive',
+        goal: 'تتكلم عن الحاجة نفسها مش اللي عملها',
+        vocab: [
+          { t: 'est construit', ar: 'بيتبني', ex: 'Le pont est construit en 1990.', exAr: 'الكوبري اتبنى سنة ١٩٩٠.' },
+          { t: 'a été fait', ar: 'اتعمل', ex: 'Le travail a été fait.', exAr: 'الشغل اتعمل.' },
+          { t: 'sera envoyé', ar: 'هيتبعت', ex: 'Le message sera envoyé demain.', exAr: 'الرسالة هتتبعت بكرة.' },
+          { t: 'par', ar: 'بواسطة', ex: 'Ce livre a été écrit par un Égyptien.', exAr: 'الكتاب ده اتكتب بواسطة مصري.' },
+          { t: 'on dit que', ar: 'بيتقال إن', ex: 'On dit qu\'il est riche.', exAr: 'بيتقال إنه غني.' },
+          { t: 'se vend', ar: 'بيتباع', ex: 'Ce pain se vend partout.', exAr: 'العيش ده بيتباع في كل حتة.' }
+        ],
+        grammar: {
+          title: 'المجهول: être + participe passé',
+          body: 'المجهول = être (في نفس الزمن) + participe passé، والتصريف بيطابق الفاعل: La lettre est écrite / Les lettres sont écrites. والمجهول شائع في الأخبار: Le président a été élu. و«on» بديل بسيط للمجهول: On a construit le pont.',
+          examples: [
+            { t: 'Les résultats seront annoncés vendredi.', ar: 'النتايج هتعلن يوم الجمعة.' },
+            { t: 'Cette maison a été vendue.', ar: 'البيت ده اتباع.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'اختار الصح: «Le pont ___ en 1990.»', ltr: true, options: ['a été construit', 'a construit', 'est construire'], a: 0 },
+          { t: 'mcq', q: 'اختار الصح: «Les lettres sont ___.»', ltr: true, options: ['écrites', 'écrit', 'écrits'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['été', 'message', 'Le', 'envoyé', 'a'], a: 'Le message a été envoyé' },
+          { t: 'type', q: 'اكتب: النتايج هتعلن يوم الجمعة.', a: 'Les résultats seront annoncés vendredi', accept: ['les resultats seront annonces vendredi'], hint: 'Les résultats seront …' },
+          { t: 'listen', say: 'Ce livre a été écrit par un Égyptien.', q: 'اسمع واختار', options: ['Ce livre a été écrit par un Égyptien.', 'Ce livre a écrit par un Égyptien.', 'Ce livre est écrit par un Égyptien.'], a: 0 }
+        ]
+      },
+      {
+        id: 'fr-b2-5', title: 'الرأي والجدال', en: 'Donner son opinion',
+        goal: 'تقول رأيك وتختلف بأدب',
+        vocab: [
+          { t: 'à mon avis', ar: 'في رأيي', ex: 'À mon avis, c\'est trop tôt.', exAr: 'في رأيي ده بدري أوي.' },
+          { t: 'je comprends, mais', ar: 'فاهم، بس', ex: 'Je comprends, mais le coût est élevé.', exAr: 'فاهم، بس التكلفة عالية.' },
+          { t: 'd\'un autre côté', ar: 'من ناحية تانية', ex: 'D\'un autre côté, ça fait gagner du temps.', exAr: 'من ناحية تانية، بيوفر وقت.' },
+          { t: 'ça dépend', ar: 'بيختلف حسب', ex: 'Ça dépend du prix.', exAr: 'بيختلف حسب السعر.' },
+          { t: 'franchement', ar: 'بصراحة', ex: 'Franchement, je ne suis pas sûr.', exAr: 'بصراحة أنا مش متأكد.' },
+          { t: 'par contre', ar: 'في المقابل', ex: 'Par contre, c\'est plus cher.', exAr: 'في المقابل، ده أغلى.' }
+        ],
+        grammar: {
+          title: 'روابط الحجة (connecteurs logiques)',
+          body: 'الإضافة: de plus، en outre. التناقض: cependant، pourtant، par contre. السبب: parce que، car، en raison de. النتيجة: donc، par conséquent. التنازل: bien que + subjonctif، malgré + اسم. التنظيم: d\'abord، ensuite، enfin.',
+          examples: [
+            { t: 'Malgré le retard, nous avons terminé.', ar: 'رغم التأخير خلّصنا.' },
+            { t: 'Par conséquent, je propose une autre solution.', ar: 'وبالتالي أقترح حل تاني.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'اختار الصح: «___ le retard, nous avons terminé.»', ltr: true, options: ['Malgré', 'Bien que', 'Pourtant'], a: 0 },
+          { t: 'mcq', q: 'إزاي تختلف بأدب؟', ltr: true, options: ['Je comprends, mais je ne suis pas d\'accord.', 'Tu as tort.', 'C\'est faux.'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['avis', 'mon', 'À', 'trop', "c'est", 'tôt'], a: "À mon avis c'est trop tôt" },
+          { t: 'type', q: 'اكتب: بصراحة أنا مش متأكد.', a: 'Franchement, je ne suis pas sûr', accept: ['franchement je ne suis pas sur'], hint: 'Franchement, …' },
+          { t: 'listen', say: 'D\'un autre côté, ça fait gagner du temps.', q: 'اسمع واختار', options: ["D'un autre côté, ça fait gagner du temps.", "D'un autre côté, ça fait perdre du temps.", "De l'autre côté, ça fait gagner du temps."], a: 0 }
+        ]
+      },
+      {
+        id: 'fr-b2-6', title: 'التعبيرات الاصطلاحية', en: 'Expressions idiomatiques',
+        goal: 'تفهم الفرنساوي اللي مش حرفي',
+        vocab: [
+          { t: 'avoir le coup de foudre', ar: 'حب من أول نظرة', ex: 'Ils ont eu le coup de foudre.', exAr: 'حبوا بعض من أول نظرة.' },
+          { t: 'coûter les yeux de la tête', ar: 'غالي جدًا', ex: 'Cette voiture coûte les yeux de la tête.', exAr: 'العربية دي غالية جدًا.' },
+          { t: 'tomber dans les pommes', ar: 'يغمى عليه', ex: 'Elle est tombée dans les pommes.', exAr: 'هي غمي عليها.' },
+          { t: 'avoir du pain sur la planche', ar: 'عنده شغل كتير', ex: 'J\'ai du pain sur la planche.', exAr: 'عندي شغل كتير.' },
+          { t: 'poser un lapin', ar: 'يماطل/ميحيش', ex: 'Il m\'a posé un lapin.', exAr: 'هو مجاش وماطلني.' },
+          { t: 'mettre les points sur les i', ar: 'يوضح الأمور', ex: 'Mettons les points sur les i.', exAr: 'خلينا نوضح الأمور.' }
+        ],
+        grammar: {
+          title: 'الاصطلاح في سياقه',
+          body: 'الاصطلاحات الفرنساوية بتتقال في الكلام اليومي، لكن مش كلها مناسبة للرسمي. لو مش متأكد من الموقف، استخدم التعبير المباشر — أوضح وأأمن. واحفظ الاصطلاح جوه جملة كاملة، مش كلمة لوحدها.',
+          examples: [
+            { t: 'Ça vaut le coup.', ar: 'ده يستاهل.' },
+            { t: 'Ce n\'est pas la mer à boire.', ar: 'الموضوع مش صعب للدرجة دي.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: '«coûter les yeux de la tête» معناها؟', ltr: false, options: ['غالي جدًا', 'رخيص جدًا', 'مؤلم'], a: 0 },
+          { t: 'mcq', q: '«عنده شغل كتير» بالفرنساوي؟', ltr: true, options: ['Il a du pain sur la planche.', 'Il a du pain sur la table.', 'Il a beaucoup de pain.'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['les', 'Mettons', 'points', 'sur', 'les', 'i'], a: 'Mettons les points sur les i' },
+          { t: 'type', q: 'اكتب: ده يستاهل.', a: 'Ça vaut le coup', accept: ['ca vaut le coup'], hint: 'Ça vaut …' },
+          { t: 'listen', say: 'Elle est tombée dans les pommes.', q: 'اسمع واختار', options: ['Elle est tombée dans les pommes.', 'Elle est tombée dans les fleurs.', 'Il est tombé dans les pommes.'], a: 0 }
+        ]
+      }
+    ]
+  }
+]);
+
+window.DATA_FR.levels = window.DATA_FR.levels.concat([
+  {
+    id: 'c1', code: 'C1', title: 'الإتقان', subtitle: 'دقة، أسلوب، كتابة رسمية، نقاش',
+    lessons: [
+      {
+        id: 'fr-c1-1', title: 'الجيروند والاسم الفاعل', en: 'Gérondif & participe présent',
+        goal: 'تربط فعلين في جملة واحدة بدقة',
+        vocab: [
+          { t: 'en travaillant', ar: 'وأنا بشتغل (بينما)', ex: 'En travaillant, il écoute de la musique.', exAr: 'وهو بيشتغل بيسمع موسيقى.' },
+          { t: 'tout en', ar: 'مع إنه / وفي نفس الوقت', ex: 'Tout en étant fatigué, il continue.', exAr: 'مع إنه تعبان، بيكمل.' },
+          { t: 'étant donné', ar: 'بالنظر لـ', ex: 'Étant donné le prix, nous refusons.', exAr: 'بالنظر للسعر، إحنا رافضين.' },
+          { t: 'après avoir', ar: 'بعد ما', ex: 'Après avoir mangé, il est parti.', exAr: 'بعد ما أكل، مشي.' },
+          { t: 'ayant', ar: 'بما إن عنده', ex: 'Ayant oublié son passeport, il est revenu.', exAr: 'بما إنه نسي جواز سفره، رجع.' },
+          { t: 'ce qui / ce que', ar: 'اللي (للموضوع كله)', ex: 'Ce qui m\'intéresse, c\'est la qualité.', exAr: 'اللي يهمني هو الجودة.' }
+        ],
+        grammar: {
+          title: 'الربط الاحترافي للأفعال',
+          body: 'gérondif = en + participe présent، وبيعبر عن التزامن أو الطريقة: En travaillant, on apprend. après avoir + participe passé = بعد ما (لو الفاعل واحد). الفاعل الحالي (participe présent) بيختصر جملة كاملة في الكتابة الرسمية: Ayant terminé, il a envoyé le rapport.',
+          examples: [
+            { t: 'En arrivant, elle a appelé sa mère.', ar: 'لما وصلت، كلمت أمها.' },
+            { t: 'Ce qui compte, c\'est le résultat.', ar: 'اللي يهم هو النتيجة.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'اختار الصح: «___ il travaille, il écoute de la musique.»', ltr: true, options: ['En travaillant', 'Après travailler', 'Tout travailler'], a: 0 },
+          { t: 'mcq', q: 'اختار الصح: «___ avoir mangé, il est parti.»', ltr: true, options: ['Après', 'En', 'Tout'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['ce', 'compte', 'qui', "C'est", 'résultat', 'le'], a: "C'est ce qui compte le résultat" },
+          { t: 'type', q: 'اكتب: لما وصلت، كلمت أمها.', a: 'En arrivant, elle a appelé sa mère', accept: ['en arrivant elle a appele sa mere'], hint: 'En arrivant, …' },
+          { t: 'listen', say: 'Tout en étant fatigué, il continue.', q: 'اسمع واختار', options: ['Tout en étant fatigué, il continue.', 'Tout en été fatigué, il continue.', 'En étant fatigué, il continue.'], a: 0 }
+        ]
+      },
+      {
+        id: 'fr-c1-2', title: 'التعبير الدقيق والتحفّظ', en: 'Nuance & nuance professionnelle',
+        goal: 'تقول حاجة من غير مبالغة أو توريط',
+        vocab: [
+          { t: 'dans une certaine mesure', ar: 'إلى حد ما', ex: 'Dans une certaine mesure, il a raison.', exAr: 'إلى حد ما، هو معاه حق.' },
+          { t: 'il semblerait que', ar: 'يبدو إن', ex: 'Il semblerait que le projet avance.', exAr: 'يبدو إن المشروع ماشي.' },
+          { t: 'on pourrait dire', ar: 'ممكن نقول', ex: 'On pourrait dire que c\'est un succès.', exAr: 'ممكن نقول إنه نجاح.' },
+          { t: 'globalement', ar: 'بشكل عام', ex: 'Globalement, les résultats sont bons.', exAr: 'بشكل عام النتايج كويسة.' },
+          { t: 'il y a un risque que', ar: 'فيه خطر إن', ex: 'Il y a un risque que les coûts augmentent.', exAr: 'فيه خطر إن التكاليف تزيد.' },
+          { t: 'toutefois', ar: 'مع ذلك', ex: 'Toutefois, le prix reste élevé.', exAr: 'مع ذلك، السعر لسه عالي.' }
+        ],
+        grammar: {
+          title: 'التحفّظ في الفرنساوي',
+          body: 'الكلام المطلق في الشغل بيرجع عليك. أدوات التحفّظ: probablement، sans doute، il semblerait، dans une certaine mesure، on pourrait dire. ودرجات اليقين: il est certain que (متأكد) > il est probable que (غالبًا) > il est possible que + subjonctif (ممكن).',
+          examples: [
+            { t: 'Il est possible que nous soyons en retard.', ar: 'ممكن نتأخر.' },
+            { t: 'Les chiffres suggèrent une amélioration.', ar: 'الأرقام بتشير لتحسن.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'أنسب صياغة لدليل ضعيف؟', ltr: true, options: ['Il est possible que ça marche.', 'Ça va marcher.', 'Ça doit marcher.'], a: 0 },
+          { t: 'mcq', q: '«إلى حد ما» بالفرنساوي؟', ltr: true, options: ['dans une certaine mesure', 'à une mesure certaine', 'dans quelque mesure'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['que', 'Il', 'avance', 'semblerait', 'projet', 'le'], a: 'Il semblerait que le projet avance' },
+          { t: 'type', q: 'اكتب: فيه خطر إن التكاليف تزيد.', a: 'Il y a un risque que les coûts augmentent', accept: ['il y a un risque que les couts augmentent'], hint: 'Il y a un risque que …' },
+          { t: 'listen', say: 'Toutefois, le prix reste élevé.', q: 'اسمع واختار', options: ['Toutefois, le prix reste élevé.', 'Toutefois, le prix reste bas.', 'Pourtant, le prix reste élevé.'], a: 0 }
+        ]
+      },
+      {
+        id: 'fr-c1-3', title: 'الكتابة الرسمية', en: 'La lettre formelle',
+        goal: 'تكتب إيميل أو خطاب رسمي',
+        vocab: [
+          { t: 'Madame, Monsieur', ar: 'سيدتي، سيدي', ex: 'Madame, Monsieur,', exAr: 'سيدتي، سيدي،' },
+          { t: 'je me permets de', ar: 'أسمح لنفسي أن', ex: 'Je me permets de vous écrire.', exAr: 'أسمح لنفسي أكتب لكم.' },
+          { t: 'ci-joint', ar: 'مرفق', ex: 'Ci-joint le rapport demandé.', exAr: 'مرفق التقرير المطلوب.' },
+          { t: 'dans l\'attente de', ar: 'في انتظار', ex: 'Dans l\'attente de votre réponse…', exAr: 'في انتظار ردكم…' },
+          { t: 'Cordialement', ar: 'مع تحياتي', ex: 'Cordialement, Hany Badr', exAr: 'مع تحياتي، هاني بدر.' },
+          { t: 'veuillez agréer', ar: 'تقبلوا (خاتمة رسمية)', ex: 'Veuillez agréer mes salutations distinguées.', exAr: 'تقبلوا فائق احترامي.' }
+        ],
+        grammar: {
+          title: 'بنية الخطاب الرسمي',
+          body: 'البنية: التحية (Madame, Monsieur) ← سبب الكتابة (je me permets de vous écrire au sujet de…) ← التفاصيل ← الطلب ← الخاتمة (Dans l\'attente de votre réponse, je vous prie d\'agréer…). الرسمي بيستخدم vous دايمًا، ومفيش اختصارات ولا عامية. الإيميل المهني ممكن يكون أخف: Bonjour, Je reviens vers vous…',
+          examples: [
+            { t: 'Je vous remercie de votre réponse rapide.', ar: 'شاكر لردكم السريع.' },
+            { t: 'Je reste à votre disposition.', ar: 'أنا تحت أمركم.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'أنسب خاتمة لخطاب رسمي؟', ltr: true, options: ['Veuillez agréer mes salutations distinguées.', 'À plus !', 'Bisous'], a: 0 },
+          { t: 'mcq', q: '«مرفق التقرير» بالفرنساوي؟', ltr: true, options: ['Ci-joint le rapport.', 'Joint ci le rapport.', 'Le rapport ci est joint.'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['de', 'me', 'Je', 'vous', 'permets', 'écrire'], a: 'Je me permets de vous écrire' },
+          { t: 'type', q: 'اكتب: في انتظار ردكم.', a: "Dans l'attente de votre réponse", accept: ["dans l'attente de votre reponse"], hint: "Dans l'attente de …" },
+          { t: 'listen', say: 'Je vous remercie de votre réponse rapide.', q: 'اسمع واختار', options: ['Je vous remercie de votre réponse rapide.', 'Je te remercie de ta réponse rapide.', 'Je vous remercie de votre réponse tardive.'], a: 0 }
+        ]
+      },
+      {
+        id: 'fr-c1-4', title: 'اصطلاحات وأسلوب متقدم', en: 'Idiomes & style avancé',
+        goal: 'تكتب وتتكلم بأسلوب طبيعي وراقٍ',
+        vocab: [
+          { t: 'mettre en évidence', ar: 'يوضح / يبرز', ex: 'L\'étude met en évidence un problème.', exAr: 'الدراسة بتبرز مشكلة.' },
+          { t: 'faire le point', ar: 'يراجع الوضع', ex: 'Faisons le point sur le projet.', exAr: 'خلينا نراجع وضع المشروع.' },
+          { t: 'prendre du recul', ar: 'يبعد ويشوف الصورة', ex: 'Il faut prendre du recul.', exAr: 'لازم نبعد ونشوف الصورة.' },
+          { t: 'à la longue', ar: 'على المدى الطويل', ex: 'À la longue, ça devient fatigant.', exAr: 'على المدى الطويل ده بيتعب.' },
+          { t: 'de prime abord', ar: 'من أول نظرة', ex: 'De prime abord, ça semble simple.', exAr: 'من أول نظرة، بيبان سهل.' },
+          { t: 'en fin de compte', ar: 'في الآخر', ex: 'En fin de compte, il a accepté.', exAr: 'في الآخر وافق.' }
+        ],
+        grammar: {
+          title: 'الترابط والأسلوب',
+          body: 'الأسلوب المتقدم مش كلمات صعبة، لكن جمل مترابطة: بداية بتحدد الموضوع، وسط بيفسر ويقارن، وآخر بيربط ويستنتج. أدوات مفيدة: il convient de noter، force est de constater، en définitive، dans cette perspective. ومهم توازن الجمل الطويلة بالقواطع (virgules, points-virgules).',
+          examples: [
+            { t: 'Force est de constater que les délais sont trop courts.', ar: 'لازم نقر إن المهل قصيرة أوي.' },
+            { t: 'Dans cette perspective, la qualité prime.', ar: 'من المنظور ده، الجودة هي الأهم.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: '«في الآخر» بالفرنساوي؟', ltr: true, options: ['en fin de compte', 'en fin compte', 'à la fin du compte'], a: 0 },
+          { t: 'mcq', q: '«يبعد ويشوف الصورة» بالفرنساوي؟', ltr: true, options: ['prendre du recul', 'prendre le recul', 'faire du recul'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['le', 'Faisons', 'point', 'projet', 'le', 'sur'], a: 'Faisons le point sur le projet' },
+          { t: 'type', q: 'اكتب: على المدى الطويل ده بيتعب.', a: 'À la longue, ça devient fatigant', accept: ['a la longue ca devient fatigant'], hint: 'À la longue, …' },
+          { t: 'listen', say: 'De prime abord, ça semble simple.', q: 'اسمع واختار', options: ['De prime abord, ça semble simple.', 'De prime abord, ça semble compliqué.', 'D\'un prime abord, ça semble simple.'], a: 0 }
+        ]
+      },
+      {
+        id: 'fr-c1-5', title: 'الافتراض والتنازل', en: 'Hypothèse & concession',
+        goal: 'تفترض وتتنازل بدقة في النقاش',
+        vocab: [
+          { t: 'si j\'avais su', ar: 'لو كنت عرفت', ex: "Si j'avais su, je serais venu.", exAr: 'لو كنت عرفت كنت جيت.' },
+          { t: 'au cas où', ar: 'في حالة إن', ex: 'Prends un parapluie, au cas où il pleuve.', exAr: 'خد شمسية، في حالة إن المطر نزل.' },
+          { t: 'quoi qu\'il arrive', ar: 'مهما حصل', ex: 'Quoi qu\'il arrive, je reste.', exAr: 'مهما حصل، أنا فاضل.' },
+          { t: 'même si', ar: 'حتى لو', ex: 'Même si c\'est cher, je l\'achète.', exAr: 'حتى لو غالي، هشتريه.' },
+          { t: 'à supposer que', ar: 'بافتراض إن', ex: 'À supposer qu\'il vienne, on commencera.', exAr: 'بافتراض إنه جيه، هنبدأ.' },
+          { t: 'en revanche', ar: 'في المقابل', ex: 'En revanche, le service est excellent.', exAr: 'في المقابل، الخدمة ممتازة.' }
+        ],
+        grammar: {
+          title: 'أنواع الافتراض',
+          body: 'الافتراض المستحيل في الماضي: si + plus-que-parfait → conditionnel passé (Si j\'avais su, je serais venu). التنازل: bien que + subjonctif، même si + إفادة، quoi que + subjonctif. الحذر: au cas où + conditionnel (au cas où il pleuvrait).',
+          examples: [
+            { t: 'Même si tu refuses, je comprendrai.', ar: 'حتى لو رفضت، هفهم.' },
+            { t: 'Bien qu\'il soit tard, il continue à travailler.', ar: 'مع إن الوقت اتأخر، بيكمل شغل.' }
+          ]
+        },
+        exercises: [
+          { t: 'mcq', q: 'اختار الصح: «Si j\'avais su, je ___ venu.»', ltr: true, options: ['serais', 'serai', 'suis'], a: 0 },
+          { t: 'mcq', q: 'اختار الصح: «Même si c\'est cher, je l\'___.»', ltr: true, options: ['achète', 'achèterais', 'achèterai'], a: 0 },
+          { t: 'order', q: 'رتّب الجملة', words: ['qu\'il', 'Quoi', 'arrive', 'reste', 'je'], a: "Quoi qu'il arrive je reste" },
+          { t: 'type', q: 'اكتب: في المقابل، الخدمة ممتازة.', a: 'En revanche, le service est excellent', accept: ['en revanche le service est excellent'], hint: 'En revanche, …' },
+          { t: 'listen', say: 'Bien qu\'il soit tard, il continue à travailler.', q: 'اسمع واختار', options: ["Bien qu'il soit tard, il continue à travailler.", "Bien qu'il est tard, il continue à travailler.", "Bien qu'il soit tard, il continue à se reposer."], a: 0 }
+        ]
+      }
+    ]
+  }
+]);
+</script>
+<script>/* ================= lisan app ================= */
+const $ = (s, r = document) => r.querySelector(s);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const norm = s => String(s || '').toLowerCase().replace(/[’]/g, "'").replace(/[.,!?;:«»"…؟،]/g, '').replace(/\s+/g, ' ').trim();
+
+const COURSES = { en: window.DATA_EN, fr: window.DATA_FR };
+const KEY = 'lisan.v1';
+const DEF = { lang: 'en', p: { en: { lessons: {}, tests: {} }, fr: { lessons: {}, tests: {} } }, cards: {}, days: [], xp: 0, goal: 1 };
+let S = loadState();
+function loadState() {
+  try { const r = JSON.parse(localStorage.getItem(KEY)); if (r && r.p) return Object.assign(JSON.parse(JSON.stringify(DEF)), r); } catch (e) { }
+  return JSON.parse(JSON.stringify(DEF));
+}
+function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { } }
+
+/* ---------- speech ---------- */
+let voices = [], warmed = false, speaking = false;
+function loadVoices() { try { voices = window.speechSynthesis.getVoices() || []; } catch (e) { voices = []; } }
+if ('speechSynthesis' in window) { loadVoices(); window.speechSynthesis.onvoiceschanged = loadVoices; }
+function pickVoice(lang) {
+  const pre = lang.slice(0, 2).toLowerCase();
+  const cands = voices.filter(v => v.lang && v.lang.toLowerCase().replace('_', '-').startsWith(pre));
+  if (!cands.length) return null;
+  const exact = cands.filter(v => v.lang.toLowerCase().replace('_', '-') === lang.toLowerCase());
+  const pool = exact.length ? exact : cands;
+  const local = pool.filter(v => v.localService);
+  return (local[0] || pool[0]);
+}
+function utter(text, lang, rate) {
+  const u = new SpeechSynthesisUtterance(String(text));
+  u.lang = lang; u.rate = rate || 0.92; u.pitch = 1; u.volume = 1;
+  const v = pickVoice(lang); if (v) u.voice = v;
+  return u;
+}
+function speak(text, lang, rate) {
+  if (!('speechSynthesis' in window)) { toast('الصوت مش مدعوم في المتصفح ده'); return; }
+  try {
+    window.speechSynthesis.cancel();
+    window.speechSynthesis.speak(utter(text, lang || 'en-US', rate));
+  } catch (e) { }
+}
+function speakSeq(parts, lang, rate) {
+  if (!('speechSynthesis' in window)) { toast('الصوت مش مدعوم في المتصفح ده'); return; }
+  try {
+    window.speechSynthesis.cancel();
+    parts.forEach(p => window.speechSynthesis.speak(utter(p, lang, rate)));
+  } catch (e) { }
+}
+function warm() {
+  if (warmed || !('speechSynthesis' in window)) return;
+  warmed = true;
+  try { const u = new SpeechSynthesisUtterance(' '); u.volume = 0; u.rate = 1; window.speechSynthesis.speak(u); } catch (e) { }
+}
+document.addEventListener('touchstart', warm, { once: true, passive: true });
+document.addEventListener('mousedown', warm, { once: true });
+
+/* ---------- utils ---------- */
+function today() { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+function markToday() {
+  const t = today();
+  if (S.days.indexOf(t) < 0) { S.days.push(t); if (S.days.length > 400) S.days = S.days.slice(-400); }
+}
+function streak() {
+  let n = 0; const d = new Date();
+  for (; ;) {
+    const k = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+    if (S.days.indexOf(k) >= 0) { n++; d.setDate(d.getDate() - 1); } else break;
+  }
+  return n;
+}
+let toastT = null;
+function toast(msg) {
+  const el = $('#toast'); if (!el) return;
+  el.textContent = msg; el.classList.add('show');
+  clearTimeout(toastT); toastT = setTimeout(() => el.classList.remove('show'), 1800);
+}
+const shuffle = a => { const x = a.slice(); for (let i = x.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [x[i], x[j]] = [x[j], x[i]]; } return x; };
+
+/* ---------- progress ---------- */
+function courseOf(lang) { return COURSES[lang]; }
+function allLessons(lang) { const out = []; courseOf(lang).levels.forEach(l => l.lessons.forEach(ls => out.push({ level: l, lesson: ls }))); return out; }
+function lessonDone(lang, id) { return !!(S.p[lang].lessons[id] && S.p[lang].lessons[id].done); }
+function langPct(lang) { const all = allLessons(lang); const d = all.filter(x => lessonDone(lang, x.lesson.id)).length; return all.length ? Math.round(d / all.length * 100) : 0; }
+function levelDoneCount(lang, level) { return level.lessons.filter(ls => lessonDone(lang, ls.id)).length; }
+function nextLesson(lang) { const all = allLessons(lang); return all.find(x => !lessonDone(lang, x.lesson.id)) || all[0]; }
+function dueCards() { const now = Date.now(); return Object.keys(S.cards).map(k => Object.assign({ key: k }, S.cards[k])).filter(c => (c.due || 0) <= now); }
+
+/* ---------- nav / router ---------- */
+let V = { name: 'path', lang: null };
+let LS = null; // active session: lesson or level test
+
+function go(name, params) { V = Object.assign({ name }, params || {}); window.scrollTo(0, 0); render(); }
+
+function render() {
+  const app = $('#app');
+  let html = '';
+  if (V.name === 'path') html = viewPath();
+  else if (V.name === 'alphabet') html = viewAlphabet(V.lang);
+  else if (V.name === 'lesson') html = viewLesson();
+  else if (V.name === 'test') html = viewTest();
+  else if (V.name === 'review') html = viewReview();
+  else if (V.name === 'progress') html = viewProgress();
+  app.innerHTML = html;
+  renderNav();
+}
+function renderNav() {
+  const tabs = [['path', 'المسار', '📚'], ['review', 'مراجعة', '🔁'], ['progress', 'تقدّمي', '📈']];
+  $('#nav').innerHTML = '<div class="in">' + tabs.map(([k, l, i]) =>
+    `<button data-act="nav" data-k="${k}" class="${V.name === k || (k === 'path' && ['alphabet', 'lesson', 'test'].indexOf(V.name) >= 0) ? 'on' : ''}"><span class="i">${i}</span>${l}</button>`).join('') + '</div>';
+}
+function header() {
+  const st = streak();
+  return `<div class="top"><div class="brand"><span class="logo">ل</span> لسان</div><span class="spacer"></span>
+  ${st ? `<div class="streak">🔥 ${st} يوم</div>` : ''}</div>`;
+}
+
+/* ---------- view: path ---------- */
+function viewPath() {
+  const lang = V.lang || S.lang;
+  S.lang = lang;
+  const C = COURSES[lang];
+  const nx = nextLesson(lang);
+  const nxDone = nx && lessonDone(lang, nx.lesson.id);
+  const due = dueCards().length;
+  let h = header();
+  h += `<h1>هنتعلم إيه النهاردة؟</h1><p class="sub">إنجليزي وفرنسي من الصفر لحد المتقدم — دروس صغيرة وتمارين وصوت لكل كلمة.</p>`;
+
+  // language switch
+  h += `<div class="card" style="padding:10px;margin-bottom:14px"><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">` +
+    ['en', 'fr'].map(k => {
+      const c = COURSES[k], on = k === lang;
+      return `<button data-act="lang" data-k="${k}" style="padding:11px;border-radius:13px;border:1.5px solid ${on ? 'transparent' : 'var(--line)'};background:${on ? 'linear-gradient(135deg,#eef2ff,#e0e7ff)' : '#fff'};font-weight:800;font-size:15px">${c.emoji} ${c.name}<div style="font-size:11.5px;color:#6b7280;font-weight:600;margin-top:2px">${langPct(k)}% · ${allLessons(k).length} درس</div></button>`;
+    }).join('') + `</div></div>`;
+
+  // continue
+  if (nx) {
+    h += `<div class="card" style="margin-bottom:14px">
+      <div class="row"><span class="pill">${nxDone ? 'مراجعة' : 'كمّل من هنا'}</span><span class="spacer grow"></span><span class="small muted">${nx.level.code}</span></div>
+      <div style="font-weight:800;font-size:17px;margin-top:8px">${esc(nx.lesson.title)}</div>
+      <div class="small muted">${esc(nx.lesson.goal || '')}</div>
+      <button class="btn ${lang === 'en' ? 'blue' : 'rose'}" style="margin-top:12px" data-act="open-lesson" data-lv="${nx.level.id}" data-ls="${nx.lesson.id}">${nxDone ? 'أعد الدرس' : 'ابدأ الدرس'}</button>
+    </div>`;
+  }
+
+  if (due) h += `<div class="card" style="margin-bottom:14px;background:#fffbeb;border-color:#fde68a">
+    <div class="row"><div class="grow"><b>عندك ${due} كلمة مستنية المراجعة</b><div class="small muted">مراجعة قصيرة (٢ دقايق) تثبّت اللي اتعلمته.</div></div>
+    <button class="btn sm" data-act="nav" data-k="review">راجع</button></div></div>`;
+
+  // alphabet
+  h += `<h2>التأسيس: الحروف والأصوات</h2>
+  <div class="card row" style="margin-bottom:6px;cursor:pointer" data-act="alphabet" data-k="${lang}">
+    <div class="flag ${lang}">🔤</div>
+    <div class="grow"><div class="t" style="font-weight:800">حروف ${C.name} ونطقها</div>
+    <div class="d small muted">${C.alphabet.letters.length} حرف + ${C.alphabet.combos.length} صوت مركّب — بكل حرف زرار سماع</div></div>
+    <span class="chev" style="color:#b9c0d4">‹</span></div>`;
+
+  // levels
+  h += `<h2>المسار الكامل</h2>`;
+  C.levels.forEach((lv, li) => {
+    const done = levelDoneCount(lang, lv), tot = lv.lessons.length, pct = Math.round(done / tot * 100);
+    const t = S.p[lang].tests[lv.id];
+    h += `<div class="card level"><header data-act="toggle" data-i="${li}">
+      <div class="badge" style="background:${lang === 'en' ? 'linear-gradient(135deg,#2563eb,#4f46e5)' : 'linear-gradient(135deg,#e11d48,#f43f5e)'}">${lv.code}</div>
+      <div class="grow"><div style="font-weight:800;font-size:15.5px">${esc(lv.title)}</div>
+      <div class="small muted">${done}/${tot} درس · ${esc(lv.subtitle || '')}</div></div>
+      <div style="text-align:left"><div class="small" style="font-weight:800">${pct}%</div><div class="bar" style="width:56px;margin-top:4px"><i style="width:${pct}%"></i></div></div>
+    </header>`;
+    if (openLevel === lv.id) {
+      lv.lessons.forEach((ls, i) => {
+        const d = lessonDone(lang, ls.id);
+        h += `<div class="lesson ${d ? 'done' : ''}" data-act="open-lesson" data-lv="${lv.id}" data-ls="${ls.id}">
+          <div class="num">${d ? '✓' : (i + 1)}</div>
+          <div class="grow"><div class="lt">${esc(ls.title)}</div><div class="ls">${esc(ls.goal || ls.en || '')}</div></div>
+          <span class="chev">‹</span></div>`;
+      });
+      h += `<div class="testbtn" data-act="open-test" data-lv="${lv.id}"><span class="ic">🏁</span>
+        <div class="grow">اختبار ${lv.code}${t ? ` — أفضل نتيجة ${t.best}%` : ''}</div><span class="chev" style="color:#b9c0d4">‹</span></div>`;
+    }
+    h += `</div>`;
+  });
+  h += `<p class="small muted" style="text-align:center;margin:18px 0 4px">الشغل بيتحفظ على جهازك — من غير تسجيل دخول.</p>`;
+  return h;
+}
+let openLevel = null;
+
+/* ---------- view: alphabet ---------- */
+function viewAlphabet(lang) {
+  const C = COURSES[lang];
+  const v = lang === 'en' ? 'en-US' : 'fr-FR';
+  let h = header();
+  h += `<div class="back" data-act="nav" data-k="path">› رجوع للمسار</div>`;
+  h += `<h1>حروف ${C.name} وأصواتها</h1><p class="sub">${esc(C.alphabet.intro)}</p>`;
+  h += `<div class="card" style="background:#eef2ff;border-color:#c7d2fe;margin-bottom:14px">
+    <div class="small"><b>إزاي تستخدم الصفحة:</b> دوس على أي حرف تسمع اسمه، ودوس على الكلمة اللي جنبه تسمع الصوت في كلمة حقيقية. كرّر بصوت عالي وراك.</div></div>`;
+  h += `<h2>الحروف (${C.alphabet.letters.length})</h2><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">`;
+  C.alphabet.letters.forEach((L, i) => {
+    h += `<div class="card" style="padding:10px;display:flex;align-items:center;gap:8px">
+      <button class="play" data-act="say2" data-a="${esc(L.l)}" data-b="${esc(L.ex || '')}" data-v="${v}" style="width:34px;height:34px;font-size:14px">🔊</button>
+      <div class="grow" style="min-width:0"><div class="ltr" style="font-weight:800;font-size:15px">${esc(L.l)}</div>
+      <div class="small muted" style="direction:ltr;text-align:left">${esc(L.sound || '')} · ${esc(L.ex || '')}</div>
+      <div class="small" style="color:#8b93a7">${esc(L.ar || '')}</div></div></div>`;
+  });
+  h += `</div>`;
+  h += `<h2>أصوات مركّبة</h2><div class="vocab">`;
+  C.alphabet.combos.forEach(c => {
+    h += `<div class="vrow"><button class="play" data-act="say2" data-a="${esc(c.l)}" data-b="${esc(c.ex || '')}" data-v="${v}">🔊</button>
+      <div class="grow"><div class="row" style="gap:8px"><span class="w ltr">${esc(c.l)}</span><span class="small muted ltr">${esc(c.sound || '')}</span></div>
+      <div class="ex ltr">${esc(c.ex || '')}</div><div class="exar">${esc(c.ar || '')}</div></div></div>`;
+  });
+  h += `</div>`;
+  if (C.alphabet.notes && C.alphabet.notes.length) {
+    h += `<h2>ملاحظات نطق</h2><div class="gram">` + C.alphabet.notes.map(n => `<div style="margin-bottom:8px"><b>${esc(n.t)}</b><div class="small">${esc(n.d)}</div></div>`).join('') + `</div>`;
+  }
+  return h;
+}
+
+/* ---------- view: lesson ---------- */
+function openLesson(lang, lvId, lsId) {
+  const C = COURSES[lang];
+  const lv = C.levels.find(x => x.id === lvId);
+  const ls = lv.lessons.find(x => x.id === lsId);
+  const steps = [{ k: 'vocab' }, { k: 'gram' }].concat(ls.exercises.map(e => ({ k: 'ex', ex: e })), [{ k: 'result' }]);
+  LS = { kind: 'lesson', lang, lv, ls, steps, step: 0, correct: 0, wrong: 0, picked: [], typed: '', answered: false, choice: null };
+  go('lesson');
+}
+function viewLesson() {
+  const { lang, lv, ls, steps, step } = LS;
+  const C = COURSES[lang];
+  const v = lang === 'en' ? 'en-US' : 'fr-FR';
+  const st = steps[step];
+  let h = `<div class="back" data-act="leave-lesson">› خروج</div>`;
+  h += `<div class="lessonhead"><div class="row"><span class="pill" style="background:rgba(255,255,255,.16);color:#fff">${lv.code}</span>
+    <span class="small" style="opacity:.8">${esc(ls.en || '')}</span></div>
+    <div style="font-weight:800;font-size:18px;margin-top:6px">${esc(ls.title)}</div>
+    <div class="goal">${esc(ls.goal || '')}</div>
+    <div class="steps">${steps.map((s, i) => `<i class="${i <= step ? 'on' : ''}"></i>`).join('')}</div></div>`;
+
+  if (st.k === 'vocab') {
+    h += `<h2>١. كلمات وجمل الدرس</h2><p class="sub">دوس على 🔊 تسمع النطق، ودوس على الكلمة تسمعها لوحدها.</p><div class="vocab">`;
+    ls.vocab.forEach(w => {
+      h += `<div class="vrow"><button class="play" data-act="play" data-t="${esc(w.t)}" data-v="${v}">🔊</button>
+        <div class="grow" style="min-width:0"><div class="w">${esc(w.t)} ${w.ipa ? `<span class="small muted" style="font-weight:600">${esc(w.ipa)}</span>` : ''}</div>
+        <div class="ar">${esc(w.ar)}</div>
+        <div class="ex">${esc(w.ex || '')}</div><div class="exar">${esc(w.exAr || '')}</div></div>
+        ${w.ex ? `<button class="play" data-act="play" data-t="${esc(w.ex)}" data-v="${v}" style="background:#f1f5f9;color:#334155">💬</button>` : ''}</div>`;
+    });
+    h += `</div><button class="btn" style="margin-top:16px" data-act="step" data-d="1">التالي</button>`;
+  } else if (st.k === 'gram') {
+    const g = ls.grammar;
+    h += `<h2>٢. شرح بالعربي</h2><div class="gram"><div class="gt">${esc(g.title)}</div><div>${esc(g.body)}</div>`;
+    (g.examples || []).forEach(e => {
+      h += `<div class="ge">${esc(e.t)} <button class="play" style="width:26px;height:26px;font-size:12px;display:inline-grid;vertical-align:middle;margin-right:6px" data-act="play" data-t="${esc(e.t)}" data-v="${v}">🔊</button><span>${esc(e.ar)}</span></div>`;
+    });
+    h += `</div><button class="btn" style="margin-top:16px" data-act="step" data-d="1">يلا نتمرّن</button>`;
+  } else if (st.k === 'ex') {
+    h += exHTML(st.ex, v);
+  } else {
+    const tot = LS.correct + LS.wrong;
+    const pct = tot ? Math.round(LS.correct / tot * 100) : 100;
+    h += `<div class="done"><div class="big">${pct >= 80 ? '🎉' : pct >= 60 ? '👏' : '💪'}</div>
+      <div class="result">${pct}%</div>
+      <div class="small muted">${LS.correct} صح من ${tot}</div>
+      <p style="margin:14px 0 0">${pct >= 80 ? 'ممتاز! الدرس اتقفل.' : pct >= 60 ? 'كويس. تقدر تعيد الدرس عشان تثبّت.' : 'مش مشكلة، إعادة الدرس هي اللي بتفرق.'}</p></div>
+      <button class="btn" style="margin-top:18px" data-act="finish">خلاص، سجّل التقدم</button>`;
+  }
+  return h;
+}
+function exHTML(ex, v) {
+  let h = `<h2>تمرين</h2><div class="excard">`;
+  if (ex.t === 'mcq' || ex.t === 'fill') {
+    h += `<div class="exq">${esc(ex.q)}</div>`;
+    if (ex.say) h += `<button class="play" style="width:52px;height:52px;font-size:20px;margin-bottom:10px" data-act="play" data-t="${esc(ex.say)}" data-v="${v}">🔊</button>`;
+    ex.options.forEach((o, i) => {
+      let cls = 'opt';
+      if (ex.ltr) cls += ' ltr';
+      if (LS.answered) { if (i === ex.a) cls += ' ok'; else if (i === LS.choice) cls += ' bad'; }
+      h += `<button class="${cls}" data-act="opt" data-i="${i}">${esc(o)}</button>`;
+    });
+  } else if (ex.t === 'listen') {
+    h += `<div class="exq">${esc(ex.q || 'اسمع واختار اللي سمعته')}</div>
+      <button class="play" style="width:64px;height:64px;font-size:24px;margin:0 auto 12px;display:grid" data-act="play" data-t="${esc(ex.say)}" data-v="${v}">🔊</button>
+      <div class="small muted" style="text-align:center;margin-bottom:10px">ممكن تسمعها كذا مرة</div>`;
+    ex.options.forEach((o, i) => {
+      let cls = 'opt' + (ex.ltr !== false ? ' ltr' : '');
+      if (LS.answered) { if (i === ex.a) cls += ' ok'; else if (i === LS.choice) cls += ' bad'; }
+      h += `<button class="${cls}" data-act="opt" data-i="${i}">${esc(o)}</button>`;
+    });
+  } else if (ex.t === 'order') {
+    h += `<div class="exq">${esc(ex.q || 'رتّب الكلمات عشان تكوّن جملة صحيحة')}</div>
+      <div class="answerline">${LS.picked.map(i => `<span class="word" data-act="unpick" data-i="${i}">${esc(ex.words[i])}</span>`).join('') || '<span class="small muted" style="direction:rtl">دوس على الكلمات تحت بالترتيب…</span>'}</div>
+      <div class="words">${ex.words.map((w, i) => `<button class="word ${LS.picked.indexOf(i) >= 0 ? 'used' : ''}" data-act="pick" data-i="${i}">${esc(w)}</button>`).join('')}</div>`;
+    if (!LS.answered) h += `<button class="btn ghost" style="margin-top:14px" data-act="check-order" ${LS.picked.length === ex.words.length ? '' : 'disabled'}>تحقّق</button>`;
+  } else if (ex.t === 'type') {
+    h += `<div class="exq">${esc(ex.q)}</div>
+      <input class="txt" id="typed" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="${esc(ex.ph || 'اكتب هنا…')}" value="${esc(LS.typed)}" ${LS.answered ? 'disabled' : ''}>
+      <div class="small muted" style="margin-top:6px">${esc(ex.hint || '')}</div>`;
+    if (!LS.answered) h += `<button class="btn ghost" style="margin-top:12px" data-act="check-type">تحقّق</button>`;
+  }
+  if (LS.answered) {
+    const right = LS.lastRight;
+    h += `<div class="fb ${right ? 'ok' : 'no'}">${right ? 'صح ✅' : 'الإجابة الصح: ' + esc(LS.lastAnswer)}${ex.why ? `<span class="why">${esc(ex.why)}</span>` : ''}</div>
+      <button class="btn" style="margin-top:12px" data-act="step" data-d="1">التالي</button>`;
+  }
+  h += `</div>`;
+  return h;
+}
+
+/* ---------- exercises logic ---------- */
+function answerMCQ(i) {
+  if (LS.answered) return;
+  const ex = LS.steps[LS.step].ex;
+  LS.choice = i; LS.answered = true;
+  LS.lastRight = i === ex.a;
+  LS.lastAnswer = ex.options[ex.a];
+  if (LS.lastRight) LS.correct++; else LS.wrong++;
+  if (ex.say) speak(ex.say, LS.lang === 'en' ? 'en-US' : 'fr-FR');
+  render();
+}
+function checkOrder() {
+  const ex = LS.steps[LS.step].ex;
+  const built = LS.picked.map(i => ex.words[i]).join(' ');
+  const ok = norm(built) === norm(ex.a) || (ex.alt || []).some(x => norm(x) === norm(built));
+  LS.answered = true; LS.lastRight = ok; LS.lastAnswer = ex.a;
+  if (ok) LS.correct++; else LS.wrong++;
+  speak(ex.a, LS.lang === 'en' ? 'en-US' : 'fr-FR');
+  render();
+}
+function checkType() {
+  const ex = LS.steps[LS.step].ex;
+  const val = ($('#typed') && $('#typed').value || LS.typed || '').trim();
+  const ok = norm(val) === norm(ex.a) || (ex.accept || []).some(x => norm(x) === norm(val));
+  LS.answered = true; LS.lastRight = ok; LS.lastAnswer = ex.a;
+  if (ok) LS.correct++; else LS.wrong++;
+  speak(ex.a, LS.lang === 'en' ? 'en-US' : 'fr-FR');
+  render();
+}
+function finishLesson() {
+  const { lang, lv, ls } = LS;
+  const tot = LS.correct + LS.wrong;
+  const pct = tot ? Math.round(LS.correct / tot * 100) : 100;
+  const prev = S.p[lang].lessons[ls.id];
+  S.p[lang].lessons[ls.id] = { done: true, best: Math.max(pct, (prev && prev.best) || 0), at: Date.now() };
+  const now = Date.now();
+  ls.vocab.forEach(w => {
+    const k = lang + ':' + w.t;
+    if (!S.cards[k]) S.cards[k] = { w: w.t, ar: w.ar, ex: w.ex || '', lang, due: now, ivl: 0, reps: 0, lapses: 0, added: now };
+  });
+  S.xp = (S.xp || 0) + 10 + LS.correct * 2;
+  markToday(); save();
+  toast('اتسجل! +' + (10 + LS.correct * 2) + ' نقطة');
+  LS = null;
+  go('path');
+}
+
+/* ---------- view: test ---------- */
+function openTest(lang, lvId) {
+  const C = COURSES[lang];
+  const lv = C.levels.find(x => x.id === lvId);
+  let pool = [];
+  lv.lessons.forEach(ls => ls.exercises.forEach(e => pool.push(e)));
+  pool = shuffle(pool).slice(0, Math.min(12, pool.length));
+  LS = { kind: 'test', lang, lv, steps: pool.map(e => ({ k: 'ex', ex: e })), step: 0, correct: 0, wrong: 0, answered: false, choice: null, picked: [], typed: '' };
+  go('test');
+}
+function viewTest() {
+  const { lang, lv, steps, step } = LS;
+  const v = lang === 'en' ? 'en-US' : 'fr-FR';
+  const total = steps.length;
+  if (step >= total) {
+    const pct = Math.round(LS.correct / total * 100);
+    const prev = S.p[lang].tests[lv.id] || { best: 0 };
+    const best = Math.max(pct, prev.best || 0);
+    if (!LS.saved) {
+      LS.saved = true;
+      S.p[lang].tests[lv.id] = { best, at: Date.now() };
+      S.xp = (S.xp || 0) + 20; markToday(); save();
+    }
+    return `<div class="back" data-act="nav" data-k="path">› رجوع للمسار</div>
+      <div class="done"><div class="big">${pct >= 70 ? '🏆' : '📘'}</div><div class="result">${pct}%</div>
+      <div class="small muted">${LS.correct} صح من ${total} · أفضل نتيجة ${best}%</div>
+      <p style="margin-top:12px">${pct >= 70 ? 'نجحت في اختبار ' + lv.code + ' — كمّل للمستوى اللي بعده.' : 'محتاج ٧٠٪ للنجاح. راجع دروس المستوى وجرب تاني.'}</p></div>
+      <button class="btn" style="margin-top:16px" data-act="open-test" data-lv="${lv.id}">جرّب تاني</button>
+      <button class="btn ghost" style="margin-top:10px" data-act="nav" data-k="path">رجوع للمسار</button>`;
+  }
+  let h = `<div class="back" data-act="nav" data-k="path">› خروج من الاختبار</div>`;
+  h += `<div class="lessonhead" style="background:linear-gradient(135deg,#4c1d95,#1e293b)"><div class="row"><span class="pill" style="background:rgba(255,255,255,.16);color:#fff">اختبار ${lv.code}</span>
+    <span class="spacer grow"></span><span class="small" style="opacity:.85">${step + 1} / ${total}</span></div>
+    <div style="font-weight:800;font-size:17px;margin-top:6px">${esc(lv.title)}</div>
+    <div class="steps">${steps.map((s, k) => `<i class="${k <= step ? 'on' : ''}"></i>`).join('')}</div></div>`;
+  h += exHTML(steps[step].ex, v);
+  return h;
+}
+
+/* ---------- view: review ---------- */
+let RV = null;
+function viewReview() {
+  const due = dueCards();
+  if (!RV) RV = { queue: shuffle(due).slice(0, 20), i: 0, shown: false, done: 0 };
+  if (!RV.queue.length || RV.i >= RV.queue.length) {
+    const finished = RV.done > 0;
+    RV = null;
+    return header() + `<h1>المراجعة</h1>
+      <div class="card" style="text-align:center;padding:26px">
+        <div style="font-size:44px">${finished ? '✅' : '☕'}</div>
+        <div style="font-weight:800;font-size:17px;margin-top:6px">${finished ? 'خلصت مراجعة النهاردة' : 'مفيش كلمات مستنية دلوقتي'}</div>
+        <div class="small muted" style="margin-top:6px">${finished ? 'الكلمات اللي راجعتها هترجعلك في وقتها بالظبط.' : 'خلّص درس الأول وهتلاقي كلمات جاهزة للمراجعة.'}</div>
+      </div>
+      <button class="btn" style="margin-top:14px" data-act="nav" data-k="path">رجوع للمسار</button>`;
+  }
+  const c = RV.queue[RV.i];
+  const v = c.lang === 'en' ? 'en-US' : 'fr-FR';
+  let h = header();
+  h += `<h1>مراجعة</h1><p class="sub">${RV.i + 1} من ${RV.queue.length} · ${c.lang === 'en' ? 'إنجليزي' : 'فرنسي'}</p>`;
+  h += `<div class="flash" data-act="reveal">
+    <div class="fword">${esc(c.w)}</div>
+    ${RV.shown ? `<div class="far">${esc(c.ar)}</div>${c.ex ? `<div class="small" style="opacity:.7;direction:ltr;margin-top:10px">${esc(c.ex)}</div>` : ''}` : `<div class="hint">دوس تشوف المعنى</div>`}
+  </div>
+  <div class="row" style="margin-top:10px;gap:8px">
+    <button class="btn ghost sm grow" data-act="play" data-t="${esc(c.w)}" data-v="${v}">🔊 اسمع</button>
+    <button class="btn ghost sm grow" data-act="play" data-t="${esc(c.w)}" data-v="${v}" data-rate="0.6">🐢 بطيء</button>
+  </div>`;
+  if (RV.shown) {
+    h += `<div class="rate">
+      <button class="r1" data-act="rate" data-q="0">صعب</button>
+      <button class="r2" data-act="rate" data-q="1">كويس</button>
+      <button class="r3" data-act="rate" data-q="2">سهل</button></div>
+      <p class="small muted" style="text-align:center;margin-top:8px">قيّم نفسك بصراحة — الجدول بيتظبط على إجابتك.</p>`;
+  }
+  return h;
+}
+function rateCard(q) {
+  const c = RV.queue[RV.i];
+  const card = S.cards[c.key];
+  const now = Date.now();
+  const DAY = 86400000;
+  if (card) {
+    if (q === 0) { card.ivl = Math.max(0.007, (card.ivl || 0.007) * 1.2); card.lapses = (card.lapses || 0) + 1; card.ease = Math.max(1.3, (card.ease || 2.5) - 0.2); }
+    else if (q === 1) { card.ivl = Math.max(1, (card.ivl || 1) * 2.2); card.ease = card.ease || 2.5; }
+    else { card.ivl = Math.max(3, (card.ivl || 3) * 3); card.ease = Math.min(3.2, (card.ease || 2.5) + 0.15); }
+    card.reps = (card.reps || 0) + 1;
+    card.due = now + card.ivl * DAY;
+    S.xp = (S.xp || 0) + 2;
+    markToday(); save();
+  }
+  RV.done++; RV.i++; RV.shown = false;
+  render();
+}
+
+/* ---------- view: progress ---------- */
+function viewProgress() {
+  let h = header();
+  const totalCards = Object.keys(S.cards).length;
+  const due = dueCards().length;
+  const doneLessons = allLessons('en').filter(x => lessonDone('en', x.lesson.id)).length + allLessons('fr').filter(x => lessonDone('fr', x.lesson.id)).length;
+  h += `<h1>تقدّمي</h1><p class="sub">كل حاجة محفوظة على جهازك.</p>`;
+  h += `<div class="stat">
+    <div class="s"><div class="n">${doneLessons}</div><div class="l">درس مكتمل</div></div>
+    <div class="s"><div class="n">${totalCards}</div><div class="l">كلمة في المراجعة</div></div>
+    <div class="s"><div class="n">${S.xp || 0}</div><div class="l">نقطة</div></div>
+    <div class="s"><div class="n">${streak()}</div><div class="l">يوم متتابع</div></div>
+  </div>`;
+  if (due) h += `<div class="card" style="margin-top:12px;background:#fffbeb;border-color:#fde68a"><div class="row"><div class="grow"><b>${due} كلمة مستنية مراجعة</b></div><button class="btn sm" data-act="nav" data-k="review">راجع</button></div></div>`;
+  ['en', 'fr'].forEach(k => {
+    const C = COURSES[k];
+    h += `<h2>${C.emoji} ${C.name}</h2><div class="card">`;
+    h += `<div class="row" style="margin-bottom:10px"><div class="grow"><b>${langPct(k)}%</b> <span class="small muted">من المسار</span></div><span class="small muted">${allLessons(k).filter(x => lessonDone(k, x.lesson.id)).length}/${allLessons(k).length}</span></div>`;
+    C.levels.forEach(lv => {
+      const d = levelDoneCount(k, lv), t = lv.lessons.length, pct = Math.round(d / t * 100);
+      const test = S.p[k].tests[lv.id];
+      h += `<div class="lvlrow"><div class="row small" style="margin-bottom:4px"><b>${lv.code}</b><span class="muted">${esc(lv.title)}</span><span class="grow"></span><span class="muted">${d}/${t}${test ? ' · اختبار ' + test.best + '%' : ''}</span></div>
+        <div class="bar"><i style="width:${pct}%;background:${k === 'en' ? 'linear-gradient(90deg,#2563eb,#4f46e5)' : 'linear-gradient(90deg,#e11d48,#f43f5e)'}"></i></div></div>`;
+    });
+    h += `</div>`;
+  });
+  h += `<div class="card" style="margin-top:14px"><div class="small muted">تصفير كل التقدم بيرجّع الأبلكيشن من الأول. مفيش رجوع بعدها.</div>
+    <button class="btn ghost" style="margin-top:10px;color:#b91c1c;border-color:#fecaca" data-act="reset">تصفير التقدم</button></div>`;
+  return h;
+}
+
+/* ---------- events ---------- */
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-act]');
+  if (!t) return;
+  const a = t.getAttribute('data-act');
+  const rate = t.getAttribute('data-rate');
+  if (a === 'nav') { RV = null; go(t.getAttribute('data-k')); return; }
+  if (a === 'lang') { V.lang = t.getAttribute('data-k'); S.lang = V.lang; save(); render(); return; }
+  if (a === 'toggle') { const lv = COURSES[V.lang || S.lang].levels[+t.getAttribute('data-i')]; openLevel = openLevel === lv.id ? null : lv.id; render(); return; }
+  if (a === 'alphabet') { go('alphabet', { lang: t.getAttribute('data-k') }); return; }
+  if (a === 'open-lesson') { openLesson(V.lang || S.lang, t.getAttribute('data-lv'), t.getAttribute('data-ls')); return; }
+  if (a === 'open-test') { openTest(V.lang || S.lang, t.getAttribute('data-lv')); return; }
+  if (a === 'leave-lesson') { LS = null; go('path'); return; }
+  if (a === 'play') {
+    const txt = t.getAttribute('data-t'), v = t.getAttribute('data-v');
+    speak(txt, v, rate ? parseFloat(rate) : 0.92);
+    return;
+  }
+  if (a === 'say2') {
+    const x = t.getAttribute('data-a'), y = t.getAttribute('data-b'), v = t.getAttribute('data-v');
+    if (y) speakSeq([x, y], v, 0.85); else speak(x, v, 0.85);
+    return;
+  }
+  if (a === 'opt') { answerMCQ(+t.getAttribute('data-i')); return; }
+  if (a === 'pick') {
+    const i = +t.getAttribute('data-i');
+    if (LS.picked.indexOf(i) < 0) LS.picked.push(i);
+    render(); return;
+  }
+  if (a === 'unpick') {
+    const i = +t.getAttribute('data-i');
+    LS.picked = LS.picked.filter(x => x !== i);
+    render(); return;
+  }
+  if (a === 'check-order') { checkOrder(); return; }
+  if (a === 'check-type') { checkType(); return; }
+  if (a === 'step') {
+    if (LS && LS.steps[LS.step].k === 'ex') { LS.answered = false; LS.choice = null; LS.picked = []; LS.typed = ''; }
+    LS.step++; render(); return;
+  }
+  if (a === 'finish') { finishLesson(); return; }
+  if (a === 'reveal') { RV.shown = true; render(); return; }
+  if (a === 'rate') { rateCard(+t.getAttribute('data-q')); return; }
+  if (a === 'reset') {
+    if (confirm('متأكد؟ كل التقدم هيتشال.')) { S = JSON.parse(JSON.stringify(DEF)); save(); RV = null; go('path'); }
+    return;
+  }
+});
+document.addEventListener('input', e => {
+  if (e.target && e.target.id === 'typed' && LS) LS.typed = e.target.value;
+});
+
+/* ---------- boot ---------- */
+render();
+if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js').catch(() => { }); }
+</script>
+</body>
+</html>
