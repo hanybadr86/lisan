@@ -1041,7 +1041,7 @@ window.DATA_FR = {
   code: 'fr', name: 'الفرنسية', native: 'Français', emoji: '🇫🇷',
   tagline: 'من أول Bonjour لحد محادثة كاملة',
   alphabet: {
-    intro: '٢٦ حرف بأسمائهم الفرنسية، وعلامات التشكيل اللي بتغير النطق (é è ê ç)، والأصوات المركّبة (ou, on, an, ch). اضغط على الحرف تسمع اسمه، وعلى الكلمة تسمع الصوت في كلمة حقيقية.',
+    intro: '٢٦ حرف بأسمائهم الفرنسية، وعلامات التشكيل اللي بتغير النطق (زي é و è و ê و ç)، والأصوات المركّبة (زي ou و on و an و ch). اضغط على الحرف تسمع اسمه، وعلى الكلمة تسمع الصوت في كلمة حقيقية.',
     letters: [
       { l: 'A a', sound: '/a/ — «آ»', ex: 'ami', ar: 'صاحب' },
       { l: 'B b', sound: '/be/ — «بي»', ex: 'bébé', ar: 'بيبي' },
@@ -2106,13 +2106,15 @@ function viewAlphabet(lang) {
   h += `<h1>حروف ${C.name} وأصواتها</h1><p class="sub">${esc(C.alphabet.intro)}</p>`;
   h += `<div class="card" style="background:#eef2ff;border-color:#c7d2fe;margin-bottom:14px">
     <div class="small"><b>إزاي تستخدم الصفحة:</b> دوس على أي حرف تسمع اسمه، ودوس على الكلمة اللي جنبه تسمع الصوت في كلمة حقيقية. كرّر بصوت عالي وراك.</div></div>`;
-  h += `<h2>الحروف (${C.alphabet.letters.length})</h2><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">`;
+  h += `<h2>الحروف (${C.alphabet.letters.length})</h2><p class="sub">دوس على الحرف كله يسمعك اسمه وبعده كلمة فيها صوته.</p><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">`;
   C.alphabet.letters.forEach((L, i) => {
-    h += `<div class="card" style="padding:10px;display:flex;align-items:center;gap:8px">
-      <button class="play" data-act="say2" data-a="${esc(L.l)}" data-b="${esc(L.ex || '')}" data-v="${v}" style="width:34px;height:34px;font-size:14px">🔊</button>
-      <div class="grow" style="min-width:0"><div class="ltr" style="font-weight:800;font-size:15px">${esc(L.l)}</div>
-      <div class="small muted" style="direction:ltr;text-align:left">${esc(L.sound || '')} · ${esc(L.ex || '')}</div>
-      <div class="small" style="color:#8b93a7">${esc(L.ar || '')}</div></div></div>`;
+    h += `<button class="card" data-act="say2" data-a="${esc(L.l)}" data-b="${esc(L.ex || '')}" data-v="${v}"
+      style="padding:11px 8px;text-align:center;display:block;width:100%">
+      <div class="ltr" style="font-weight:800;font-size:18px;letter-spacing:.5px">${esc(L.l)}</div>
+      <div class="small" style="color:#475069;margin-top:1px">${esc(L.sound || '')}</div>
+      <div class="ltr" style="font-size:13px;color:#6b7280;margin-top:3px">${esc(L.ex || '')}</div>
+      <div class="small" style="font-size:11.5px;color:#9aa1b2">${esc(L.ar || '')}</div>
+      <div class="play" style="width:30px;height:30px;font-size:12px;margin:6px auto 0">🔊</div></button>`;
   });
   h += `</div>`;
   h += `<h2>أصوات مركّبة</h2><div class="vocab">`;
@@ -2207,7 +2209,7 @@ function exHTML(ex, v) {
   } else if (ex.t === 'type') {
     h += `<div class="exq">${esc(ex.q)}</div>
       <input class="txt" id="typed" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="${esc(ex.ph || 'اكتب هنا…')}" value="${esc(LS.typed)}" ${LS.answered ? 'disabled' : ''}>
-      <div class="small muted" style="margin-top:6px">${esc(ex.hint || '')}</div>`;
+      <div class="small muted ltr" style="margin-top:6px;text-align:left">${esc(ex.hint || '')}</div>`;
     if (!LS.answered) h += `<button class="btn ghost" style="margin-top:12px" data-act="check-type">تحقّق</button>`;
   }
   if (LS.answered) {
@@ -2298,7 +2300,7 @@ function viewTest() {
   }
   let h = `<div class="back" data-act="nav" data-k="path">› خروج من الاختبار</div>`;
   h += `<div class="lessonhead" style="background:linear-gradient(135deg,#4c1d95,#1e293b)"><div class="row"><span class="pill" style="background:rgba(255,255,255,.16);color:#fff">اختبار ${lv.code}</span>
-    <span class="spacer grow"></span><span class="small" style="opacity:.85">${step + 1} / ${total}</span></div>
+    <span class="spacer grow"></span><span class="small" style="opacity:.85" dir="ltr">${step + 1} / ${total}</span></div>
     <div style="font-weight:800;font-size:17px;margin-top:6px">${esc(lv.title)}</div>
     <div class="steps">${steps.map((s, k) => `<i class="${k <= step ? 'on' : ''}"></i>`).join('')}</div></div>`;
   h += exHTML(steps[step].ex, v);
